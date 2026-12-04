@@ -1036,3 +1036,19 @@ body:has(.banner-frame) .site-header .nav-group-toggle {
         top: 0 !important;
     }
 }
+
+@media (max-width: 800px) {
+
+    body.ibr-nav-open .site-header {
+        top: 0 !important;
+        z-index: 1000000 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        background: #f7f3ed !important;
+        background-color: #f7f3ed !important;
+    }
+
+    body.ibr-nav-open .site-header .nav {
+        z-index: 1003 !important;
+    }
+}
