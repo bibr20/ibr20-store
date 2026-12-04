@@ -70,23 +70,6 @@
     function isOpen() {
         return Boolean(state.nav && state.nav.classList.contains("open"));
     }
-
-function handleHeaderScroll() {
-    if (!isMobile()) return;
-
-    const currentY = window.scrollY;
-    const difference = currentY - state.lastScrollY;
-
-    if (isOpen() || currentY <= 20) {
-        document.body.classList.remove("ibr-header-hidden");
-    } else if (difference > 5) {
-        document.body.classList.add("ibr-header-hidden");
-    } else if (difference < -5) {
-        document.body.classList.remove("ibr-header-hidden");
-    }
-
-    state.lastScrollY = currentY;
-}
    
 function handleHeaderScroll() {
     if (!isMobile()) return;
@@ -103,6 +86,18 @@ function handleHeaderScroll() {
     }
 
     state.lastScrollY = currentY;
+}
+
+function syncHeaderHeight() {
+    const header = document.querySelector(".site-header");
+    if (!header) return;
+
+    const height = header.getBoundingClientRect().height;
+
+    document.documentElement.style.setProperty(
+        "--ibr-header-height",
+        `${height}px`
+    );
 }
    
     function focusableIn(container) {
@@ -287,17 +282,20 @@ function handleHeaderScroll() {
         state.nav = document.getElementById("ibrMainNav");
         state.toggle = document.querySelector("[data-nav-toggle]");
         state.backdrop = document.querySelector("[data-nav-backdrop]");
-        state.mobile = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
-      state.lastScrollY = window.scrollY || 0;
+      state.mobile = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
+     state.lastScrollY = window.scrollY || 0;
 
-        window.addEventListener("scroll", handleHeaderScroll, {
-        passive: true
-       });
-       window.addEventListener("scroll", handleHeaderScroll, {
-       passive: true
+      syncHeaderHeight();
+
+     window.addEventListener("scroll", handleHeaderScroll, {
+     passive: true
+     });
+
+       window.addEventListener("resize", syncHeaderHeight, {
+    passive: true
       });
      
-        if (!state.nav) return;
+       if (!state.nav) return;
 
         state.initialized = true;
 
