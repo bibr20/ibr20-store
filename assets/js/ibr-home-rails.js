@@ -145,7 +145,6 @@
                 <div class="ibr-rail-actions">
                     <button type="button" class="ibr-rail-btn ibr-rail-btn--primary" data-rail-action="cart">أضف للسلة</button>
                     <button type="button" class="ibr-rail-btn" data-rail-action="buy">اشترِ الآن</button>
-                   ${name}"><span aria-hidden="true">${saved ? "♥" : "♡"}</span></button>
                 </div>
             </div>
         </li>`;
