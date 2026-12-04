@@ -35,7 +35,8 @@
         mobile: null,
                 initialized: false,
         lockedScrollY: 0,
-        locked: false
+       locked: false,
+       lastScrollY: 0
     };
 
         /* [Fix A2] قفل تمرير الخلفية: overflow على <html> أيضاً (لا يكفي body وحده
@@ -70,6 +71,23 @@
         return Boolean(state.nav && state.nav.classList.contains("open"));
     }
 
+function handleHeaderScroll() {
+    if (!isMobile()) return;
+
+    const currentY = window.scrollY;
+    const difference = currentY - state.lastScrollY;
+
+    if (isOpen()) {
+        document.body.classList.remove("ibr-header-hidden");
+    } else if (currentY <= 20 || difference < -5) {
+        document.body.classList.remove("ibr-header-hidden");
+    } else if (difference > 5) {
+        document.body.classList.add("ibr-header-hidden");
+    }
+
+    state.lastScrollY = currentY;
+}
+   
     function focusableIn(container) {
         if (!container) return [];
 
@@ -93,7 +111,8 @@
         if (!state.nav || isOpen()) return;
 
         state.nav.classList.add("open");
-        document.body.classList.add("ibr-nav-open");
+       document.body.classList.remove("ibr-header-hidden");
+       document.body.classList.add("ibr-nav-open");
         state.toggle?.setAttribute("aria-expanded", "true");
         state.toggle?.setAttribute("aria-label", "إغلاق القائمة");
                 state.backdrop?.classList.add("is-visible");
@@ -252,7 +271,12 @@
         state.toggle = document.querySelector("[data-nav-toggle]");
         state.backdrop = document.querySelector("[data-nav-backdrop]");
         state.mobile = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
+       state.lastScrollY = window.scrollY || 0;
 
+       window.addEventListener("scroll", handleHeaderScroll, {
+       passive: true
+      });
+     
         if (!state.nav) return;
 
         state.initialized = true;
