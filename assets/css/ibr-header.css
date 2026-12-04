@@ -1018,3 +1018,21 @@ body:has(.banner-frame) .site-header .nav-group-toggle {
         height: 38px;
     }
 }
+
+/* IBR20 — Smart Header Scroll */
+
+@media (max-width: 800px) {
+
+    .site-header {
+        top: 0;
+        transition: top .25s ease;
+    }
+
+    body.ibr-header-hidden .site-header {
+        top: calc(-1 * var(--ibr-header-height, 68px));
+    }
+
+    body.ibr-nav-open .site-header {
+        top: 0 !important;
+    }
+}
