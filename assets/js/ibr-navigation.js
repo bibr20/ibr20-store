@@ -66,17 +66,6 @@
         return Boolean(state.mobile && state.mobile.matches);
     }
 
-   function syncHeaderHeight() {
-    const header = document.querySelector(".site-header");
-    if (!header) return;
-
-    const height = header.getBoundingClientRect().height;
-    document.documentElement.style.setProperty(
-        "--ibr-header-height",
-        `${height}px`
-    );
-}
-   
     function isOpen() {
         return Boolean(state.nav && state.nav.classList.contains("open"));
     }
@@ -102,7 +91,7 @@
 
     function open() {
         if (!state.nav || isOpen()) return;
-        syncHeaderHeight();
+
         state.nav.classList.add("open");
         document.body.classList.add("ibr-nav-open");
         state.toggle?.setAttribute("aria-expanded", "true");
@@ -263,11 +252,7 @@
         state.toggle = document.querySelector("[data-nav-toggle]");
         state.backdrop = document.querySelector("[data-nav-backdrop]");
         state.mobile = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
-        syncHeaderHeight();
 
-        window.addEventListener("resize", syncHeaderHeight, { passive: true });
-        window.addEventListener("scroll", syncHeaderHeight, { passive: true });
-       
         if (!state.nav) return;
 
         state.initialized = true;
