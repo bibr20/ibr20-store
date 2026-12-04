@@ -875,27 +875,21 @@ body:has(.banner-frame) .site-header .nav-group-toggle {
 }
 
 @media (max-width: 800px) {
-
-    /* إبقاء الهيدر والشعار وأزراره ظاهرة عند فتح القائمة */
-    body.ibr-nav-open .site-header {
-        position: sticky;
-        top: 0;
-        z-index: 1000000;
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-    }
-
-    /* القائمة أسفل الهيدر */
+    /* the drawer must sit above sticky page toolbars */
     .site-header .nav {
-        z-index: 1000001;
+        z-index: 1003;
     }
 
-    /* الخلفية خلف القائمة والهيدر */
+    /* while the drawer is open it sits above every overlay
+       (privacy banner uses z-index 999990, welcome modal 99999) */
+    body.ibr-nav-open .site-header {
+        z-index: 1000000;
+    }
+
     body.ibr-nav-open .nav-backdrop.is-visible {
         z-index: 999999;
     }
 }
-
 @media (min-width: 801px) {
     /* never leave a desktop page scroll-locked */
     body.ibr-nav-open {
