@@ -134,6 +134,7 @@
             : pr.isDiscounted
                 ? `<span class="ibr-rail-price">${esc(money(pr.finalPrice))}</span><s class="ibr-rail-old" aria-label="السعر قبل الخصم">${esc(money(pr.basePrice))}</s>${pr.discountPercent ? `<span class="ibr-rail-off">خصم ${esc(Math.round(pr.discountPercent))}%</span>` : ""}`
                 : `<span class="ibr-rail-price">${esc(money(pr.finalPrice))}</span>`;
+        const saved = isSaved(p.id);
         return `<li class="ibr-rail-card" data-product-id="${esc(p.id)}" data-source="${esc(item.source)}" data-position="${index}" data-zone="${esc(zone)}" data-campaign="${esc(item.campaign_id || "")}">
             <a class="ibr-rail-media" href="${url}" data-rail-open aria-label="${name}">
                 ${img ? `<img src="${esc(img)}" alt="${name}" loading="${index < 4 ? "eager" : "lazy"}" decoding="async" width="400" height="320">` : `<span class="ibr-rail-placeholder" aria-hidden="true">IBR · WOOD</span>`}
@@ -144,7 +145,7 @@
                 <div class="ibr-rail-prices">${priceHTML}</div>
                 <div class="ibr-rail-actions">
                     <button type="button" class="ibr-rail-btn ibr-rail-btn--primary" data-rail-action="cart">أضف للسلة</button>
-                    <button type="button" class="ibr-rail-btn" data-rail-action="buy">اشترِ الآن</button>
+                    <button type="button" class="ibr-rail-btn" data-rail-action="buy">اشترِ الآن</button>                  
                 </div>
             </div>
         </li>`;
