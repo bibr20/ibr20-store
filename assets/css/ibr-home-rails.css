@@ -256,17 +256,23 @@
 }
 
 .ibr-rail-btn {
-        min-width: 0;
+    min-width: 0;
     min-height: var(--ibr-touch);
-    padding: 0 6px;
+    padding: 0 10px;
     border: 1px solid var(--ibr-wood);
     border-radius: 30px;
     background: transparent;
     color: var(--ibr-wood);
     font: inherit;
-        font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
+    line-height: 1.5;
     white-space: nowrap;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
     cursor: pointer;
     transition: background var(--ibr-transition), color var(--ibr-transition), border-color var(--ibr-transition);
 }
