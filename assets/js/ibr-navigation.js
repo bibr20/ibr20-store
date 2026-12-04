@@ -122,9 +122,10 @@ function syncHeaderHeight() {
     function open() {
         if (!state.nav || isOpen()) return;
 
-        state.nav.classList.add("open");
-       document.body.classList.remove("ibr-header-hidden");
+        document.body.classList.remove("ibr-header-hidden");
        document.body.classList.add("ibr-nav-open");
+
+          state.nav.classList.add("open");
         state.toggle?.setAttribute("aria-expanded", "true");
         state.toggle?.setAttribute("aria-label", "إغلاق القائمة");
                 state.backdrop?.classList.add("is-visible");
