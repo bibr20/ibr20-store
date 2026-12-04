@@ -77,6 +77,23 @@ function handleHeaderScroll() {
     const currentY = window.scrollY;
     const difference = currentY - state.lastScrollY;
 
+    if (isOpen() || currentY <= 20) {
+        document.body.classList.remove("ibr-header-hidden");
+    } else if (difference > 5) {
+        document.body.classList.add("ibr-header-hidden");
+    } else if (difference < -5) {
+        document.body.classList.remove("ibr-header-hidden");
+    }
+
+    state.lastScrollY = currentY;
+}
+   
+function handleHeaderScroll() {
+    if (!isMobile()) return;
+
+    const currentY = window.scrollY;
+    const difference = currentY - state.lastScrollY;
+
     if (isOpen()) {
         document.body.classList.remove("ibr-header-hidden");
     } else if (currentY <= 20 || difference < -5) {
@@ -271,8 +288,11 @@ function handleHeaderScroll() {
         state.toggle = document.querySelector("[data-nav-toggle]");
         state.backdrop = document.querySelector("[data-nav-backdrop]");
         state.mobile = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
-       state.lastScrollY = window.scrollY || 0;
+      state.lastScrollY = window.scrollY || 0;
 
+        window.addEventListener("scroll", handleHeaderScroll, {
+        passive: true
+       });
        window.addEventListener("scroll", handleHeaderScroll, {
        passive: true
       });
