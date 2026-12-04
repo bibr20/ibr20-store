@@ -270,8 +270,8 @@ body:has(.banner-frame) .site-header .brand span:last-child {
     background: rgba(251, 249, 246, .96);
     border-bottom: 1px solid rgba(233, 225, 216, .85);
     box-shadow: 0 5px 24px rgba(48, 39, 31, .045);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+   backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
 .site-header .brand {
