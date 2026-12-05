@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="same-origin">
+    <title>النظام: الوحدات والحالة والجودة | مركز تحكم IBR20</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="../CSS/ibr-admin-foundation.css">
+    <!-- نفس مكتبة Supabase المستخدمة في بقية صفحات الإدارة (يُقترح تثبيت الإصدار: انظر تقرير التدقيق) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js" defer></script>
+    <script src="../js/admin-common.js" defer></script>
+    <script src="../js/admin-page-guard.js" defer></script>
+    <script src="../js/admin-metrics.js" defer></script>
+    <script src="../js/admin-data.js" defer></script>
+    <script src="../js/admin-modules.js" defer></script>
+    <script src="../js/admin-foundation.js" defer></script>
+    <script src="../js/page-system.js" defer></script>
+</head>
+<body class="cc-body">
+    <a class="cc-skip" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="cc-guard" data-admin-loading role="status" aria-live="polite">
+        <div><span class="cc-spinner" aria-hidden="true"></span><p>جارٍ التحقق من صلاحية الدخول...</p></div>
+    </div>
+    <div class="cc-layout" data-cc-shell data-admin-content hidden>
+        <main class="cc-main" id="main" data-cc-main tabindex="-1">
+            <div class="cc-topbar">
+                <button type="button" class="cc-menu-btn" data-cc-menu aria-controls="ccSidebar" aria-expanded="false" aria-label="القائمة">☰</button>
+                <div><h1>النظام: الوحدات والحالة والجودة</h1><p>حالة الخدمات، الكائنات المقترحة في قاعدة البيانات، جودة البيانات، الأدوار، والوحدات التي تحتاج تفعيلاً.</p></div>
+                
+            </div>
+            <section id="status" class="cc-card" aria-labelledby="stTitle"><header><h2 id="stTitle">حالة الخدمات</h2><button type="button" class="cc-btn" data-cc-recheck>إعادة الفحص</button></header><div data-cc-status></div></section>
+            <section id="modules" class="cc-section" aria-labelledby="mTitle"><h2 id="mTitle">الوحدات</h2><div class="cc-modules" data-cc-modules></div></section>
+            <section id="db" class="cc-card cc-section" aria-labelledby="dbTitle"><header><h2 id="dbTitle">كائنات قاعدة البيانات المقترحة</h2><p>فحص قراءة فقط — لا يُنشئ ولا يعدّل شيئاً</p></header><div data-cc-proposed></div></section>
+            <section id="quality" class="cc-card cc-section" aria-labelledby="qTitle"><header><h2 id="qTitle">جودة البيانات</h2><p data-cc-quality-score></p></header><div data-cc-quality></div></section>
+            <div class="cc-grid cc-grid-2 cc-section">
+                <section id="activity" class="cc-card" aria-labelledby="aTitle"><header><h2 id="aTitle">سجل النشاط والتغييرات</h2></header><div data-cc-activity></div></section>
+                <section id="roles" class="cc-card" aria-labelledby="rTitle"><header><h2 id="rTitle">الأدوار والصلاحيات</h2></header><div data-cc-roles></div></section>
+                <section id="settings" class="cc-card" aria-labelledby="seTitle"><header><h2 id="seTitle">الإعدادات</h2></header><div data-cc-settings></div></section>
+                <section id="errors" class="cc-card" aria-labelledby="eTitle"><header><h2 id="eTitle">مراقبة الأخطاء</h2></header><div data-cc-errors></div></section>
+                <section id="ai" class="cc-card" aria-labelledby="aiTitle"><header><h2 id="aiTitle">مراقبة مساعد IBR AI</h2></header><div data-cc-ai></div></section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

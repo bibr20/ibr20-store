@@ -1,0 +1,181 @@
+{
+  "when": "2026-12-03T23:18:12.003Z",
+  "pass": 29,
+  "total": 29,
+  "results": [
+    {
+      "id": "A1.1",
+      "name": "Category tiles filter grid, sync select + active tile @1366",
+      "ok": true,
+      "detail": "chairs:1 tables:1 desks:1 plant-stands:1 all:6"
+    },
+    {
+      "id": "A1.1",
+      "name": "Category tiles filter grid, sync select + active tile @768",
+      "ok": true,
+      "detail": "chairs:1 tables:1 desks:1 plant-stands:1 all:6"
+    },
+    {
+      "id": "A1.1",
+      "name": "Category tiles filter grid, sync select + active tile @390",
+      "ok": true,
+      "detail": "chairs:1 tables:1 desks:1 plant-stands:1 all:6"
+    },
+    {
+      "id": "A1.2",
+      "name": "URL ?category= preselects tile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A1.3",
+      "name": "Tile + search combine (search kept)",
+      "ok": true,
+      "detail": "search=3 search+tables=1"
+    },
+    {
+      "id": "A1.4",
+      "name": "Dragging the carousel does not select a category",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A1.5",
+      "name": "Category <select> keeps tiles in sync",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.1",
+      "name": "Mobile drawer @320: opens+locks, current section expanded",
+      "ok": true,
+      "detail": "[false,false]"
+    },
+    {
+      "id": "A2.2",
+      "name": "Mobile drawer @320: submenu toggles open/closed with aria-expanded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.3",
+      "name": "Mobile drawer @320: Escape, backdrop/outside tap, toggle close + unlock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.4",
+      "name": "Mobile drawer @320: submenu link navigates, drawer closed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.1",
+      "name": "Mobile drawer @390: opens+locks, current section expanded",
+      "ok": true,
+      "detail": "[false,false]"
+    },
+    {
+      "id": "A2.2",
+      "name": "Mobile drawer @390: submenu toggles open/closed with aria-expanded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.3",
+      "name": "Mobile drawer @390: Escape, backdrop/outside tap, toggle close + unlock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.4",
+      "name": "Mobile drawer @390: submenu link navigates, drawer closed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.1",
+      "name": "Mobile drawer @430: opens+locks, current section expanded",
+      "ok": true,
+      "detail": "[false,false]"
+    },
+    {
+      "id": "A2.2",
+      "name": "Mobile drawer @430: submenu toggles open/closed with aria-expanded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.3",
+      "name": "Mobile drawer @430: Escape, backdrop/outside tap, toggle close + unlock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.4",
+      "name": "Mobile drawer @430: submenu link navigates, drawer closed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.1",
+      "name": "Mobile drawer @768: opens+locks, current section expanded",
+      "ok": true,
+      "detail": "[false,false]"
+    },
+    {
+      "id": "A2.2",
+      "name": "Mobile drawer @768: submenu toggles open/closed with aria-expanded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.3",
+      "name": "Mobile drawer @768: Escape, backdrop/outside tap, toggle close + unlock",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.4",
+      "name": "Mobile drawer @768: submenu link navigates, drawer closed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A2.5",
+      "name": "Desktop dropdown opens on click and closes on outside click",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A3.1",
+      "name": "Approved reviews render: average, count, 5-row distribution, cards, note+link",
+      "ok": true,
+      "detail": "{\"svc\":true,\"cards\":3,\"avg\":\"٤٫٧\",\"bars\":5,\"note\":true,\"hidden\":false}"
+    },
+    {
+      "id": "A3.2",
+      "name": "Rating filter re-queries the approved view",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A3.3",
+      "name": "Store reads only public (approved) review views; no admin function calls",
+      "ok": true,
+      "detail": "from:public_product_reviews,from:public_review_images"
+    },
+    {
+      "id": "A3.4",
+      "name": "Empty state shown (no fabricated reviews)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A3.5",
+      "name": "Service error: product falls back, reviews never claim 'no reviews'",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

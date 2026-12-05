@@ -1,0 +1,37 @@
+{
+  "when": "2026-12-03T23:17:28.185Z",
+  "pass": 5,
+  "total": 5,
+  "results": [
+    {
+      "id": "SE1",
+      "n": "Favorite add forwarded (core), remove held (extended, disabled)",
+      "ok": true,
+      "d": "{\"forwarded\":1,\"heldExtended\":1,\"deduped\":0,\"errors\":0}"
+    },
+    {
+      "id": "SE2",
+      "n": "Cart removal still works and emits remove_from_cart (held)",
+      "ok": true,
+      "d": "{\"before\":1,\"after\":0,\"s\":{\"forwarded\":0,\"heldExtended\":1,\"deduped\":0,\"errors\":0}}"
+    },
+    {
+      "id": "SE3",
+      "n": "Duplicate events within 2s are deduplicated",
+      "ok": true,
+      "d": "{\"forwarded\":1,\"heldExtended\":0,\"deduped\":4,\"errors\":0}"
+    },
+    {
+      "id": "SE4",
+      "n": "contact.html loads analytics+bridge without consent UI and sends nothing when consent denied",
+      "ok": true,
+      "d": "{\"a\":true,\"e\":true,\"banner\":false,\"posts\":0,\"errors\":[]}"
+    },
+    {
+      "id": "SE5",
+      "n": "With consent: favorite event sent; payload has no names/phones",
+      "ok": true,
+      "d": "posts=2"
+    }
+  ]
+}

@@ -1,0 +1,2050 @@
+{
+ "ranAt": "2026-12-02T15:36:36.967Z",
+ "root": "/home/claude/ibr20/p0/IBR20-Store-Publish",
+ "results": [
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": "aria-current=IBR20_about.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": "aria-current=compare.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": "aria-current=contact.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": "aria-current=discover.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": "aria-current=guides.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": "aria-current=help-center.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": "aria-current=ibr-ai.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": "aria-current=index.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "product.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "product.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": "aria-current=products.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": "aria-current=track-inquiry.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": "aria-current=track-order.html"
+  },
+  {
+   "id": "T1",
+   "name": "Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": "open:focusInside=true, drawer right-anchored, full height (68-844), links=11, Escape+focus return, toggle, backdrop, link, focus trap"
+  },
+  {
+   "id": "T1",
+   "name": "Desktop menu: visible, dropdowns open by click and close by Escape, current page marked",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": "aria-current=none (page not in menu)"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": "34 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "404.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": "37 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "IBR20_about.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": "32 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "account.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": "35 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "cart.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": "34 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "compare.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": "33 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "contact.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": "35 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "discover.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": "41 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "guides.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": "45 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "help-center.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": "32 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": "44 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "index.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": "32 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "login.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": "36 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @1366",
+   "ok": true,
+   "detail": "38 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?slug=test-product-3 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?slug=test-product-3 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?slug=test-product-3 @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "product.html?slug=test-product-3 @1366",
+   "ok": true,
+   "detail": "38 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "product.html?slug=test-product-3 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @1366",
+   "ok": true,
+   "detail": "33 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": "45 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "products.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": "29 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "review.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": "32 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "track-inquiry.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": "33 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "track-order.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T2",
+   "name": "Internal links point to existing files",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": "41 links checked"
+  },
+  {
+   "id": "T5",
+   "name": "No invented sample products on screen",
+   "scope": "wishlist.html @1366",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?slug=test-product-3 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?slug=test-product-3 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?slug=test-product-3 @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T3",
+   "name": "No uncaught JavaScript errors",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "name": "No local file returns 404",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "404.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "IBR20_about.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "account.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "cart.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "compare.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "contact.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "discover.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "guides.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "help-center.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "ibr-ai.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "index.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "login.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "order.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000001 @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?slug=test-product-3 @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "product.html?id=00000000-0000-4000-8000-000000000999 @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "products.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "review.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-inquiry.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "track-order.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T11",
+   "name": "No horizontal overflow",
+   "scope": "wishlist.html @320",
+   "ok": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (library blocked): clear error, no fake data, cart kept",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (library blocked): clear error, no fake data, cart kept",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (library blocked): clear error, no fake data, cart kept",
+   "scope": "order.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error submitDisabled=true"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (library blocked): clear error, no fake data, cart kept",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (API error): clear error, no fake data, cart kept",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (API error): clear error, no fake data, cart kept",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (API error): clear error, no fake data, cart kept",
+   "scope": "order.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error submitDisabled=true"
+  },
+  {
+   "id": "T5",
+   "name": "Supabase unavailable (API error): clear error, no fake data, cart kept",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "state=error notice=ibr-catalog-notice ibr-catalog-notice--error"
+  },
+  {
+   "id": "T6",
+   "name": "Cached data shown as not-updated; price/availability not confirmed; checkout blocked",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "state=cached-stale notice=تعذر الاتصال بالمتجر الآن. المنتجات المعروضة نسخة محفوظة سابقاً (آخر تحديث: ٣٠‏/١١‏/٢٠٢٦، ١٢:٠٠ م)، لذلك قد لا تكون الأس"
+  },
+  {
+   "id": "T6",
+   "name": "Cached data shown as not-updated; price/availability not confirmed; checkout blocked",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "state=cached-stale notice=تعذر الاتصال بالمتجر الآن. المنتجات المعروضة نسخة محفوظة سابقاً (آخر تحديث: ٣٠‏/١١‏/٢٠٢٦، ١٢:٠٠ م)، لذلك قد لا تكون الأس"
+  },
+  {
+   "id": "T6",
+   "name": "Cached data shown as not-updated; price/availability not confirmed; checkout blocked",
+   "scope": "order.html",
+   "ok": true,
+   "detail": "state=cached-stale submitDisabled=true"
+  },
+  {
+   "id": "T6",
+   "name": "Cached data shown as not-updated; price/availability not confirmed; checkout blocked",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "state=cached-stale buyDisabled=[true] structuredData=false"
+  },
+  {
+   "id": "T6",
+   "name": "Retry button reloads the catalog when Supabase is back",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "{\"state\":\"fresh\",\"notice\":false}"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: new visitor, allow, reopen settings, withdraw",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "new visitor: banner shown, analytics consent=false, analytics requests=0, allow saved, reopened from footer link, details open=true, withdrawn (denied)"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: returning visitor (granted) sees no banner; analytics follows the decision",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "bannerVisible=false analyticsConsent=true"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: returning visitor (denied) sees no banner; analytics follows the decision",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "bannerVisible=false analyticsConsent=false"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: new visitor, allow, reopen settings, withdraw",
+   "scope": "track-order.html",
+   "ok": true,
+   "detail": "new visitor: banner shown, analytics consent=false, analytics requests=0, allow saved, reopened from footer link, details open=true, withdrawn (denied)"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: returning visitor (granted) sees no banner; analytics follows the decision",
+   "scope": "track-order.html",
+   "ok": true,
+   "detail": "bannerVisible=false analyticsConsent=true"
+  },
+  {
+   "id": "T7",
+   "name": "Consent: returning visitor (denied) sees no banner; analytics follows the decision",
+   "scope": "track-order.html",
+   "ok": true,
+   "detail": "bannerVisible=false analyticsConsent=false"
+  },
+  {
+   "id": "T8",
+   "name": "Catalog favorite is stored in the unified wishlist (ibr20_wishlist_v2), legacy key not written",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"v2\":true,\"legacy\":null,\"heart\":\"♥\\n                                إزالة من المفضلة\"}"
+  },
+  {
+   "id": "T8",
+   "name": "Item removed on the wishlist page does not come back after reload",
+   "scope": "wishlist.html",
+   "ok": true,
+   "detail": "before=true afterReload=false"
+  },
+  {
+   "id": "T8",
+   "name": "Legacy 'ibr-favorites' is migrated once and deleted (no zombie items)",
+   "scope": "wishlist.html",
+   "ok": true,
+   "detail": "migrated=true legacyAfter=null zombieAfterRemove=false"
+  },
+  {
+   "id": "T8",
+   "name": "Product page shows a saved product as saved after reload (no accidental removal)",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "aria-pressed after 3 reloads: true,true,true"
+  },
+  {
+   "id": "T9",
+   "name": "Cart and order flow (success) with stubbed RPC",
+   "scope": "product→cart→order @390",
+   "ok": true,
+   "detail": "added, qty=2, order summary ok, stub RPC success: order number shown, cart cleared"
+  },
+  {
+   "id": "T9",
+   "name": "Cart and order flow (failure) with stubbed RPC",
+   "scope": "product→cart→order @390",
+   "ok": true,
+   "detail": "added, qty=2, order summary ok, stub RPC failure: cart kept, idempotency key kept, button re-enabled, message="
+  },
+  {
+   "id": "T10",
+   "name": "Assistant page loads (chat form, ibr-ai.css + handoff + header), no Sentry, no errors",
+   "scope": "ibr-ai.html @1366",
+   "ok": true,
+   "detail": "IBRAI=true css=css2?family=Tajawal:wght@400;500;700;800&display=swap,ibr-ai.css,ibr-ai-handoff.css,all.min.css,ibr-header.css,ibr-components.css,ibr-theme.css sentry=false aiCallsAtLoad=0 errors="
+  },
+  {
+   "id": "T10",
+   "name": "Assistant page loads (chat form, ibr-ai.css + handoff + header), no Sentry, no errors",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": "IBRAI=true css=css2?family=Tajawal:wght@400;500;700;800&display=swap,ibr-ai.css,ibr-ai-handoff.css,all.min.css,ibr-header.css,ibr-components.css,ibr-theme.css sentry=false aiCallsAtLoad=0 errors="
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "404.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "IBR20_about.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "account.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "cart.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "contact.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "discover.html @390",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "guides.html @390",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "help-center.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "ibr-ai.html @390",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "index.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "login.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "order.html @390",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "product.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "product.html @390",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "products.html @390",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "review.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "track-inquiry.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "track-order.html @390",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "T12",
+   "name": "Touch targets >= 44px (header, drawer, consent, retry)",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": "all >= 44px"
+  },
+  {
+   "id": "T12i",
+   "name": "Info: other interactive elements under 44px (Phase B scope)",
+   "scope": "wishlist.html @390",
+   "ok": true,
+   "detail": "0"
+  }
+ ]
+}

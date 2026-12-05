@@ -1,0 +1,109 @@
+PASS G1 [products.html?q=مكتب] Search: Arabic keyword → desk first
+PASS G1 [products.html?q=طاوله] Search: ة/ه normalisation
+PASS G1 [products.html?q=مكتبب] Search: typo tolerance
+PASS G1 [products.html?q=desk] Search: English synonym
+PASS G1 [products.html?q=كرسي للأطفال] Search: mixed intent (type + audience)
+PASS G1 [products.html?q=زززززز] Search: nonsense → no-results panel with a few labelled alternatives, not the whole catalog
+PASS G1 [products.html] Search: suggestions combobox with keyboard
+PASS G1 [products.html] Catalog URL state (?category & available) is applied
+PASS G2 [product→compare] Compare: add from product pages, view, differences only, remove
+PASS G2 [compare.html?ids=] Compare: shared ?ids= link, unavailable shown without add-to-cart, invalid ids ignored
+PASS G2 [compare.html @390] Compare: mobile shows cards instead of the wide table
+PASS G3 [product.html] Product: trust info, fit check (only with real dimensions), complements with reasons
+PASS G4 [discover.html] Advisor: guided flow → real products with reasons; preferences saved only by opt-in; clear
+PASS G4 [discover.html] Advisor: keyboard only (Tab + Enter) reaches results
+PASS G5 [ibr-ai.html] IBR AI: ?q= prefill (not sent), labelled real-catalog matches, nothing for small talk, message text never leaves the browser
+PASS G6 [products.html] Supabase down → clear error with retry; service back → retry loads the catalog
+PASS G6 [compare/discover] Compare and advisor stay usable from the saved catalog when Supabase is down
+PASS G7 [order.html] Order: inline field errors, focus on first invalid, no RPC while invalid
+PASS G7 [order→track] Order (stub success) → order number → tracking link pre-fills it
+PASS G8 [404.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [IBR20_about.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [account.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [cart.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [compare.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [contact.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [discover.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [guides.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [help-center.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [ibr-ai.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [index.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [login.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [order.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [product.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [products.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [review.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [track-inquiry.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [track-order.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [wishlist.html] A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids
+PASS G8 [index.html] Keyboard: Tab from page start reaches the menu and focus is visible
+PASS G9 [404.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [404.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [IBR20_about.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [IBR20_about.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [account.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [account.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [cart.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [cart.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [compare.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [compare.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [contact.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [contact.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [discover.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [discover.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [guides.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [guides.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [help-center.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [help-center.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [ibr-ai.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [ibr-ai.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [index.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [index.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [login.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [login.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [order.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [order.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [product.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [product.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [products.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [products.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [review.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [review.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [track-inquiry.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [track-inquiry.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [track-order.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [track-order.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [wishlist.html @desktop] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [wishlist.html @mobile] No page errors, console errors, local 404s, horizontal overflow
+PASS G9 [/a/b/missing] 404 page works from a nested path (root-absolute assets and links)
+PASS G9 [sitemap/robots] sitemap.xml lists only existing pages; robots.txt points to it
+PASS G10 [404.html] Title, description, robots, Open Graph
+PASS G10 [IBR20_about.html] Title, description, robots, Open Graph
+PASS G10 [account.html] Title, description, robots, Open Graph
+PASS G10 [cart.html] Title, description, robots, Open Graph
+PASS G10 [compare.html] Title, description, robots, Open Graph
+PASS G10 [contact.html] Title, description, robots, Open Graph
+PASS G10 [discover.html] Title, description, robots, Open Graph
+PASS G10 [guides.html] Title, description, robots, Open Graph
+PASS G10 [help-center.html] Title, description, robots, Open Graph
+PASS G10 [ibr-ai.html] Title, description, robots, Open Graph
+PASS G10 [index.html] Title, description, robots, Open Graph
+PASS G10 [login.html] Title, description, robots, Open Graph
+PASS G10 [order.html] Title, description, robots, Open Graph
+PASS G10 [product.html] Title, description, robots, Open Graph
+PASS G10 [products.html] Title, description, robots, Open Graph
+PASS G10 [review.html] Title, description, robots, Open Graph
+PASS G10 [track-inquiry.html] Title, description, robots, Open Graph
+PASS G10 [track-order.html] Title, description, robots, Open Graph
+PASS G10 [wishlist.html] Title, description, robots, Open Graph
+PASS G10 [product.html] Product JSON-LD from fresh data only (Product + Offer + Breadcrumb), none from stale cache
+PASS G11 [all frontend files] No secret keys in frontend (service_role, sk-, JWT secrets, private keys)
+PASS G11 [all pages] External links opened in a new tab use rel=noopener
+PASS G11 [ibr-ai-catalog.js, ibr-context.js, ibr-advisor.js] New modules never write chat text or personal data to storage
+PASS G12 [index.html] Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB {"dcl":153,"kb":394,"cls":0}
+PASS G12 [products.html] Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB {"dcl":127,"kb":489,"cls":0}
+PASS G12 [product.html] Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB {"dcl":190,"kb":477,"cls":0}
+PASS G12 [discover.html] Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB {"dcl":95,"kb":467,"cls":0}
+PASS G12 [compare.html] Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB {"dcl":112,"kb":451,"cls":0}
+
+107/107 passed

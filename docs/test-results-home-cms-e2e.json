@@ -1,0 +1,331 @@
+{
+  "when": "2026-12-03T23:16:10.173Z",
+  "pass": 54,
+  "total": 54,
+  "results": [
+    {
+      "id": "HA1",
+      "name": "Homepage CMS opens for admin (8 tabs, remote mode, no JS errors)",
+      "ok": true,
+      "detail": "المعاينة والسلامة|البنر الرئيسي|الأقسام والترتيب|المنتجات المعروضة|مكتبة الصور|النصوص والروابط|مواعيد الظهور|السجل والإصدارات "
+    },
+    {
+      "id": "HA1b",
+      "name": "Unified sidebar links to both new pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HA2",
+      "name": "Image upload: invalid type rejected, PNG uploaded to the existing media bucket and previewed",
+      "ok": true,
+      "detail": "نوع الملف غير مسموح. المسموح: JPG وPNG وWebP وAVIF فقط. | https://img.test/media/home/2026-12/1796339648666-227c0b1c-84bd-4de2-9897-32e7b00806e2.png"
+    },
+    {
+      "id": "HA3",
+      "name": "Banner form: unsafe javascript: link flagged; title/subtitle/CTA/alt editable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HA4",
+      "name": "Banner card shows the new banner",
+      "ok": true,
+      "detail": "عرض الشتاء (اختبار)"
+    },
+    {
+      "id": "HA5",
+      "name": "Product picker: search by name, manual order (▲), unavailable flagged, section enabled",
+      "ok": true,
+      "detail": "{\"type\":\"manual\",\"product_ids\":[\"00000000-0000-4000-8000-000000000022\",\"00000000-0000-4000-8000-000000000021\",\"00000000-0000-4000-8000-000000000014\"],\"category_slug\":\"\"}"
+    },
+    {
+      "id": "HA6",
+      "name": "Sections reordered with arrows and a builtin section hidden (not deletable)",
+      "ok": true,
+      "detail": "rails,products,benefits,ai,about,guide(off),recent,recommendations"
+    },
+    {
+      "id": "HA7",
+      "name": "Save draft stores a draft only (nothing published yet) + audit entry",
+      "ok": true,
+      "detail": "[[1,\"draft\"]]"
+    },
+    {
+      "id": "HA8",
+      "name": "Storefront unchanged before publish (draft is not public)",
+      "ok": true,
+      "detail": "{\"src\":\"live\",\"managed\":0}"
+    },
+    {
+      "id": "HA9",
+      "name": "Preview renders the unpublished draft inside the real homepage",
+      "ok": true,
+      "detail": "{\"preview\":true,\"src\":\"preview\",\"managed\":[\"مختارات الورشة (اختبار)\\nعرض الكل\\n←\\n›\\n‹\\nأثاث الأطفال\\nسرير أطفال رقم 22 (اختبار)\\n٣٢٠ ر.س\\nأضف للسلة\\nاشترِ الآن\\n♡\\nأطقم الطاو\"],\"recTitle\":\"مختارات تناسب ذوقك (اختبار)\",\"store\":null}"
+    },
+    {
+      "id": "HA10",
+      "name": "Health check runs (validation + links + images + live preview) and reports results",
+      "ok": true,
+      "detail": "قسم \"مختارات الورشة (اختبار)\": 1 منتج غير متاح أو غير موجود (سيُستبعد تلقائياً) | البنر 1 (كمبيوتر): عرض الصورة 400px — يُفضَّل 1600px أو أكثر | المعاينة: قسم \"مختارات جديدة\" بلا منتجات متاحة فأُخفي | المعاينة: قسم \"مختارات الورشة (اختبار)\" بلا منتجات متاحة فأُخفي"
+    },
+    {
+      "id": "HA11",
+      "name": "Publish creates the published version with who/when + audit",
+      "ok": true,
+      "detail": "{\"id\":1,\"by\":\"admin@test.local\"}"
+    },
+    {
+      "id": "HA12",
+      "name": "Storefront reflects publish: banner title/CTA from CMS",
+      "ok": true,
+      "detail": "مرحباً بك في\nIBR20\n\nIBR20 · للأثاث الخشبي\n\nعرض الشتاء (اختبار)\n\nمكاتب خشبية بخصم لفترة محدودة\n\nتسوّق المكاتب\n←\n‹\n›\nالرئيسية\nالمنتجات\nمن نحن\nاطلب تصميمك الخاص\nال"
+    },
+    {
+      "id": "HA13",
+      "name": "Storefront: product section in chosen order; unavailable product hidden; live prices",
+      "ok": true,
+      "detail": "[\"00000000-0000-4000-8000-000000000022\",\"00000000-0000-4000-8000-000000000021\"]"
+    },
+    {
+      "id": "HA14",
+      "name": "Storefront: edited section title, new order, hidden section gone without a gap",
+      "ok": true,
+      "detail": "rails,products-59efcc6d,benefits,ai,about,recommendations"
+    },
+    {
+      "id": "HA15",
+      "name": "Storefront after publish: no JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HA16",
+      "name": "Second publish hides the about section on the store",
+      "ok": true,
+      "detail": "rails,products-59efcc6d,benefits,ai,recommendations"
+    },
+    {
+      "id": "HA17",
+      "name": "Rollback publishes the previous version as a new version (store shows about again)",
+      "ok": true,
+      "detail": "{\"rows\":2,\"src\":1,\"order\":[\"rails\",\"products-59efcc6d\",\"benefits\",\"ai\",\"about\",\"recommendations\"]}"
+    },
+    {
+      "id": "HA18",
+      "name": "Change log shows who and when for save/publish/rollback",
+      "ok": true,
+      "detail": "استرجاع · ٠٤‏/١٢‏/٢٠٢٦، ٢:١٤ ص · admin@test.local · #3 / نشر · ٠٤‏/١٢‏/٢٠٢٦، ٢:١٤ ص · admin@test.local · #2 / حفظ مسودة · ٠٤‏/١٢‏/٢٠٢٦، ٢:١٤ ص · admin@test.local · #2"
+    },
+    {
+      "id": "HA19",
+      "name": "Media library shows usage; delete is blocked for images used in published content",
+      "ok": true,
+      "detail": "[{\"used\":true,\"del\":true}]"
+    },
+    {
+      "id": "HA20",
+      "name": "Homepage admin: no JS errors through the whole journey",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HC1",
+      "name": "Campaigns page opens (9 tabs, no JS errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HC2",
+      "name": "Campaign created, rails reordered, published",
+      "ok": true,
+      "detail": "r1,r3,r2"
+    },
+    {
+      "id": "HC3",
+      "name": "Store: campaign on rail 1 (pinned product first, campaign title, locked = no personal items)",
+      "ok": true,
+      "detail": "{\"r1\":[{\"id\":\"00000000-0000-4000-8000-000000000033\",\"source\":\"campaign\"},{\"id\":\"00000000-0000-4000-8000-000000000006\",\"source\":\"campaign\"},{\"id\":\"00000000-0000-4000-8000-000000000004\",\"source\":\"campaign\"},{\"id\":\"00000000-0000-4000-8000-000000000002\",\"source\":\"campaign\"},{\"id\":\"00000000-0000-4000-8000-000000000040\",\"source\":\"campaign\"},{\"id\":\"00000000-0000-4000-8000-000000000035\",\"source\":\"campaign"
+    },
+    {
+      "id": "HC4",
+      "name": "Store: rails follow the admin order (r1, r3, r2) with no duplicates across rails or recommendations",
+      "ok": true,
+      "detail": "r1,r3,r2 recs=2"
+    },
+    {
+      "id": "HC5",
+      "name": "Calendar shows the active campaign",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HC6",
+      "name": "Performance tab without SQL 009 says 'unavailable' (never shows zeros)",
+      "ok": true,
+      "detail": "اليوم\nأمس\n7 أيام\n30 يوماً\nهذا الشهر\nالشهر الماضي\nمخصص\n⊘\nتقارير الحملات غير متاحة بعد\nلم يُطبَّق ملف SQL 009 (تقارير الحملات) بعد. تُجمع المشاهدات والنقرات الآن "
+    },
+    {
+      "id": "HC7",
+      "name": "Assistant gives rule-based suggestions only",
+      "ok": true,
+      "detail": "لا توجد حملات مجدولة قادمة؛ التخطيط المسبق يمنع فراغ الأشرطة."
+    },
+    {
+      "id": "HC8",
+      "name": "Preview by persona explains each item's source",
+      "ok": true,
+      "detail": "التخصيص مفعّل لهذا العميل (أبرز الاهتمامات: kids-furniture)\n\nدفء الخشب هذا الشتاء — 8 منتج (8 إداري / 0 شخصي) · حملة: حملة الشتاء (اختبار)\nمختارة لك — 8 منتج (5 إداري / 3 شخصي)\nقد يناسب مساحتك — 8 منت"
+    },
+    {
+      "id": "HC9",
+      "name": "Campaigns admin: no JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HJ1",
+      "name": "Customer sees banner, sections and 3 rails",
+      "ok": true,
+      "detail": "{\"r1\":8,\"r3\":8,\"r2\":8}"
+    },
+    {
+      "id": "HJ2",
+      "name": "Recommendations shown and not duplicated by rails",
+      "ok": true,
+      "detail": "recs=2"
+    },
+    {
+      "id": "HJ3",
+      "name": "Add to cart from a rail uses the existing cart (ibr-cart)",
+      "ok": true,
+      "detail": "[{\"id\":\"00000000-0000-4000-8000-000000000028\",\"qty\":1}]"
+    },
+    {
+      "id": "HJ4",
+      "name": "Wishlist heart uses the existing wishlist (ibr20_wishlist_v2)",
+      "ok": true,
+      "detail": "{\"version\":2,\"lists\":[{\"id\":\"default\",\"name\":\"قائمتي المفضلة\",\"description\":\"المنتجات التي اخترتها بعناية\",\"createdAt\":1"
+    },
+    {
+      "id": "HJ5",
+      "name": "Opening a product goes to product.html",
+      "ok": true,
+      "detail": "product.html?id=00000000-0000-4000-8000-000000000036"
+    },
+    {
+      "id": "HJ6",
+      "name": "Buy now adds to cart and opens cart.html (no real purchase made)",
+      "ok": true,
+      "detail": "cart.html"
+    },
+    {
+      "id": "HJ7",
+      "name": "Customer journey: no JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HT1",
+      "name": "Viewable impressions sent as recommendation_shown with encoded placement (zone|campaign|source)",
+      "ok": true,
+      "detail": "posts=7"
+    },
+    {
+      "id": "HT2",
+      "name": "Add-to-cart recorded through the existing analytics; no names/phones in payloads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "HT3",
+      "name": "No analytics sent without consent",
+      "ok": true,
+      "detail": "posts=0"
+    },
+    {
+      "id": "HL1",
+      "name": "Before SQL 008: local draft mode, publish disabled, draft saved in this browser, zero DB writes",
+      "ok": true,
+      "detail": "writes=0 "
+    },
+    {
+      "id": "HL2",
+      "name": "Preview works in local mode",
+      "ok": true,
+      "detail": "preview"
+    },
+    {
+      "id": "HP1",
+      "name": "admin-homepage.html [not_admin] shows nothing and redirects",
+      "ok": true,
+      "detail": "admin.html"
+    },
+    {
+      "id": "HP1",
+      "name": "admin-campaigns.html [not_admin] shows nothing and redirects",
+      "ok": true,
+      "detail": "admin.html"
+    },
+    {
+      "id": "HP1",
+      "name": "admin-homepage.html [logged_out] shows nothing and redirects",
+      "ok": true,
+      "detail": "admin.html"
+    },
+    {
+      "id": "HP1",
+      "name": "admin-campaigns.html [logged_out] shows nothing and redirects",
+      "ok": true,
+      "detail": "admin.html"
+    },
+    {
+      "id": "HR1",
+      "name": "Performance with report: KPIs, per rail/source table, personal vs admin",
+      "ok": true,
+      "detail": "١٬٤٤٠ | ٨٠ | ٧ / ١٢ | ٤٬٢٠٠ ر.س"
+    },
+    {
+      "id": "HR2",
+      "name": "Assistant flags low CTR rail from real numbers (suggestion only)",
+      "ok": true,
+      "detail": "لا توجد حملة نشطة. يمكن تجربة قالب \"وصل حديثاً\" أو \"اختيارات IBR20\". | الشريط الثالث (إداري): نسبة نقر منخفضة (0.26%) — جرّب عنواناً أو منتجات مختلفة."
+    },
+    {
+      "id": "HF1",
+      "name": "Supabase down: homepage keeps default sections, no empty rails box, no JS errors",
+      "ok": true,
+      "detail": "ai,benefits,about,guide,recommendations "
+    },
+    {
+      "id": "HF2",
+      "name": "Broken product images: cards keep their layout, no JS errors",
+      "ok": true,
+      "detail": "cards=24"
+    },
+    {
+      "id": "HF3",
+      "name": "Ended banner/section not shown; all-unavailable section hidden; no gap",
+      "ok": true,
+      "detail": "[\"\",\"\"]"
+    },
+    {
+      "id": "HM1",
+      "name": "Mobile 390px homepage: no horizontal overflow, no JS errors",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "id": "HM2",
+      "name": "Mobile 390px admin-homepage.html: no horizontal overflow, no JS errors",
+      "ok": true,
+      "detail": "overflow=0 "
+    },
+    {
+      "id": "HM2",
+      "name": "Mobile 390px admin-campaigns.html: no horizontal overflow, no JS errors",
+      "ok": true,
+      "detail": "overflow=0 "
+    }
+  ]
+}

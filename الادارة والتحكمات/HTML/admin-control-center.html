@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="same-origin">
+    <title>مركز التحكم | مركز تحكم IBR20</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="../CSS/ibr-admin-foundation.css">
+    <!-- نفس مكتبة Supabase المستخدمة في بقية صفحات الإدارة (يُقترح تثبيت الإصدار: انظر تقرير التدقيق) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js" defer></script>
+    <script src="../js/admin-common.js" defer></script>
+    <script src="../js/admin-page-guard.js" defer></script>
+    <script src="../js/admin-metrics.js" defer></script>
+    <script src="../js/admin-data.js" defer></script>
+    <script src="../js/admin-modules.js" defer></script>
+    <script src="../js/admin-foundation.js" defer></script>
+    <script src="../js/page-control-center.js" defer></script>
+</head>
+<body class="cc-body">
+    <a class="cc-skip" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="cc-guard" data-admin-loading role="status" aria-live="polite">
+        <div><span class="cc-spinner" aria-hidden="true"></span><p>جارٍ التحقق من صلاحية الدخول...</p></div>
+    </div>
+    <div class="cc-layout" data-cc-shell data-admin-content hidden>
+        <main class="cc-main" id="main" data-cc-main tabindex="-1">
+            <div class="cc-topbar">
+                <button type="button" class="cc-menu-btn" data-cc-menu aria-controls="ccSidebar" aria-expanded="false" aria-label="القائمة">☰</button>
+                <div><h1>مركز التحكم</h1><p>أولويات اليوم، المؤشرات الرئيسية، وملخص الحالة — كل رقم يوضح مصدره.</p></div>
+                <div data-cc-range></div>
+            </div>
+            <div data-cc-banner></div>
+            <section aria-labelledby="kpiTitle"><h2 id="kpiTitle" class="cc-visually-hidden">المؤشرات الرئيسية</h2><div class="cc-grid cc-grid-4" data-cc-kpis></div></section>
+            <div class="cc-grid cc-grid-2 cc-section">
+                <section class="cc-card" aria-labelledby="prioTitle"><header><h2 id="prioTitle">الأولويات والتنبيهات</h2><p>قواعد شفافة مرتبة حسب الأهمية</p></header><div data-cc-priorities></div></section>
+                <section class="cc-card cc-assistant" aria-labelledby="asTitle"><header><h2 id="asTitle">ملخص المساعد الإداري</h2><span class="cc-pill" data-tone="muted">قواعد، دون ذكاء اصطناعي</span></header><div data-cc-assistant></div></section>
+            </div>
+            <div class="cc-grid cc-grid-2 cc-section">
+                <section class="cc-card" aria-labelledby="salesTitle"><header><h2 id="salesTitle">المبيعات اليومية</h2><p data-cc-sales-src></p></header><div data-cc-sales></div></section>
+                <section class="cc-card" aria-labelledby="statusTitle"><header><h2 id="statusTitle">حالات الطلبات في الفترة</h2></header><div data-cc-status></div></section>
+            </div>
+            <div class="cc-grid cc-grid-3 cc-section">
+                <section class="cc-card" aria-labelledby="svcTitle"><header><h2 id="svcTitle">خدمة العملاء</h2></header><div data-cc-service></div></section>
+                <section class="cc-card" aria-labelledby="revTitle"><header><h2 id="revTitle">التقييمات</h2></header><div data-cc-reviews></div></section>
+                <section class="cc-card" aria-labelledby="dqTitle"><header><h2 id="dqTitle">جودة بيانات المنتجات</h2><a class="cc-btn" href="admin-system.html#quality">التفاصيل</a></header><div data-cc-quality></div></section>
+            </div>
+            <section class="cc-section" aria-labelledby="modTitle"><h2 id="modTitle">وحدات مركز التحكم</h2><div class="cc-modules" data-cc-modules></div></section>
+        </main>
+    </div>
+</body>
+</html>

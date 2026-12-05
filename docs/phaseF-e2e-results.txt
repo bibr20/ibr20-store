@@ -1,0 +1,296 @@
+PASS T1 [404.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [404.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [IBR20_about.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [IBR20_about.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [account.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [account.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [cart.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [cart.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [compare.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [compare.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [contact.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [contact.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [discover.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [discover.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [guides.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [guides.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [help-center.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [help-center.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [ibr-ai.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [ibr-ai.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [index.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [index.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [login.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [login.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [order.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [order.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [product.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [product.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [products.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [products.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [review.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [review.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [track-inquiry.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [track-inquiry.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [track-order.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [track-order.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T1 [wishlist.html @390] Mobile menu: open/close by toggle, backdrop, Escape, link; scroll lock; focus
+PASS T1 [wishlist.html @1366] Desktop menu: visible, dropdowns open by click and close by Escape, current page marked
+PASS T3 [404.html @1366] No uncaught JavaScript errors
+PASS T4 [404.html @1366] No local file returns 404
+PASS T11 [404.html @1366] No horizontal overflow
+PASS T2 [404.html @1366] Internal links point to existing files
+PASS T5 [404.html @1366] No invented sample products on screen
+PASS T3 [IBR20_about.html @1366] No uncaught JavaScript errors
+PASS T4 [IBR20_about.html @1366] No local file returns 404
+PASS T11 [IBR20_about.html @1366] No horizontal overflow
+PASS T2 [IBR20_about.html @1366] Internal links point to existing files
+PASS T5 [IBR20_about.html @1366] No invented sample products on screen
+PASS T3 [account.html @1366] No uncaught JavaScript errors
+PASS T4 [account.html @1366] No local file returns 404
+PASS T11 [account.html @1366] No horizontal overflow
+PASS T2 [account.html @1366] Internal links point to existing files
+PASS T5 [account.html @1366] No invented sample products on screen
+PASS T3 [cart.html @1366] No uncaught JavaScript errors
+PASS T4 [cart.html @1366] No local file returns 404
+PASS T11 [cart.html @1366] No horizontal overflow
+PASS T2 [cart.html @1366] Internal links point to existing files
+PASS T5 [cart.html @1366] No invented sample products on screen
+PASS T3 [compare.html @1366] No uncaught JavaScript errors
+PASS T4 [compare.html @1366] No local file returns 404
+PASS T11 [compare.html @1366] No horizontal overflow
+PASS T2 [compare.html @1366] Internal links point to existing files
+PASS T5 [compare.html @1366] No invented sample products on screen
+PASS T3 [contact.html @1366] No uncaught JavaScript errors
+PASS T4 [contact.html @1366] No local file returns 404
+PASS T11 [contact.html @1366] No horizontal overflow
+PASS T2 [contact.html @1366] Internal links point to existing files
+PASS T5 [contact.html @1366] No invented sample products on screen
+PASS T3 [discover.html @1366] No uncaught JavaScript errors
+PASS T4 [discover.html @1366] No local file returns 404
+PASS T11 [discover.html @1366] No horizontal overflow
+PASS T2 [discover.html @1366] Internal links point to existing files
+PASS T5 [discover.html @1366] No invented sample products on screen
+PASS T3 [guides.html @1366] No uncaught JavaScript errors
+PASS T4 [guides.html @1366] No local file returns 404
+PASS T11 [guides.html @1366] No horizontal overflow
+PASS T2 [guides.html @1366] Internal links point to existing files
+PASS T5 [guides.html @1366] No invented sample products on screen
+PASS T3 [help-center.html @1366] No uncaught JavaScript errors
+PASS T4 [help-center.html @1366] No local file returns 404
+PASS T11 [help-center.html @1366] No horizontal overflow
+PASS T2 [help-center.html @1366] Internal links point to existing files
+PASS T5 [help-center.html @1366] No invented sample products on screen
+PASS T3 [ibr-ai.html @1366] No uncaught JavaScript errors
+PASS T4 [ibr-ai.html @1366] No local file returns 404
+PASS T11 [ibr-ai.html @1366] No horizontal overflow
+PASS T2 [ibr-ai.html @1366] Internal links point to existing files
+PASS T5 [ibr-ai.html @1366] No invented sample products on screen
+PASS T3 [index.html @1366] No uncaught JavaScript errors
+PASS T4 [index.html @1366] No local file returns 404
+PASS T11 [index.html @1366] No horizontal overflow
+PASS T2 [index.html @1366] Internal links point to existing files
+PASS T5 [index.html @1366] No invented sample products on screen
+PASS T3 [login.html @1366] No uncaught JavaScript errors
+PASS T4 [login.html @1366] No local file returns 404
+PASS T11 [login.html @1366] No horizontal overflow
+PASS T2 [login.html @1366] Internal links point to existing files
+PASS T5 [login.html @1366] No invented sample products on screen
+PASS T3 [order.html @1366] No uncaught JavaScript errors
+PASS T4 [order.html @1366] No local file returns 404
+PASS T11 [order.html @1366] No horizontal overflow
+PASS T2 [order.html @1366] Internal links point to existing files
+PASS T5 [order.html @1366] No invented sample products on screen
+PASS T3 [product.html?id=00000000-0000-4000-8000-000000000001 @1366] No uncaught JavaScript errors
+PASS T4 [product.html?id=00000000-0000-4000-8000-000000000001 @1366] No local file returns 404
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000001 @1366] No horizontal overflow
+PASS T2 [product.html?id=00000000-0000-4000-8000-000000000001 @1366] Internal links point to existing files
+PASS T5 [product.html?id=00000000-0000-4000-8000-000000000001 @1366] No invented sample products on screen
+PASS T3 [product.html?slug=test-product-3 @1366] No uncaught JavaScript errors
+PASS T4 [product.html?slug=test-product-3 @1366] No local file returns 404
+PASS T11 [product.html?slug=test-product-3 @1366] No horizontal overflow
+PASS T2 [product.html?slug=test-product-3 @1366] Internal links point to existing files
+PASS T5 [product.html?slug=test-product-3 @1366] No invented sample products on screen
+PASS T3 [product.html?id=00000000-0000-4000-8000-000000000999 @1366] No uncaught JavaScript errors
+PASS T4 [product.html?id=00000000-0000-4000-8000-000000000999 @1366] No local file returns 404
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000999 @1366] No horizontal overflow
+PASS T2 [product.html?id=00000000-0000-4000-8000-000000000999 @1366] Internal links point to existing files
+PASS T5 [product.html?id=00000000-0000-4000-8000-000000000999 @1366] No invented sample products on screen
+PASS T3 [products.html @1366] No uncaught JavaScript errors
+PASS T4 [products.html @1366] No local file returns 404
+PASS T11 [products.html @1366] No horizontal overflow
+PASS T2 [products.html @1366] Internal links point to existing files
+PASS T5 [products.html @1366] No invented sample products on screen
+PASS T3 [review.html @1366] No uncaught JavaScript errors
+PASS T3i [review.html @1366] Info: handled errors logged with console.error
+PASS T4 [review.html @1366] No local file returns 404
+PASS T11 [review.html @1366] No horizontal overflow
+PASS T2 [review.html @1366] Internal links point to existing files
+PASS T5 [review.html @1366] No invented sample products on screen
+PASS T3 [track-inquiry.html @1366] No uncaught JavaScript errors
+PASS T4 [track-inquiry.html @1366] No local file returns 404
+PASS T11 [track-inquiry.html @1366] No horizontal overflow
+PASS T2 [track-inquiry.html @1366] Internal links point to existing files
+PASS T5 [track-inquiry.html @1366] No invented sample products on screen
+PASS T3 [track-order.html @1366] No uncaught JavaScript errors
+PASS T4 [track-order.html @1366] No local file returns 404
+PASS T11 [track-order.html @1366] No horizontal overflow
+PASS T2 [track-order.html @1366] Internal links point to existing files
+PASS T5 [track-order.html @1366] No invented sample products on screen
+PASS T3 [wishlist.html @1366] No uncaught JavaScript errors
+PASS T4 [wishlist.html @1366] No local file returns 404
+PASS T11 [wishlist.html @1366] No horizontal overflow
+PASS T2 [wishlist.html @1366] Internal links point to existing files
+PASS T5 [wishlist.html @1366] No invented sample products on screen
+PASS T3 [404.html @390] No uncaught JavaScript errors
+PASS T4 [404.html @390] No local file returns 404
+PASS T11 [404.html @390] No horizontal overflow
+PASS T3 [IBR20_about.html @390] No uncaught JavaScript errors
+PASS T4 [IBR20_about.html @390] No local file returns 404
+PASS T11 [IBR20_about.html @390] No horizontal overflow
+PASS T3 [account.html @390] No uncaught JavaScript errors
+PASS T4 [account.html @390] No local file returns 404
+PASS T11 [account.html @390] No horizontal overflow
+PASS T3 [cart.html @390] No uncaught JavaScript errors
+PASS T4 [cart.html @390] No local file returns 404
+PASS T11 [cart.html @390] No horizontal overflow
+PASS T3 [compare.html @390] No uncaught JavaScript errors
+PASS T4 [compare.html @390] No local file returns 404
+PASS T11 [compare.html @390] No horizontal overflow
+PASS T3 [contact.html @390] No uncaught JavaScript errors
+PASS T4 [contact.html @390] No local file returns 404
+PASS T11 [contact.html @390] No horizontal overflow
+PASS T3 [discover.html @390] No uncaught JavaScript errors
+PASS T4 [discover.html @390] No local file returns 404
+PASS T11 [discover.html @390] No horizontal overflow
+PASS T3 [guides.html @390] No uncaught JavaScript errors
+PASS T4 [guides.html @390] No local file returns 404
+PASS T11 [guides.html @390] No horizontal overflow
+PASS T3 [help-center.html @390] No uncaught JavaScript errors
+PASS T4 [help-center.html @390] No local file returns 404
+PASS T11 [help-center.html @390] No horizontal overflow
+PASS T3 [ibr-ai.html @390] No uncaught JavaScript errors
+PASS T4 [ibr-ai.html @390] No local file returns 404
+PASS T11 [ibr-ai.html @390] No horizontal overflow
+PASS T3 [index.html @390] No uncaught JavaScript errors
+PASS T4 [index.html @390] No local file returns 404
+PASS T11 [index.html @390] No horizontal overflow
+PASS T3 [login.html @390] No uncaught JavaScript errors
+PASS T4 [login.html @390] No local file returns 404
+PASS T11 [login.html @390] No horizontal overflow
+PASS T3 [order.html @390] No uncaught JavaScript errors
+PASS T4 [order.html @390] No local file returns 404
+PASS T11 [order.html @390] No horizontal overflow
+PASS T3 [product.html?id=00000000-0000-4000-8000-000000000001 @390] No uncaught JavaScript errors
+PASS T4 [product.html?id=00000000-0000-4000-8000-000000000001 @390] No local file returns 404
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000001 @390] No horizontal overflow
+PASS T3 [product.html?slug=test-product-3 @390] No uncaught JavaScript errors
+PASS T4 [product.html?slug=test-product-3 @390] No local file returns 404
+PASS T11 [product.html?slug=test-product-3 @390] No horizontal overflow
+PASS T3 [product.html?id=00000000-0000-4000-8000-000000000999 @390] No uncaught JavaScript errors
+PASS T4 [product.html?id=00000000-0000-4000-8000-000000000999 @390] No local file returns 404
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000999 @390] No horizontal overflow
+PASS T3 [products.html @390] No uncaught JavaScript errors
+PASS T4 [products.html @390] No local file returns 404
+PASS T11 [products.html @390] No horizontal overflow
+PASS T3 [review.html @390] No uncaught JavaScript errors
+PASS T3i [review.html @390] Info: handled errors logged with console.error
+PASS T4 [review.html @390] No local file returns 404
+PASS T11 [review.html @390] No horizontal overflow
+PASS T3 [track-inquiry.html @390] No uncaught JavaScript errors
+PASS T4 [track-inquiry.html @390] No local file returns 404
+PASS T11 [track-inquiry.html @390] No horizontal overflow
+PASS T3 [track-order.html @390] No uncaught JavaScript errors
+PASS T4 [track-order.html @390] No local file returns 404
+PASS T11 [track-order.html @390] No horizontal overflow
+PASS T3 [wishlist.html @390] No uncaught JavaScript errors
+PASS T4 [wishlist.html @390] No local file returns 404
+PASS T11 [wishlist.html @390] No horizontal overflow
+PASS T11 [404.html @320] No horizontal overflow
+PASS T11 [IBR20_about.html @320] No horizontal overflow
+PASS T11 [account.html @320] No horizontal overflow
+PASS T11 [cart.html @320] No horizontal overflow
+PASS T11 [compare.html @320] No horizontal overflow
+PASS T11 [contact.html @320] No horizontal overflow
+PASS T11 [discover.html @320] No horizontal overflow
+PASS T11 [guides.html @320] No horizontal overflow
+PASS T11 [help-center.html @320] No horizontal overflow
+PASS T11 [ibr-ai.html @320] No horizontal overflow
+PASS T11 [index.html @320] No horizontal overflow
+PASS T11 [login.html @320] No horizontal overflow
+PASS T11 [order.html @320] No horizontal overflow
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000001 @320] No horizontal overflow
+PASS T11 [product.html?slug=test-product-3 @320] No horizontal overflow
+PASS T11 [product.html?id=00000000-0000-4000-8000-000000000999 @320] No horizontal overflow
+PASS T11 [products.html @320] No horizontal overflow
+PASS T11 [review.html @320] No horizontal overflow
+PASS T11 [track-inquiry.html @320] No horizontal overflow
+PASS T11 [track-order.html @320] No horizontal overflow
+PASS T11 [wishlist.html @320] No horizontal overflow
+PASS T5 [index.html] Supabase unavailable (library blocked): clear error, no fake data, cart kept
+PASS T5 [cart.html] Supabase unavailable (library blocked): clear error, no fake data, cart kept
+PASS T5 [order.html] Supabase unavailable (library blocked): clear error, no fake data, cart kept
+PASS T5 [products.html] Supabase unavailable (library blocked): clear error, no fake data, cart kept
+PASS T5 [index.html] Supabase unavailable (API error): clear error, no fake data, cart kept
+PASS T5 [cart.html] Supabase unavailable (API error): clear error, no fake data, cart kept
+PASS T5 [order.html] Supabase unavailable (API error): clear error, no fake data, cart kept
+PASS T5 [products.html] Supabase unavailable (API error): clear error, no fake data, cart kept
+PASS T6 [index.html] Cached data shown as not-updated; price/availability not confirmed; checkout blocked
+PASS T6 [cart.html] Cached data shown as not-updated; price/availability not confirmed; checkout blocked
+PASS T6 [order.html] Cached data shown as not-updated; price/availability not confirmed; checkout blocked
+PASS T6 [product.html] Cached data shown as not-updated; price/availability not confirmed; checkout blocked
+PASS T6 [cart.html] Retry button reloads the catalog when Supabase is back
+PASS T7 [cart.html] Consent: new visitor, allow, reopen settings, withdraw
+PASS T7 [cart.html] Consent: returning visitor (granted) sees no banner; analytics follows the decision
+PASS T7 [cart.html] Consent: returning visitor (denied) sees no banner; analytics follows the decision
+PASS T7 [track-order.html] Consent: new visitor, allow, reopen settings, withdraw
+PASS T7 [track-order.html] Consent: returning visitor (granted) sees no banner; analytics follows the decision
+PASS T7 [track-order.html] Consent: returning visitor (denied) sees no banner; analytics follows the decision
+PASS T8 [products.html] Catalog favorite is stored in the unified wishlist (ibr20_wishlist_v2), legacy key not written
+PASS T8 [wishlist.html] Item removed on the wishlist page does not come back after reload
+PASS T8 [wishlist.html] Legacy 'ibr-favorites' is migrated once and deleted (no zombie items)
+PASS T8 [product.html] Product page shows a saved product as saved after reload (no accidental removal)
+PASS T9 [product→cart→order @390] Cart and order flow (success) with stubbed RPC
+PASS T9 [product→cart→order @390] Cart and order flow (failure) with stubbed RPC
+PASS T10 [ibr-ai.html @1366] Assistant page loads (chat form, ibr-ai.css + handoff + header), no Sentry, no errors
+PASS T10 [ibr-ai.html @390] Assistant page loads (chat form, ibr-ai.css + handoff + header), no Sentry, no errors
+PASS T12 [404.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [404.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [IBR20_about.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [IBR20_about.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [account.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [account.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [cart.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [cart.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [compare.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [compare.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [contact.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [contact.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [discover.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [discover.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [guides.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [guides.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [help-center.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [help-center.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [ibr-ai.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [ibr-ai.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [index.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [index.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [login.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [login.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [order.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [order.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [product.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [product.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [products.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [products.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [review.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [review.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [track-inquiry.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [track-inquiry.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [track-order.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [track-order.html @390] Info: other interactive elements under 44px (Phase B scope)
+PASS T12 [wishlist.html @390] Touch targets >= 44px (header, drawer, consent, retry)
+PASS T12i [wishlist.html @390] Info: other interactive elements under 44px (Phase B scope)
+
+294/294 passed

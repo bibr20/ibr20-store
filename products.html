@@ -1,0 +1,3199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <meta name="theme-color" content="#68452e">
+
+    <script src="assets/js/ibr-sentry.js"></script>
+
+    <meta name="description"
+    content="تصفح منتجات متجر IBR20 المتنوعة من المكاتب والكراسي والطاولات والأطقم وأثاث الأطفال وحوامل النباتات. اكتشف التصاميم وابحث عن المنتج المناسب لاحتياجاتك.">
+
+    <title>جميع المنتجات | متجر IBR20</title>   
+<!-- IBR20 — SEO / Social Sharing -->
+<meta name="ibr-seo" data-ibr-seo="1" content="phase-f">
+<meta name="robots" content="index,follow">
+
+<link rel="canonical" href="https://ibr20.store/products.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibr20.store/products.html">
+<meta property="og:title" content="جميع المنتجات | متجر IBR20">
+<meta property="og:description"
+    content="اكتشف منتجات متجر IBR20 المتنوعة من المكاتب والكراسي والطاولات والأطقم وأثاث الأطفال وحوامل النباتات. تصفح الفئات وابحث عن المنتج المناسب لك.">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:site_name" content="متجر IBR20">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="جميع المنتجات | متجر IBR20">
+<meta name="twitter:description"
+    content="تصفح منتجات متجر IBR20 المتنوعة واكتشف الفئات والتصاميم المختلفة.">
+
+    <style>
+        /* =====================================
+           بطاقة المنتج والصورة
+        ===================================== */
+
+                /* =====================================
+           البطاقة كاملة قابلة للضغط (Stretched link)
+           رابط اسم المنتج يمتد فوق البطاقة عبر ::after؛ الأزرار والقوائم
+           والروابط الأخرى فوقه (z-index) فتؤدي وظيفتها دون فتح التفاصيل.
+           لا عناصر تفاعلية متداخلة في الـDOM.
+        ===================================== */
+        .product-card.is-clickable {
+            position: relative;
+            cursor: pointer;
+        }
+
+                /* product-info كانت position:relative فتحصر الطبقة في منطقة النص؛
+           نجعلها static ليمتد الرابط على البطاقة كاملة (لا عناصر مطلقة داخلها) */
+        .product-card.is-clickable .product-info {
+            position: static;
+        }
+
+                /* رابط نصي داخل العنوان: لا يرث حد اللمس العام للروابط (44px) لأن البطاقة كلها هي هدف اللمس */
+        .product-card.is-clickable .product-card-link {
+            display: inline;
+            min-width: 0;
+            min-height: 0;
+            padding: 0;
+            color: inherit;
+            font: inherit;
+            text-decoration: none;
+        }
+
+        .product-card.is-clickable .product-card-link::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            border-radius: inherit;
+        }
+
+                .product-card.is-clickable .product-actions,
+        .product-card.is-clickable .product-info a:not(.product-card-link),
+        .product-card.is-clickable .product-info button {
+            position: relative;
+            z-index: 2;
+        }
+
+        .product-card.is-clickable .product-card-link:hover {
+            color: var(--ibr-wood, #68452e);
+        }
+
+        .product-card.is-clickable .product-card-link:focus-visible {
+            outline: 3px solid rgba(104, 69, 46, .45);
+            outline-offset: 2px;
+            border-radius: 4px;
+        }
+
+        @supports selector(:has(*)) {
+            .product-card.is-clickable:has(.product-card-link:focus-visible) {
+                outline: 3px solid rgba(104, 69, 46, .45);
+                outline-offset: 3px;
+            }
+
+            .product-card.is-clickable .product-card-link:focus-visible {
+                outline: none;
+            }
+        }
+
+        .product-card .product-image {
+            position: relative;
+            width: 100%;
+            height: 220px;
+            min-height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: #fbf8f4;
+            border-radius: 12px;
+            box-sizing: border-box;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .product-card .product-image>img {
+            display: block;
+            width: 100% !important;
+            height: 100% !important;
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain !important;
+            object-position: center;
+            padding: 12px;
+            box-sizing: border-box;
+        }
+
+        .product-card .image-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            color: #92765f;
+            font-size: 14px;
+        }
+
+        .product-card .product-info {
+            position: relative;
+            display: block;
+            width: 100%;
+            padding: 7px 4px 9px;
+            box-sizing: border-box;
+            background: transparent;
+        }
+
+        .product-card .product-info .eyebrow {
+            margin: 0 0 3px;
+            font-size: 11px;
+        }
+
+        .product-card .product-info h3 {
+            position: static;
+            display: block;
+            margin: 7px 0;
+            padding: 0;
+            color: #49301f;
+            background: transparent;
+            font-size: 16px;
+            line-height: 1.7;
+            overflow: visible;
+            white-space: normal;
+        }
+
+        .product-card .product-price {
+            position: static;
+            margin: 8px 0 12px;
+            font-size: 14px;
+        }
+
+        .product-card .product-actions {
+            position: static;
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .product-card .product-actions .buy-now-btn,
+        .product-card .product-actions .add-to-cart-btn {
+            flex: 1 1 0;
+            min-width: 0;
+            min-height: 42px;
+            padding: 9px 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            color: #fff !important;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: background .2s ease, border-color .2s ease;
+        }
+
+        .product-card .buy-now-btn {
+            background: #68452e !important;
+            border-color: #68452e !important;
+        }
+
+        .product-card .buy-now-btn:hover {
+            background: #49301f !important;
+            border-color: #49301f !important;
+        }
+
+        .product-card .add-to-cart-btn {
+            background: #a98568 !important;
+            border-color: #a98568 !important;
+        }
+
+        .product-card .add-to-cart-btn:hover {
+            background: #927052 !important;
+            border-color: #927052 !important;
+        }
+
+        /* =====================================
+           عرض الأسعار والخصومات
+        ===================================== */
+
+        .product-card .product-price-area {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 5px;
+            margin: 10px 0 13px;
+        }
+
+        .product-card .product-price {
+            margin: 0;
+            color: #68452e;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .product-card .product-price .price-prefix {
+            margin-left: 4px;
+            color: #92765f;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .product-card .price-old {
+            color: #999;
+            font-size: 12px;
+            font-weight: 400;
+            text-decoration: line-through;
+        }
+
+        .product-card .price-final {
+            color: #68452e;
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        .product-card .price-saving {
+            color: #47764d;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .product-card .price-quote {
+            color: #68452e;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .product-card .discount-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 5;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7px 11px;
+            border-radius: 7px;
+            background: #8b3e2f;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, .12);
+        }
+
+        .product-card .discount-badge.is-limited {
+            background: #68452e;
+        }
+
+        .product-card .product-actions .quote-button {
+            flex: 1 1 100%;
+            width: 100%;
+            background: #68452e !important;
+            border-color: #68452e !important;
+        }
+
+        .product-card .product-actions .quote-button:hover {
+            background: #49301f !important;
+        }
+
+        .product-card .product-actions button:disabled {
+            opacity: .55;
+            cursor: not-allowed;
+        }
+
+        /* =====================================================
+        IBR20 — نظام التصنيفات والتصنيفات الفرعية
+        تصميم فاخر ومتجاوب
+        ===================================================== */
+
+        .category-tiles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 15px;
+            width: 100%;
+        }
+
+        .category-tile {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-width: 0;
+            min-height: 148px;
+            padding: 18px 12px;
+            overflow: hidden;
+
+            border: 1px solid #e9ded1;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #ffffff 0%, #fbf7f1 100%);
+            color: #68452e;
+
+            font-family: inherit;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+
+            box-shadow: 0 4px 14px rgba(83, 57, 37, .035);
+            transition:
+                transform .25s ease,
+                border-color .25s ease,
+                background .25s ease,
+                box-shadow .25s ease;
+        }
+
+        .category-tile::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 22%;
+            left: 22%;
+            height: 3px;
+            border-radius: 0 0 5px 5px;
+            background: #a98463;
+            opacity: 0;
+            transition: opacity .25s ease;
+        }
+
+        .category-tile:hover {
+            transform: translateY(-4px);
+            border-color: #c5a88d;
+            background: #fff;
+            box-shadow: 0 10px 24px rgba(83, 57, 37, .09);
+        }
+
+        .category-tile.is-active {
+            border-color: #8a6243;
+            background: linear-gradient(145deg, #f7efe6, #efe2d4);
+            box-shadow: 0 5px 17px rgba(104, 69, 46, .09);
+        }
+
+        .category-tile.is-active::before {
+            opacity: 1;
+        }
+
+        .category-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 53px;
+            height: 53px;
+            border: 1px solid #eee3d7;
+            border-radius: 16px;
+            background: #f7f0e8;
+            color: #8a6243;
+            font-size: 25px;
+            transition: all .25s ease;
+        }
+
+        .category-tile:hover .category-icon,
+        .category-tile.is-active .category-icon {
+            border-color: #68452e;
+            background: #68452e;
+            color: #fff;
+        }
+
+        .category-tile b {
+            color: #49301f;
+            font-size: 14px;
+            font-weight: 800;
+            line-height: 1.5;
+        }
+
+        .category-tile small {
+            color: #92765f;
+            font-size: 11px;
+            line-height: 1.5;
+        }
+
+        .category-tile:focus-visible {
+            outline: 3px solid rgba(104, 69, 46, .25);
+            outline-offset: 3px;
+        }
+
+        /* =====================================================
+        التصنيفات الفرعية
+        ===================================================== */
+
+        .subcategory-panel {
+            display: none;
+            margin-top: 22px;
+            padding: 21px;
+            border: 1px solid #e9ded1;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #fffdf9, #f8f3ec);
+            box-shadow: 0 5px 18px rgba(83, 57, 37, .035);
+        }
+
+        .subcategory-panel.is-visible {
+            display: block;
+            animation: subcategoryReveal .3s ease;
+        }
+
+        @keyframes subcategoryReveal {
+            from {
+                opacity: 0;
+                transform: translateY(7px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .subcategory-heading {
+            position: relative;
+            margin: 0 0 17px;
+            padding-right: 13px;
+            color: #49301f;
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1.7;
+        }
+
+        .subcategory-heading::before {
+            content: "";
+            position: absolute;
+            top: 4px;
+            right: 0;
+            width: 4px;
+            height: 19px;
+            border-radius: 5px;
+            background: #a98463;
+        }
+
+        .subcategory-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .subcategory-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 40px;
+            padding: 9px 18px;
+
+            border: 1px solid #e5d7c9;
+            border-radius: 30px;
+            background: #fff;
+            color: #68452e;
+
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 650;
+            cursor: pointer;
+
+            transition: all .22s ease;
+        }
+
+        .subcategory-button:hover {
+            transform: translateY(-2px);
+            border-color: #a98463;
+            background: #f7efe6;
+        }
+
+        .subcategory-button.is-active {
+            border-color: #68452e;
+            background: #68452e;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(104, 69, 46, .15);
+        }
+
+        .subcategory-button:focus-visible {
+            outline: 3px solid rgba(104, 69, 46, .2);
+            outline-offset: 3px;
+        }
+
+        /* =====================================================
+        قائمة خيارات المنتج
+        ===================================================== */
+
+        .product-more {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            z-index: 30;
+        }
+
+        .product-more-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 40px;
+            height: 40px;
+            padding: 0;
+
+            border: 1px solid rgba(104, 69, 46, .13);
+            border-radius: 50%;
+            background: rgba(255, 253, 249, .96);
+            color: #68452e;
+
+            font-size: 25px;
+            line-height: 1;
+            cursor: pointer;
+
+            box-shadow: 0 4px 13px rgba(45, 32, 22, .12);
+            backdrop-filter: blur(8px);
+            transition: all .22s ease;
+        }
+
+        .product-more-btn:hover {
+            transform: rotate(90deg);
+            border-color: #68452e;
+            background: #68452e;
+            color: #fff;
+        }
+
+        .product-more-menu {
+            position: absolute;
+            top: 48px;
+            left: 0;
+            z-index: 40;
+
+            width: 205px;
+            padding: 8px;
+
+            border: 1px solid #e9ded1;
+            border-radius: 15px;
+            background: #fffdf9;
+
+            box-shadow: 0 13px 35px rgba(45, 32, 22, .16);
+            animation: productMenuReveal .2s ease;
+        }
+
+        @keyframes productMenuReveal {
+            from {
+                opacity: 0;
+                transform: translateY(-5px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .product-more-menu[hidden] {
+            display: none !important;
+        }
+
+        .product-more-menu button {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+
+            width: 100%;
+            min-height: 42px;
+            padding: 10px 11px;
+
+            border: 0;
+            border-radius: 9px;
+            background: transparent;
+            color: #49301f;
+
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: right;
+            cursor: pointer;
+
+            transition: background .2s ease, color .2s ease;
+        }
+
+        .product-more-menu button:hover {
+            background: #f5ede4;
+            color: #68452e;
+        }
+
+        .product-more-menu button span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 23px;
+            height: 23px;
+            flex-shrink: 0;
+
+            border-radius: 7px;
+            background: #f5ede4;
+            color: #8a6243;
+            font-size: 17px;
+            text-align: center;
+        }
+
+        /* =====================================================
+        حالة عدم وجود منتجات
+        ===================================================== */
+
+        .catalog-empty {
+            grid-column: 1 / -1;
+            padding: 45px 20px;
+            border: 1px dashed #dfcdbb;
+            border-radius: 16px;
+            background: #fcf9f5;
+            color: #92765f;
+            font-size: 14px;
+            line-height: 1.9;
+            text-align: center;
+        }
+
+        /* =====================================================
+        توافق الأجهزة اللوحية
+        ===================================================== */
+
+        @media (max-width: 900px) {
+            .category-tiles {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .category-tile {
+                min-height: 135px;
+            }
+        }
+
+        /* =====================================================
+        توافق الهواتف
+        ===================================================== */
+
+        @media (max-width: 600px) {
+            .category-tiles {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+
+            .category-tile {
+                min-height: 125px;
+                padding: 14px 8px;
+                gap: 8px;
+                border-radius: 15px;
+            }
+
+            .category-icon {
+                width: 46px;
+                height: 46px;
+                border-radius: 14px;
+                font-size: 22px;
+            }
+
+            .category-tile b {
+                font-size: 13px;
+            }
+
+            .category-tile small {
+                font-size: 10px;
+            }
+
+            .subcategory-panel {
+                margin-top: 16px;
+                padding: 16px 13px;
+                border-radius: 15px;
+            }
+
+            .subcategory-list {
+                gap: 8px;
+            }
+
+            .subcategory-button {
+                min-height: 38px;
+                padding: 8px 14px;
+                font-size: 12px;
+            }
+
+            .product-more {
+                top: 9px;
+                left: 9px;
+            }
+
+            .product-more-btn {
+                width: 36px;
+                height: 36px;
+                font-size: 23px;
+            }
+
+            .product-more-menu {
+                width: 190px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .category-tile,
+            .category-icon,
+            .subcategory-button,
+            .product-more-btn {
+                transition: none;
+            }
+
+            .subcategory-panel.is-visible,
+            .product-more-menu {
+                animation: none;
+            }
+        }
+
+        /* =====================================
+           IBR — محاذاة أنيقة لأزرار المنتجات
+          ===================================== */
+
+        .product-grid {
+            align-items: stretch;
+        }
+
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .product-card .product-image {
+            flex-shrink: 0;
+        }
+
+        .product-card .product-info {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .product-card .product-info h3 {
+            min-height: 0;
+            margin-bottom: 6px;
+        }
+
+        .product-card .product-price-area {
+            min-height: 0;
+            margin-bottom: 12px;
+        }
+
+        .product-card .product-actions {
+            margin-top: auto;
+            padding-top: 4px;
+        }
+
+        /* =====================================================
+        IBR20 — زر عرض المنتجات المخفضة فقط
+        ===================================================== */
+
+        .discount-filter-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 18px;
+            padding: 15px 17px;
+            border: 1px solid #eadfd3;
+            border-radius: 16px;
+            background: linear-gradient(145deg, #fffdf9, #f8f3ec);
+        }
+
+        .discount-filter-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 11px;
+
+            min-height: 48px;
+            padding: 9px 19px;
+
+            border: 1px solid #dfcbb8;
+            border-radius: 12px;
+
+            background: #fff;
+            color: #68452e;
+
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 750;
+            line-height: 1.5;
+
+            cursor: pointer;
+            appearance: none;
+            -webkit-appearance: none;
+
+            box-shadow: 0 3px 10px rgba(83, 57, 37, .05);
+
+            transition:
+                background .25s ease,
+                color .25s ease,
+                border-color .25s ease,
+                box-shadow .25s ease,
+                transform .25s ease;
+        }
+
+        .discount-filter-btn>span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 29px;
+            height: 29px;
+            flex-shrink: 0;
+
+            border-radius: 9px;
+            background: #f4e9dc;
+            color: #8a6243;
+
+            font-size: 17px;
+            font-weight: 800;
+
+            transition: all .25s ease;
+        }
+
+        .discount-filter-btn:hover {
+            transform: translateY(-2px);
+            border-color: #a98463;
+            background: #faf5ef;
+            box-shadow: 0 6px 16px rgba(83, 57, 37, .09);
+        }
+
+        .discount-filter-btn:hover>span {
+            background: #68452e;
+            color: #fff;
+        }
+
+        /* عند تفعيل عرض المنتجات المخفضة */
+
+        .discount-filter-btn.is-active {
+            border-color: #68452e;
+            background: #68452e;
+            color: #fff;
+            box-shadow: 0 5px 15px rgba(104, 69, 46, .18);
+        }
+
+        .discount-filter-btn.is-active>span {
+            background: #fff;
+            color: #68452e;
+        }
+
+        .discount-filter-btn:focus-visible {
+            outline: 3px solid rgba(104, 69, 46, .22);
+            outline-offset: 3px;
+        }
+
+        /* النص المصاحب للزر */
+
+        .discount-results-note {
+            color: #92765f;
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.8;
+        }
+
+        /* الهواتف */
+
+        @media (max-width: 600px) {
+            .discount-filter-row {
+                align-items: stretch;
+                flex-direction: column;
+                gap: 10px;
+                padding: 13px;
+                border-radius: 14px;
+            }
+
+            .discount-filter-btn {
+                width: 100%;
+                min-height: 46px;
+                padding: 9px 12px;
+                font-size: 12px;
+            }
+
+            .discount-results-note {
+                text-align: center;
+                font-size: 11px;
+            }
+        }
+
+        /* =====================================================
+        IBR20 — توحيد أبعاد صور المنتجات داخل الإطار
+        ===================================================== */
+
+        .product-card img,
+        .product-image img,
+        .product-card-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            object-position: center;
+        }
+
+        /* تثبيت مساحة إطار الصورة */
+
+        .product-card .product-image,
+        .product-card .product-card-image {
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* =====================================================
+        IBR20 — تحسين كثافة بطاقات المنتجات
+        تقليل الارتفاع مع الحفاظ على وضوح الصور والمعلومات
+        ===================================================== */
+
+        /* مساحة الصورة */
+        .product-card .product-image {
+            height: 220px;
+            min-height: 220px;
+            flex-shrink: 0;
+        }
+
+        /* معلومات المنتج */
+        .product-card .product-info {
+            padding: 6px 5px 9px;
+            gap: 0;
+        }
+
+        /* اسم المنتج: سطران كحد أقصى */
+        .product-card .product-info h3 {
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+            min-height: 0;
+            max-height: 3.4em;
+            margin: 4px 0 6px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* اسم التصنيف */
+        .product-card .product-info .eyebrow {
+            margin: 0 0 2px;
+            font-size: 10px;
+        }
+
+        /* مساحة الأسعار */
+        .product-card .product-price-area {
+            gap: 3px;
+            margin: 6px 0 8px;
+        }
+
+        /* السعر النهائي */
+        .product-card .price-final {
+            font-size: 17px;
+        }
+
+        /* الأزرار */
+        .product-card .product-actions {
+            gap: 7px;
+            padding-top: 3px;
+        }
+
+        .product-card .product-actions .buy-now-btn,
+        .product-card .product-actions .add-to-cart-btn {
+            min-height: 39px;
+            padding: 7px 6px;
+            font-size: 12px;
+        }
+
+        /* الأجهزة اللوحية */
+        @media (max-width: 900px) {
+            .product-card .product-image {
+                height: 195px;
+                min-height: 195px;
+            }
+        }
+
+        /* الهواتف */
+        @media (max-width: 600px) {
+            .product-card .product-image {
+                height: 175px;
+                min-height: 175px;
+            }
+
+            .product-card .product-info {
+                padding: 5px 3px 8px;
+            }
+
+            .product-card .product-info h3 {
+                font-size: 13px;
+                line-height: 1.6;
+            }
+
+            .product-card .product-actions .buy-now-btn,
+            .product-card .product-actions .add-to-cart-btn {
+                min-height: 37px;
+                font-size: 11px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/ibr-components.css">
+    <link rel="stylesheet" href="assets/css/ibr-theme.css">
+</head>
+
+<body>
+    <!-- رأس المتجر -->
+
+    <!-- =========================================
+             رأس متجر IBR20 — الهيدر الموحد (Phase 0)
+             التصميم: PREMIUM NAVIGATION | السلوك: assets/js/ibr-navigation.js
+        ========================================== -->
+    <header class="site-header" id="ibrSiteHeader">
+        <a class="brand" href="index.html" aria-label="IBR20 - الرئيسية">
+            <span class="brand-mark">IBR20</span>
+            <span>للأثاث الخشبي</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"
+            aria-controls="ibrMainNav" data-nav-toggle>
+            <span class="menu-toggle-icon" aria-hidden="true">☰</span>
+        </button>
+
+        <nav class="nav" id="ibrMainNav" aria-label="القائمة الرئيسية">
+            <a class="nav-link active" href="index.html">
+                الرئيسية
+            </a>
+
+            <a class="nav-link" href="cart.html">
+                🛒 السلة
+                <span class="cart-count">0</span>
+            </a>
+
+            <!-- قائمة الأثاث -->
+            <div class="nav-group">
+                <button class="nav-group-toggle" type="button" aria-expanded="false">
+                    الأثاث
+                    <span class="nav-chevron" aria-hidden="true">⌄</span>
+                </button>
+                <div class="nav-submenu">
+                    <a href="products.html">جميع المنتجات</a>
+                    <a href="discover.html">مستشار الاختيار</a>
+                    <a href="compare.html">مقارنة المنتجات</a>
+                    <a href="wishlist.html">المنتجات المفضلة</a>
+                </div>
+            </div>
+
+            <!-- قائمة خدمات العملاء -->
+            <div class="nav-group">
+                <button class="nav-group-toggle" type="button" aria-expanded="false">
+                    خدمات العملاء
+                    <span class="nav-chevron" aria-hidden="true">⌄</span>
+                </button>
+                <div class="nav-submenu">
+                    <a href="ibr-ai.html">مساعد IBR</a>
+                    <a href="IBR20_about.html">من نحن</a>
+                    <a href="contact.html">التواصل والاستفسارات</a>
+                    <a href="track-inquiry.html">متابعة الاستفسار</a>
+                    <a href="track-order.html">تتبّع طلبك</a>
+                    <a href="guides.html">دليل الاختيار والعناية</a>
+                    <a href="help-center.html">مركز المساعدة</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="nav-backdrop" data-nav-backdrop></div>
+    <main>
+        <!-- مقدمة صفحة المنتجات -->
+
+        <section class="page-hero">
+            <div class="wrap">
+                <h1>منتجات IBR</h1>
+                <p>اكتشف قطعنا الخشبية وناقش معنا خيارات التفصيل.</p>
+            </div>
+        </section>
+
+        <!-- التصنيفات والمنتجات -->
+
+        <section class="section wrap">
+            <div class="category-panel">
+                <div class="category-heading">
+                    <div>
+                        <p class="eyebrow">تصفح حسب الفئة</p>
+                        <h2>اختر ما يناسب مساحتك</h2>
+                    </div>
+
+                    <span class="category-hint">فئات IBR20</span>
+                </div>
+
+                <div class="category-carousel" dir="rtl">
+                    <button class="category-scroll-btn category-scroll-next" type="button"
+                        aria-label="التصنيفات التالية">
+                        ‹
+                    </button>
+
+                    <div class="category-tiles category-tiles-horizontal" id="category-tiles">
+                        <!-- كل المنتجات -->
+                        <button class="category-tile is-active" type="button" data-category="">
+                            <span class="category-icon">✧</span>
+                            <b>كل المنتجات</b>
+                            <small>تشكيلة IBR</small>
+                        </button>
+
+                        <!-- الكراسي -->
+                        <button class="category-tile" type="button" data-category="chairs">
+                            <span class="category-icon">♧</span>
+                            <b>الكراسي</b>
+                            <small>كراسي خشبية</small>
+                        </button>
+
+                        <!-- الطاولات -->
+                        <button class="category-tile" type="button" data-category="tables">
+                            <span class="category-icon">▤</span>
+                            <b>الطاولات</b>
+                            <small>قطع عملية</small>
+                        </button>
+
+                        <!-- حوامل النباتات -->
+                        <button class="category-tile" type="button" data-category="plant-stands">
+                            <span class="category-icon">♧</span>
+                            <b>حوامل النباتات</b>
+                            <small>لمسة طبيعية</small>
+                        </button>
+
+                        <!-- المكاتب -->
+                        <button class="category-tile" type="button" data-category="desks">
+                            <span class="category-icon">▤</span>
+                            <b>المكاتب</b>
+                            <small>مساحات العمل</small>
+                        </button>
+
+                        <!-- حسب الطلب -->
+                        <a class="category-tile" href="contact.html">
+                            <span class="category-icon">✎</span>
+                            <b>حسب الطلب</b>
+                            <small>تصميم خاص</small>
+                        </a>
+                    </div>
+
+                    <button class="category-scroll-btn category-scroll-prev" type="button"
+                        aria-label="التصنيفات السابقة">
+                        ›
+                    </button>
+                </div>
+
+                <div class="category-scroll-hint">
+                    <span class="category-hint-icon">↔</span>
+                    اسحب لاستكشاف باقي التصنيفات
+                </div>
+            </div>
+
+            <!-- التصنيفات الفرعية -->
+
+            <div class="subcategory-panel" id="subcategory-panel">
+                <h3 class="subcategory-heading" id="subcategory-heading">
+                    التصنيفات الفرعية
+                </h3>
+
+                <div class="subcategory-list" id="subcategory-list"></div>
+            </div>
+
+            <!-- البحث والترتيب -->
+
+            <div class="catalog-toolbar">
+                <div class="filter-row">
+                    <div class="ibr-search-box">
+                        <input id="search" type="search" placeholder="ابحث: مكتب، طاولة طعام، desk..."
+                            aria-label="البحث عن منتج" autocomplete="off" enterkeyhint="search" role="combobox"
+                            aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggestions">
+                        <ul id="search-suggestions" class="ibr-search-suggestions" role="listbox"
+                            aria-label="اقتراحات البحث" hidden></ul>
+                    </div>
+
+                    <select id="category" aria-label="تصنيف المنتج">
+                        <option value="">كل التصنيفات</option>
+                    </select>
+
+                    <select id="sort-price" aria-label="ترتيب المنتجات">
+                        <option value="default">الأنسب لك (حسب الصلة عند البحث)</option>
+                        <option value="newest">الأحدث</option>
+                        <option value="ascending">السعر: من الأقل للأعلى</option>
+                        <option value="descending">السعر: من الأعلى للأقل</option>
+                        <option value="discount">أكبر خصم أولًا</option>
+                    </select>
+                </div>
+
+                <div class="discount-filter-row">
+                    <button type="button" class="discount-filter-btn" id="discount-filter">
+                        <span>٪</span>
+                        عرض المنتجات المخفضة فقط
+                    </button>
+
+                    <label class="available-filter">
+                        <input type="checkbox" id="available-filter">
+                        المتوفر فقط
+                    </label>
+
+                    <span class="discount-results-note" id="catalog-results-note">
+                        قطع خشبية بتفاصيل دافئة
+                    </span>
+                </div>
+            </div>
+
+            <!-- المنتجات -->
+
+            <p class="search-status" id="search-status" role="status" aria-live="polite" hidden></p>
+
+            <div class="product-grid" id="products-grid">
+                <p>جارٍ تحميل المنتجات...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل المتجر -->
+
+    <!-- =========================================
+             تذييل IBR20 الموحد (Design System 2.0)
+             معلومات مؤكدة فقط: الموقع، واتساب، الحسابات الاجتماعية، الدفع عند الاستلام
+        ========================================== -->
+    <footer class="ibr-footer" aria-labelledby="ibrFooterTitle">
+        <div class="ibr-footer__inner">
+            <section class="ibr-footer__about">
+                <h2 id="ibrFooterTitle" class="ibr-footer__brand-mark">IBR20</h2>
+                <p>أثاث خشبي نصنعه ليفهم احتياجاتك. ورشة للأثاث الخشبي في مكة المكرمة، مع اهتمام بالتفاصيل والتصميم
+                    العملي.</p>
+                <span class="ibr-footer__accent" aria-hidden="true"></span>
+            </section>
+
+            <details class="ibr-footer-group" open>
+                <summary>تسوّق</summary>
+                <ul>
+                    <li><a href="products.html">جميع المنتجات</a></li>
+                    <li><a href="discover.html">اكتشف الأثاث المناسب</a></li>
+                    <li><a href="compare.html">مقارنة المنتجات</a></li>
+                    <li><a href="wishlist.html">المفضلة</a></li>
+                    <li><a href="cart.html">سلة المشتريات</a></li>
+                </ul>
+            </details>
+
+            <details class="ibr-footer-group" open>
+                <summary>خدمة العملاء</summary>
+                <ul>
+                    <li><a href="help-center.html">مركز المساعدة</a></li>
+                    <li><a href="ibr-ai.html">مساعد IBR</a></li>
+                    <li><a href="track-order.html">تتبّع طلبك</a></li>
+                    <li><a href="track-inquiry.html">متابعة الاستفسار</a></li>
+                    <li><a href="contact.html">التواصل والاستفسارات</a></li>
+                    <li><a href="guides.html">أدلة الاختيار والعناية</a></li>
+                </ul>
+            </details>
+
+            <details class="ibr-footer-group" open>
+                <summary>تواصل معنا</summary>
+                <ul>
+                    <li><a href="https://wa.me/966595811980" target="_blank" rel="noopener noreferrer">واتساب: <span
+                                dir="ltr">+966 59 581 1980</span></a></li>
+                    <li><a href="https://www.instagram.com/IBR_STORE213" target="_blank"
+                            rel="noopener noreferrer">إنستغرام</a></li>
+                    <li><a href="https://www.tiktok.com/@ibr_kll8" target="_blank" rel="noopener noreferrer">تيك توك</a>
+                    </li>
+                    <li><a href="IBR20_about.html">من نحن</a></li>
+                    <li><a href="#privacy-settings" data-ibr-open-privacy>إعدادات الخصوصية</a></li>
+                </ul>
+                <span class="ibr-footer__payment">طريقة الدفع: الدفع عند الاستلام</span>
+            </details>
+        </div>
+
+        <div class="ibr-footer__bottom">
+            <div class="ibr-footer__bottom-inner">
+                <span>© <span data-ibr-year>2026</span> IBR20 — جميع الحقوق محفوظة</span>
+                <span>مكة المكرمة، المملكة العربية السعودية</span>
+            </div>
+        </div>
+    </footer>
+    <!-- 1. مكتبة Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- 2. ملف المتجر -->
+    <script src="assets/js/store.js"></script>
+    <script src="assets/js/ibr-search.js"></script>
+    <script src="assets/js/ibr-search-ui.js" defer></script>
+
+    <!-- 3. نظام تسجيل الدخول -->
+    <script src="assets/js/auth.js"></script>
+    <!-- [Phase 0] مصدر المفضلة الموحد (ibr20_wishlist_v2) -->
+    <script src="assets/js/wishlist.js"></script>
+
+    <!-- 4. محرك اكتشاف ذوق العميل -->
+    <script src="assets/js/ibr-smart-discovery.js"></script>
+
+    <script src="assets/js/ibr-smart-recommendations.js"></script>
+
+    <!-- محرك تحليلات الزوار -->
+    <script src="assets/js/ibr-analytics.js"></script>
+    <script src="assets/js/ibr-store-events.js"></script>
+
+    <script src="assets/js/ibr-analytics-consent.js"></script>
+
+    <script src="assets/js/ibr-products-ai-promo.js"></script>
+
+    <script>
+        // [Phase B] رسائل غير مزعجة بدل alert() — IBRUI مع بديل آمن
+        function ibrNotify(message, options) {
+            if (window.IBRUI && typeof window.IBRUI.notify === "function") {
+                return window.IBRUI.notify(message, options || {});
+            }
+            window.alert(message);
+            return null;
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            "use strict";
+
+            const grid = document.getElementById("products-grid");
+            const categoryTiles = document.getElementById("category-tiles");
+            const categorySelect = document.getElementById("category");
+            const searchInput = document.getElementById("search");
+            const sortSelect = document.getElementById("sort-price");
+
+            const subcategoryPanel = document.getElementById("subcategory-panel");
+            const subcategoryHeading = document.getElementById("subcategory-heading");
+            const subcategoryList = document.getElementById("subcategory-list");
+
+            const discountFilterButton = document.getElementById("discount-filter");
+            const resultsNote = document.getElementById("catalog-results-note");
+
+            let products = [];
+            let categories = [];
+            let currentFilteredProducts = [];
+
+            let selectedCategorySlug = "";
+            let selectedRootSlug = "";
+            let onlyDiscounted = false;
+            let onlyAvailable = false;
+            let searchIndex = null;
+            const availableFilter = document.getElementById("available-filter");
+
+            /* =====================================
+                   أدوات عامة
+                ===================================== */
+
+            function escapeHTML(value) {
+                return String(value ?? "").replace(/[&<>"']/g, function (char) {
+                    return {
+                        "&": "&amp;",
+                        "<": "&lt;",
+                        ">": "&gt;",
+                        '"': "&quot;",
+                        "'": "&#39;",
+                    }[char];
+                });
+            }
+
+            function formatPrice(value) {
+                const price = Number(value || 0);
+
+                if (window.IBR && typeof window.IBR.money === "function") {
+                    return window.IBR.money(price);
+                }
+
+                return price.toLocaleString("ar-SA", {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2,
+                }) + " ريال";
+            }
+
+            // =====================================
+            // حساب السعر النهائي والعروض
+            // =====================================
+
+            function getProductPricing(product) {
+                const originalPrice = Number(product.price || 0);
+
+                const priceMode = product.price_mode || "fixed";
+
+                // السعر عند الاستفسار
+                if (priceMode === "quote") {
+                    return {
+                        mode: "quote",
+                        hasDiscount: false,
+                    };
+                }
+
+                // السعر يبدأ من
+                if (priceMode === "from") {
+                    return {
+                        mode: "from",
+                        hasDiscount: false,
+                        finalPrice: originalPrice,
+                    };
+                }
+
+                const now = Date.now();
+
+                const startDate = product.discount_starts_at
+                    ? new Date(product.discount_starts_at).getTime()
+                    : null;
+
+                const endDate = product.discount_ends_at
+                    ? new Date(product.discount_ends_at).getTime()
+                    : null;
+
+                const isStarted = !startDate || now >= startDate;
+                const isNotEnded = !endDate || now < endDate;
+
+                const discountActive = product.discount_enabled === true &&
+                    isStarted &&
+                    isNotEnded;
+
+                if (!discountActive) {
+                    return {
+                        mode: "fixed",
+                        hasDiscount: false,
+                        originalPrice,
+                        finalPrice: originalPrice,
+                    };
+                }
+
+                const discountValue = Number(product.discount_value || 0);
+
+                let finalPrice = originalPrice;
+
+                if (
+                    product.discount_type === "percentage" &&
+                    discountValue > 0 &&
+                    discountValue <= 100
+                ) {
+                    finalPrice = originalPrice - (originalPrice * discountValue / 100);
+                } else if (
+                    product.discount_type === "fixed" &&
+                    discountValue > 0
+                ) {
+                    finalPrice = originalPrice - discountValue;
+                } else {
+                    return {
+                        mode: "fixed",
+                        hasDiscount: false,
+                        originalPrice,
+                        finalPrice: originalPrice,
+                    };
+                }
+
+                finalPrice = Math.max(0, Math.round(finalPrice * 100) / 100);
+
+                const saving = Math.round(
+                    (originalPrice - finalPrice) * 100,
+                ) / 100;
+
+                if (saving <= 0) {
+                    return {
+                        mode: "fixed",
+                        hasDiscount: false,
+                        originalPrice,
+                        finalPrice: originalPrice,
+                    };
+                }
+
+                const discountPercent = Math.round(
+                    (saving / originalPrice) * 100,
+                );
+
+                return {
+                    mode: "fixed",
+                    hasDiscount: true,
+                    originalPrice,
+                    finalPrice,
+                    saving,
+                    discountPercent,
+                    badge: product.discount_badge || "عرض خاص",
+                };
+            }
+
+            // =====================================
+            // بناء عرض السعر داخل بطاقة المنتج
+            // =====================================
+
+            function productPriceHTML(product) {
+                const pricing = getProductPricing(product);
+
+                // السعر عند الاستفسار
+                if (pricing.mode === "quote") {
+                    return `
+                <div class="ibr-catalog-pricing">
+                    <span class="ibr-price-quote">
+                        السعر عند الاستفسار
+                    </span>
+                </div>
+            `;
+                }
+
+                // السعر يبدأ من
+                if (pricing.mode === "from") {
+                    return `
+                <div class="ibr-catalog-pricing">
+                    <span class="ibr-price-prefix">يبدأ من</span>
+                    <strong class="ibr-normal-price">
+                        ${formatPrice(pricing.finalPrice)}
+                    </strong>
+                </div>
+            `;
+                }
+
+                // السعر العادي بدون خصم
+                if (!pricing.hasDiscount) {
+                    return `
+                <div class="ibr-catalog-pricing">
+                    <strong class="ibr-normal-price">
+                        ${formatPrice(pricing.finalPrice)}
+                    </strong>
+                </div>
+            `;
+                }
+
+                // السعر مع الخصم
+                return `
+            <div class="ibr-catalog-pricing is-discounted">
+
+                <div class="ibr-price-main">
+
+                    <strong class="ibr-discounted-price">
+                        ${formatPrice(pricing.finalPrice)}
+                    </strong>
+
+                    <del class="ibr-original-price">
+                        ${formatPrice(pricing.originalPrice)}
+                    </del>
+
+                </div>
+
+                <div class="ibr-discount-details">
+
+                    <span class="ibr-catalog-badge">
+                        ${escapeHTML(pricing.badge)}
+                    </span>
+
+                    <span class="ibr-discount-percent">
+                        خصم ${pricing.discountPercent}%
+                    </span>
+
+                </div>
+
+                <div class="ibr-catalog-saving">
+                    وفّرت ${formatPrice(pricing.saving)}
+                </div>
+
+            </div>
+        `;
+            }
+
+            /* [Phase 0] المفضلة موحدة: المصدر الوحيد هو IBRWishlist
+               ("ibr20_wishlist_v2"). المفتاح القديم "ibr-favorites" لم يعد
+               يُكتب، ويُرحَّل مرة واحدة ثم يُحذف داخل wishlist.js. */
+            function getFavorites() {
+                if (
+                    window.IBRWishlist &&
+                    typeof window.IBRWishlist.getData === "function"
+                ) {
+                    try {
+                        const data = window.IBRWishlist.getData();
+                        const ids = new Set();
+
+                        (data.lists || []).forEach(function (list) {
+                            (list.items || []).forEach(function (item) {
+                                ids.add(String(item.id));
+                            });
+                        });
+
+                        return Array.from(ids);
+                    } catch (error) {
+                        console.warn("تعذر قراءة المفضلة:", error);
+                    }
+                }
+
+                try {
+                    const favorites = JSON.parse(
+                        localStorage.getItem("ibr-favorites") || "[]",
+                    );
+
+                    return Array.isArray(favorites) ? favorites : [];
+                } catch (error) {
+                    return [];
+                }
+            }
+
+            function getFavoriteListIds(productId) {
+                try {
+                    return (window.IBRWishlist.getData().lists || [])
+                        .filter(function (list) {
+                            return (list.items || []).some(function (item) {
+                                return String(item.id) === String(productId);
+                            });
+                        })
+                        .map(function (list) {
+                            return list.id;
+                        });
+                } catch (error) {
+                    return [];
+                }
+            }
+
+            function saveFavorites(favorites) {
+                localStorage.setItem(
+                    "ibr-favorites",
+                    JSON.stringify(favorites),
+                );
+            }
+
+            function isTrue(value) {
+                return value === true || value === "true" || value === 1;
+            }
+
+            /* =====================================
+                   حساب السعر والخصم
+                   لا يعتمد على compare_at_price وحده
+                ===================================== */
+
+            function getPricing(product) {
+                const basePrice = Number(product.price);
+                const comparePrice = Number(product.compare_at_price);
+                const mode = product.price_mode || "fixed";
+
+                const result = {
+                    mode,
+                    basePrice: Number.isFinite(basePrice) ? basePrice : 0,
+                    finalPrice: Number.isFinite(basePrice) ? basePrice : 0,
+                    oldPrice: null,
+                    discountAmount: 0,
+                    discountPercent: 0,
+                    hasDiscount: false,
+                    badge: "",
+                    savingText: "",
+                };
+
+                // السعر عند الاستفسار
+                if (mode === "quote") {
+                    return result;
+                }
+
+                if (!Number.isFinite(basePrice) || basePrice < 0) {
+                    return result;
+                }
+
+                // التحقق من حالة الخصم وتوقيته
+                if (isTrue(product.discount_enabled)) {
+                    const now = Date.now();
+
+                    if (product.discount_starts_at) {
+                        const start = new Date(
+                            product.discount_starts_at,
+                        ).getTime();
+
+                        if (!Number.isFinite(start) || now < start) {
+                            // لم يبدأ العرض بعد
+                            return result;
+                        }
+                    }
+
+                    if (product.discount_ends_at) {
+                        const end = new Date(
+                            product.discount_ends_at,
+                        ).getTime();
+
+                        if (!Number.isFinite(end) || now >= end) {
+                            // انتهى العرض
+                            return result;
+                        }
+                    }
+
+                    const type = product.discount_type;
+                    const value = Number(product.discount_value);
+
+                    if (!Number.isFinite(value) || value <= 0) {
+                        return result;
+                    }
+
+                    let discountAmount = 0;
+
+                    if (type === "percentage") {
+                        if (value > 100) return result;
+
+                        discountAmount = basePrice * (value / 100);
+                    } else if (type === "fixed") {
+                        discountAmount = value;
+                    } else {
+                        return result;
+                    }
+
+                    discountAmount = Math.min(
+                        Math.round(discountAmount * 100) / 100,
+                        basePrice,
+                    );
+
+                    const finalPrice = Math.round(
+                        (basePrice - discountAmount) * 100,
+                    ) / 100;
+
+                    if (
+                        discountAmount <= 0 ||
+                        finalPrice < 0 ||
+                        finalPrice >= basePrice
+                    ) {
+                        return result;
+                    }
+
+                    const discountPercent = Math.round(
+                        (discountAmount / basePrice) * 100,
+                    );
+
+                    result.finalPrice = finalPrice;
+                    result.oldPrice = basePrice;
+                    result.discountAmount = discountAmount;
+                    result.discountPercent = discountPercent;
+                    result.hasDiscount = true;
+
+                    result.badge = String(
+                        product.discount_badge || "",
+                    ).trim() || "عرض خاص";
+
+                    result.savingText = "وفّرت " + formatPrice(discountAmount);
+
+                    return result;
+                }
+
+                // دعم السعر السابق عند عدم تفعيل نظام الخصم الجديد
+                if (
+                    mode === "fixed" &&
+                    Number.isFinite(comparePrice) &&
+                    comparePrice > basePrice
+                ) {
+                    const saving = Math.round(
+                        (comparePrice - basePrice) * 100,
+                    ) / 100;
+
+                    result.oldPrice = comparePrice;
+                    result.discountAmount = saving;
+                    result.discountPercent = Math.round(
+                        (saving / comparePrice) * 100,
+                    );
+                    result.hasDiscount = true;
+                    result.badge = "خصم " + result.discountPercent + "%";
+                    result.savingText = "وفّرت " + formatPrice(saving);
+                }
+
+                return result;
+            }
+
+            function getEffectivePrice(product) {
+                const pricing = getPricing(product);
+
+                if (pricing.mode === "quote") {
+                    return Number.POSITIVE_INFINITY;
+                }
+
+                return Number(pricing.finalPrice || 0);
+            }
+
+            /* =====================================
+                   عرض السعر داخل بطاقة المنتج
+                ===================================== */
+
+            function renderProductPrice(product) {
+                const pricing = getPricing(product);
+
+                if (pricing.mode === "quote") {
+                    return `
+                <div class="product-price-area">
+                    <div class="price-quote">
+                        السعر عند الاستفسار
+                    </div>
+                </div>
+            `;
+                }
+
+                const prefix = pricing.mode === "from"
+                    ? '<span class="price-prefix">يبدأ من</span>'
+                    : "";
+
+                // السعر مع الخصم
+                if (pricing.hasDiscount) {
+                    return `
+                <div class="product-price-area">
+
+                    <div class="price-old">
+                        ${prefix}
+                        السعر السابق:
+                        ${formatPrice(pricing.oldPrice)}
+                    </div>
+
+                    <div class="price-final">
+                        ${formatPrice(pricing.finalPrice)}
+                    </div>
+
+                    <div class="price-saving">
+                        ${escapeHTML(pricing.savingText)}
+                    </div>
+
+                    <div class="price-saving">
+                        ${escapeHTML(pricing.badge)}
+                        · خصم ${pricing.discountPercent}%
+                    </div>
+
+                </div>
+            `;
+                }
+
+                // السعر العادي
+                return `
+            <div class="product-price-area">
+                <div class="product-price">
+                    ${prefix}
+                    ${formatPrice(pricing.finalPrice)}
+                </div>
+            </div>
+        `;
+            }
+
+            /* =====================================
+                   تجهيز الصور
+                ===================================== */
+
+            function prepareImages(product) {
+                const images = Array.isArray(product.product_images)
+                    ? [...product.product_images]
+                    : [];
+
+                images.sort(function (a, b) {
+                    if (a.is_primary && !b.is_primary) return -1;
+                    if (!a.is_primary && b.is_primary) return 1;
+
+                    return (a.sort_order || 0) - (b.sort_order || 0);
+                });
+
+                const primaryImage = images.find((image) => image.is_primary) ||
+                    images[0];
+
+                const fallbackImage = product.sku
+                    ? "https://edttlagqjrcqccxnbcej.supabase.co/storage/v1/object/public/product-images/" +
+                    encodeURIComponent(product.sku) + ".jpg"
+                    : "";
+
+                const image = primaryImage?.image_url || fallbackImage;
+
+                return {
+                    image: image,
+                    images: images.map((item) => item.image_url).filter(Boolean),
+                };
+            }
+
+            /* =====================================
+                   التصنيفات
+                ===================================== */
+
+            function getChildren(parentId) {
+                return categories.filter(function (category) {
+                    return String(category.parent_id || "") === String(parentId);
+                });
+            }
+
+            function renderSubcategories(parentSlug, activeSlug) {
+                const parent = categories.find(function (category) {
+                    return category.slug === parentSlug;
+                });
+
+                if (!parent) {
+                    subcategoryPanel.classList.remove("is-visible");
+                    subcategoryList.innerHTML = "";
+                    return;
+                }
+
+                const children = getChildren(parent.id);
+
+                if (!children.length) {
+                    subcategoryPanel.classList.remove("is-visible");
+                    subcategoryList.innerHTML = "";
+                    return;
+                }
+
+                const currentActiveSlug = activeSlug || parent.slug;
+
+                subcategoryHeading.textContent = "تصفح " + parent.name;
+
+                subcategoryList.innerHTML = `
+
+                <button
+                    type="button"
+                    class="subcategory-button ${currentActiveSlug === parent.slug ? "is-active" : ""
+                    }"
+                    data-subcategory="${escapeHTML(parent.slug)}">
+                    الكل
+                </button>
+
+                ${children.map(function (child) {
+                        return `
+                        <button
+                            type="button"
+                            class="subcategory-button ${currentActiveSlug === child.slug ? "is-active" : ""
+                            }"
+                            data-subcategory="${escapeHTML(child.slug)}">
+                            ${escapeHTML(child.name)}
+                        </button>
+                    `;
+                    }).join("")
+                    }
+
+            `;
+
+                subcategoryPanel.classList.add("is-visible");
+            }
+
+            function renderCategories() {
+                let options = '<option value="">كل التصنيفات</option>';
+
+                categories.forEach(function (category) {
+                    const prefix = category.parent_id ? "— " : "";
+
+                    options += `
+                    <option value="${escapeHTML(category.slug)}">
+                        ${prefix}${escapeHTML(category.name)}
+                    </option>
+                `;
+                });
+
+                categorySelect.innerHTML = options;
+                categorySelect.value = selectedCategorySlug;
+
+                updateActiveCategoryTile();
+
+                renderSubcategories(
+                    selectedRootSlug,
+                    selectedCategorySlug,
+                );
+            }
+
+            function updateActiveCategoryTile() {
+                const tiles = categoryTiles.querySelectorAll(
+                    "button.category-tile[data-category]",
+                );
+
+                tiles.forEach(function (tile) {
+                    const slug = tile.dataset.category || "";
+
+                    const isActive = selectedCategorySlug
+                        ? slug === selectedRootSlug
+                        : slug === "";
+
+                    tile.classList.toggle("is-active", isActive);
+                });
+            }
+
+            function getAllowedSlugs() {
+                if (!selectedCategorySlug) {
+                    return null;
+                }
+
+                const selected = categories.find(function (category) {
+                    return category.slug === selectedCategorySlug;
+                });
+
+                if (!selected) {
+                    return [selectedCategorySlug];
+                }
+
+                if (!selected.parent_id) {
+                    const children = getChildren(selected.id);
+
+                    return [
+                        selected.slug,
+                        ...children.map((child) => child.slug),
+                    ];
+                }
+
+                return [selected.slug];
+            }
+
+            /* =====================================
+                   إنشاء بطاقة المنتج
+                ===================================== */
+
+            function createProductCard(product) {
+                const favorites = getFavorites();
+
+                const isFavorite = favorites.some(function (id) {
+                    return String(id) === String(product.id);
+                });
+
+                const pricing = getPricing(product);
+
+                                // مسار التفاصيل المعتمد: product.html?slug= (ومعرّف المنتج فقط إن لم يكن له slug)
+                const productUrl = product.slug
+                    ? "product.html?slug=" + encodeURIComponent(product.slug)
+                    : "product.html?id=" + encodeURIComponent(product.id);
+
+                const quoteMode = pricing.mode === "quote";
+
+                const badgeHTML = pricing.hasDiscount
+                    ? `
+                    <span class="discount-badge">
+                        ${escapeHTML(pricing.badge)}
+                    </span>
+                `
+                    : "";
+
+                const unavailable = !isAvailableNow(product);
+
+                const actionsHTML = unavailable
+                    ? `
+                    <div class="product-actions">
+                        <span class="product-unavailable">غير متوفر حالياً</span>
+                        <a class="btn btn-secondary" href="${productUrl}">عرض التفاصيل</a>
+                    </div>
+                `
+                    : quoteMode
+                        ? `
+                    <div class="product-actions">
+                        <a
+                            class="btn btn-primary buy-now-btn quote-button"
+                            href="contact.html">
+                            استفسر عن السعر
+                        </a>
+                    </div>
+                `
+                        : `
+                    <div class="product-actions">
+
+                        <a
+                            class="btn btn-primary buy-now-btn"
+                            href="${productUrl}">
+                            اشترِ الآن
+                        </a>
+
+                        <button
+                            type="button"
+                            class="btn btn-primary add-to-cart-btn"
+                            data-product-id="${escapeHTML(product.id)}">
+                            أضف للسلة
+                        </button>
+
+                    </div>
+                `;
+
+                return `
+
+                                <article class="product-card is-clickable" data-product-id="${escapeHTML(product.id)
+                    }">
+
+                                        <!-- الصورة لم تعد رابطاً مستقلاً: رابط اسم المنتج يغطي البطاقة كاملة
+                         (بما فيها الصورة) فيبقى رابط واحد لكل بطاقة لقارئ الشاشة ولوحة المفاتيح -->
+                    <div class="product-image">
+
+                        ${badgeHTML}
+
+                        ${product.image
+                        ? `
+                                <img
+                                    src="${escapeHTML(product.image)}"
+                                    alt="${escapeHTML(product.name)}"
+                                    loading="lazy"
+                                >
+                            `
+                        : `
+                                <div class="image-placeholder">
+                                    لا توجد صورة
+                                </div>
+                                                        `
+                    }
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="eyebrow">
+                            ${escapeHTML(product.categoryName)}
+                        </p>
+
+                                                <h3>
+                            <a class="product-card-link" href="${productUrl}">${escapeHTML(product.name)}</a>
+                        </h3>
+
+                        ${renderMatchReason(product)}
+
+                        ${renderProductPrice(product)}
+
+                        ${actionsHTML}
+
+                    </div>
+
+                </article>
+            `;
+            }
+
+            /* =====================================
+                   عرض المنتجات
+                ===================================== */
+
+            function renderMatchReason(product) {
+                const reasons = (product._reasons || []).filter(function (r) { return r !== "name" && r !== "sku"; });
+                if (!reasons.length || !window.IBRSearch) return "";
+                const text = window.IBRSearch.explain(reasons)[0];
+                return text ? `<p class="product-match-reason">${escapeHTML(text)}</p>` : "";
+            }
+
+            /* [Phase C] لا نتائج: رسالة مساعدة + تصحيح + تصنيفات قريبة + بدائل حقيقية */
+            function renderNoResults(ctx) {
+                const q = ctx && ctx.searchValue ? ctx.searchValue : "";
+                const search = ctx && ctx.lastSearch;
+                const related = search ? search.intent.categories : [];
+                const relatedCats = categories.filter(function (c) { return related.includes(c.slug); }).slice(0, 3);
+                const alternatives = (relatedCats.length
+                    ? products.filter(function (p) { return related.includes(p.categorySlug); })
+                    : products.filter(function (p) { return p.is_featured; })
+                ).filter(isAvailableNow).slice(0, 4);
+
+                const chips = [];
+                if (search && search.corrected && !search.autoCorrected) {
+                    chips.push(`<button type="button" class="ibr-btn ibr-btn--secondary" data-search-term="${escapeHTML(search.corrected)}">هل تقصد «${escapeHTML(search.corrected)}»؟</button>`);
+                }
+                relatedCats.forEach(function (c) {
+                    chips.push(`<button type="button" class="ibr-btn ibr-btn--secondary" data-search-category="${escapeHTML(c.slug)}">تصفح ${escapeHTML(c.name)}</button>`);
+                });
+                chips.push('<button type="button" class="ibr-btn ibr-btn--tertiary" data-clear-filters>مسح البحث والفلاتر</button>');
+
+                grid.innerHTML = `
+                    <div class="catalog-empty catalog-no-results">
+                        <div class="ibr-state">
+                            <strong>${q ? "لم نعثر على تطابق مباشر" : "لا توجد منتجات بهذه الفلاتر"}</strong>
+                            <p>${q
+                        ? "جرّب كلمة أبسط مثل «مكتب» أو «طاولة»، أو اكتب الاستخدام الذي تحتاجه. ويمكن لمساعد IBR مساعدتك في الاختيار."
+                        : "جرّب تصنيفاً آخر أو امسح الفلاتر لعرض كل القطع."}</p>
+                            <div class="ibr-state__actions">${chips.join("")}
+                                <a class="ibr-btn ibr-btn--primary" href="ibr-ai.html?source=products">اسأل مساعد IBR</a>
+                            </div>
+                        </div>
+                        ${alternatives.length ? `<h3 class="catalog-alternatives-title">قد يناسبك أيضاً</h3><div class="catalog-alternatives">${alternatives.map(createProductCard).join("")}</div>` : ""}
+                    </div>`;
+
+                grid.querySelectorAll("[data-search-term]").forEach(function (b) {
+                    b.addEventListener("click", function () { searchInput.value = b.dataset.searchTerm; filterProducts(); });
+                });
+                grid.querySelectorAll("[data-search-category]").forEach(function (b) {
+                    b.addEventListener("click", function () {
+                        searchInput.value = "";
+                        categorySelect.value = b.dataset.searchCategory;
+                        categorySelect.dispatchEvent(new Event("change"));
+                    });
+                });
+                grid.querySelector("[data-clear-filters]")?.addEventListener("click", clearAllFilters);
+            }
+
+            function clearAllFilters() {
+                searchInput.value = "";
+                selectedCategorySlug = "";
+                selectedRootSlug = "";
+                onlyDiscounted = false;
+                onlyAvailable = false;
+                if (availableFilter) availableFilter.checked = false;
+                discountFilterButton.classList.remove("is-active");
+                discountFilterButton.setAttribute("aria-pressed", "false");
+                sortSelect.value = "default";
+                renderCategories();
+                filterProducts();
+            }
+
+            function renderProducts(list, ctx) {
+                if (!list.length) {
+                    renderNoResults(ctx);
+                    return;
+                }
+
+                grid.innerHTML = list.map(createProductCard).join("");
+            }
+
+            /* =====================================
+                   تحديث عداد النتائج
+                ===================================== */
+
+            function updateResultsNote(list) {
+                const discountedCount = products.filter(function (product) {
+                    return getPricing(product).hasDiscount;
+                }).length;
+
+                if (onlyDiscounted) {
+                    resultsNote.textContent = "عدد المنتجات المخفضة المعروضة: " +
+                        list.length;
+                } else {
+                    resultsNote.textContent = "عدد المنتجات: " + list.length +
+                        " · المنتجات المخفضة: " + discountedCount;
+                }
+            }
+
+            /* =====================================
+                   تحليلات البحث
+                ===================================== */
+
+            let searchTrackingTimer = null;
+            let lastTrackedSearchValue = "";
+
+            /* =====================================
+                   تصفية وترتيب المنتجات
+                ===================================== */
+
+            /* [Phase C] البحث بمحرك IBRSearch (تطبيع عربي، مرادفات، إنجليزي،
+               أخطاء إملائية، ترتيب حسب الصلة). عند وجود بحث: الترتيب الافتراضي
+               = الأكثر صلة. بدون بحث: يبقى ترتيب الاكتشاف الذكي كما كان. */
+            function filterProducts(options = {}) {
+                const searchValue = searchInput.value.trim();
+                const sortValue = sortSelect.value;
+                const allowedSlugs = getAllowedSlugs();
+                const searching = searchValue.length > 0;
+                let lastSearch = null;
+
+                let pool = products;
+
+                if (searching && window.IBRSearch && searchIndex) {
+                    lastSearch = window.IBRSearch.search(searchIndex, searchValue);
+                    pool = lastSearch.results.map(function (result) {
+                        return Object.assign({}, result.product, { _reasons: result.reasons });
+                    });
+                } else if (searching) {
+                    const q = searchValue.toLowerCase();
+                    pool = products.filter(function (product) {
+                        return String(product.name || "").toLowerCase().includes(q) ||
+                            String(product.sku || "").toLowerCase().includes(q);
+                    });
+                }
+
+                let filtered = pool.filter(function (product) {
+                    const matchesCategory = !allowedSlugs ||
+                        allowedSlugs.includes(product.categorySlug);
+                    const pricing = getPricing(product);
+                    const matchesDiscount = !onlyDiscounted || pricing.hasDiscount;
+                    const matchesAvailable = !onlyAvailable || isAvailableNow(product);
+                    return matchesCategory && matchesDiscount && matchesAvailable;
+                });
+
+                if (sortValue === "ascending") {
+                    filtered.sort(function (a, b) { return getEffectivePrice(a) - getEffectivePrice(b); });
+                } else if (sortValue === "descending") {
+                    filtered.sort(function (a, b) { return getEffectivePrice(b) - getEffectivePrice(a); });
+                } else if (sortValue === "discount") {
+                    filtered.sort(function (a, b) {
+                        const pricingA = getPricing(a);
+                        const pricingB = getPricing(b);
+                        if (pricingA.hasDiscount && !pricingB.hasDiscount) return -1;
+                        if (!pricingA.hasDiscount && pricingB.hasDiscount) return 1;
+                        return pricingB.discountPercent - pricingA.discountPercent;
+                    });
+                } else if (sortValue === "newest") {
+                    filtered.sort(function (a, b) {
+                        return (Date.parse(b.created_at || "") || 0) - (Date.parse(a.created_at || "") || 0);
+                    });
+                } else if (!searching && window.IBRSmartDiscovery) {
+                    // التخصيص يعمل فقط عند التصفح دون بحث
+                    filtered = window.IBRSmartDiscovery.rank(filtered);
+                }
+
+                currentFilteredProducts = filtered;
+                renderProducts(filtered, { searchValue, lastSearch });
+                updateResultsNote(filtered);
+                updateSearchStatus(searchValue, filtered, lastSearch);
+                if (!options.fromUrl) writeUrlState();
+
+                /* تسجيل البحث بعد توقف الكتابة دون حفظ نص البحث (الطول وعدد النتائج فقط) */
+                if (searchTrackingTimer) {
+                    clearTimeout(searchTrackingTimer);
+                    searchTrackingTimer = null;
+                }
+
+                const trackValue = searchValue.toLowerCase();
+
+                if (!trackValue) {
+                    lastTrackedSearchValue = "";
+                } else if (trackValue !== lastTrackedSearchValue) {
+                    searchTrackingTimer = setTimeout(function () {
+                        lastTrackedSearchValue = trackValue;
+                        if (window.IBRAnalytics && typeof window.IBRAnalytics.recordSearch === "function") {
+                            window.IBRAnalytics.recordSearch(trackValue, filtered.length);
+                        }
+                    }, 700);
+                }
+            }
+
+            function isAvailableNow(product) {
+                if (product.is_available === false) return false;
+                const stock = product.inventory_quantity;
+                if (stock === null || stock === undefined || stock === "") return true;
+                return Number(stock) > 0;
+            }
+
+            function updateSearchStatus(searchValue, list, lastSearch) {
+                const status = document.getElementById("search-status");
+                if (!status) return;
+
+                if (!searchValue) {
+                    status.hidden = true;
+                    status.innerHTML = "";
+                    return;
+                }
+
+                const corrected = lastSearch && lastSearch.autoCorrected && lastSearch.corrected;
+                const parts = [];
+
+                parts.push(list.length
+                    ? `<strong>${list.length.toLocaleString("ar-SA")}</strong> نتيجة لـ «${escapeHTML(searchValue)}»`
+                    : `لا نتائج مباشرة لـ «${escapeHTML(searchValue)}»`);
+
+                if (corrected) {
+                    parts.push(`عرضنا نتائج «${escapeHTML(corrected)}» الأقرب لما كتبته.`);
+                }
+
+                const budget = lastSearch?.intent?.budget;
+                if (budget && (budget.max || budget.min)) {
+                    parts.push(budget.max
+                        ? `ضمن ميزانية حتى ${budget.max.toLocaleString("ar-SA")} ر.س`
+                        : `من ${budget.min.toLocaleString("ar-SA")} ر.س فأكثر`);
+                }
+
+                status.innerHTML = parts.join(" · ");
+                status.hidden = false;
+            }
+
+            /* حالة الصفحة في الرابط: ?q= &category= &sort= &discount=1 &available=1 */
+            function applyUrlState() {
+                const params = new URLSearchParams(window.location.search);
+                const q = params.get("q");
+                const category = params.get("category");
+                const sort = params.get("sort");
+
+                if (q) searchInput.value = q.slice(0, 120);
+                if (sort && [...sortSelect.options].some((o) => o.value === sort)) sortSelect.value = sort;
+                if (params.get("discount") === "1") {
+                    onlyDiscounted = true;
+                    discountFilterButton.classList.add("is-active");
+                    discountFilterButton.setAttribute("aria-pressed", "true");
+                }
+                if (params.get("available") === "1") {
+                    onlyAvailable = true;
+                    if (availableFilter) availableFilter.checked = true;
+                }
+                if (category && /^[a-z0-9-]{1,80}$/i.test(category)) {
+                    selectedCategorySlug = category;
+                    const selected = categories.find((c) => c.slug === category);
+                    if (selected && selected.parent_id) {
+                        const parent = categories.find((c) => String(c.id) === String(selected.parent_id));
+                        selectedRootSlug = parent?.slug || "";
+                    } else {
+                        selectedRootSlug = category;
+                    }
+                }
+            }
+
+            function writeUrlState() {
+                try {
+                    const url = new URL(window.location.href);
+                    const set = (key, value) => value ? url.searchParams.set(key, value) : url.searchParams.delete(key);
+                    set("q", searchInput.value.trim());
+                    set("category", selectedCategorySlug);
+                    set("sort", sortSelect.value !== "default" ? sortSelect.value : "");
+                    set("discount", onlyDiscounted ? "1" : "");
+                    set("available", onlyAvailable ? "1" : "");
+                    window.history.replaceState(window.history.state, "", url.pathname + (url.search ? url.search : "") + url.hash);
+                } catch (error) {
+                    // لا يؤثر في التصفح
+                }
+            }
+
+            /* =====================================
+                   اختيار التصنيف الرئيسي
+                ===================================== */
+
+            categoryTiles.addEventListener("click", function (event) {
+                
+
+                const tile = event.target.closest(
+                    "button.category-tile[data-category]",
+                );
+
+                                if (!tile) {
+                    return;
+                }
+
+                const slug = tile.dataset.category || "";
+
+                selectedCategorySlug = slug;
+                selectedRootSlug = slug;
+
+                /* استمرار عمل محرك الاكتشاف الذكي */
+
+                if (window.IBRSmartDiscovery && slug) {
+                    window.IBRSmartDiscovery.recordCategory(slug);
+                }
+
+                /* تسجيل مشاهدة التصنيف مرة واحدة */
+
+                if (
+                    slug &&
+                    window.IBRAnalytics &&
+                    typeof window.IBRAnalytics.recordCategoryView === "function"
+                ) {
+                    const selectedCategory = categories.find(function (category) {
+                        return String(category.slug) === String(slug);
+                    });
+
+                                        if (selectedCategory && selectedCategory.id) {
+                        window.IBRAnalytics.recordCategoryView(selectedCategory);
+                    } else {
+                        console.warn(
+                            "[IBR Analytics] تعذر العثور على UUID للتصنيف:",
+                            slug,
+                        );
+                    }
+                } else if (slug) {
+                    console.warn(
+                        "[IBR Analytics] نظام التحليلات أو دالة التسجيل غير متاح",
+                    );
+                }
+
+                categorySelect.value = slug;
+
+                updateActiveCategoryTile();
+
+                renderSubcategories(slug, slug);
+
+                filterProducts();
+            });
+
+            /* =====================================
+                   اختيار التصنيف الفرعي
+                ===================================== */
+
+            subcategoryList.addEventListener("click", function (event) {
+                const button = event.target.closest(
+                    ".subcategory-button[data-subcategory]",
+                );
+
+                if (!button) return;
+
+                selectedCategorySlug = button.dataset.subcategory;
+
+                /* استمرار عمل محرك الاكتشاف الذكي */
+
+                if (window.IBRSmartDiscovery) {
+                    window.IBRSmartDiscovery.recordSubcategory(
+                        selectedCategorySlug,
+                    );
+                }
+
+                /* تسجيل مشاهدة التصنيف الفرعي أو الرئيسي المختار */
+
+                if (
+                    selectedCategorySlug &&
+                    window.IBRAnalytics &&
+                    typeof window.IBRAnalytics.recordCategoryView === "function"
+                ) {
+                    const selectedCategory = categories.find(function (category) {
+                        return String(category.slug) === String(selectedCategorySlug);
+                    });
+
+                    if (selectedCategory && selectedCategory.id) {
+                        const result = window.IBRAnalytics.recordCategoryView(
+                            selectedCategory,
+                        );
+
+                        console.log(
+                            "[IBR Analytics] نتيجة تسجيل التصنيف الفرعي:",
+                            selectedCategory.name,
+                            result,
+                        );
+                    } else {
+                        console.warn(
+                            "[IBR Analytics] لم يتم العثور على التصنيف:",
+                            selectedCategorySlug,
+                        );
+                    }
+                }
+
+                categorySelect.value = selectedCategorySlug;
+
+                subcategoryList.querySelectorAll(".subcategory-button")
+                    .forEach(function (item) {
+                        item.classList.toggle("is-active", item === button);
+                    });
+
+                updateActiveCategoryTile();
+
+                filterProducts();
+            });
+
+            /* =====================================
+                   التغيير من قائمة التصنيفات
+                ===================================== */
+
+            categorySelect.addEventListener("change", function () {
+                selectedCategorySlug = this.value;
+
+                if (window.IBRSmartDiscovery && selectedCategorySlug) {
+                    window.IBRSmartDiscovery.recordCategory(
+                        selectedCategorySlug,
+                    );
+                }
+
+                const selected = categories.find(function (category) {
+                    return category.slug === selectedCategorySlug;
+                });
+
+                if (!selected) {
+                    selectedRootSlug = "";
+                } else if (selected.parent_id) {
+                    const parent = categories.find(function (category) {
+                        return String(category.id) === String(selected.parent_id);
+                    });
+
+                    selectedRootSlug = parent?.slug || "";
+                } else {
+                    selectedRootSlug = selected.slug;
+                }
+
+                updateActiveCategoryTile();
+
+                renderSubcategories(
+                    selectedRootSlug,
+                    selectedCategorySlug,
+                );
+
+                filterProducts();
+            });
+
+            /* =====================================
+                   البحث والترتيب
+                ===================================== */
+
+            let searchMemoryTimeout = null;
+
+            let searchDebounce = null;
+            searchInput.addEventListener("input", function () {
+                clearTimeout(searchDebounce);
+                searchDebounce = setTimeout(filterProducts, 160);
+
+                clearTimeout(searchMemoryTimeout);
+
+                searchMemoryTimeout = setTimeout(function () {
+                    if (
+                        window.IBRSmartDiscovery &&
+                        searchInput.value.trim().length >= 2
+                    ) {
+                        window.IBRSmartDiscovery.recordSearch(
+                            searchInput.value,
+                        );
+                    }
+                }, 900);
+            });
+
+            sortSelect.addEventListener("change", filterProducts);
+
+            /* =====================================
+                   فلتر المنتجات المخفضة
+                ===================================== */
+
+            availableFilter?.addEventListener("change", function () {
+                onlyAvailable = availableFilter.checked;
+                filterProducts();
+            });
+
+            discountFilterButton.addEventListener("click", function () {
+                onlyDiscounted = !onlyDiscounted;
+
+                discountFilterButton.classList.toggle(
+                    "is-active",
+                    onlyDiscounted,
+                );
+
+                discountFilterButton.setAttribute(
+                    "aria-pressed",
+                    String(onlyDiscounted),
+                );
+
+                filterProducts();
+            });
+
+            /* =====================================
+                   أزرار المنتجات وقائمة الخيارات
+                ===================================== */
+
+            grid.addEventListener("click", async function (event) {
+                                const viewedProductLink = event.target.closest(
+                    ".product-image, .product-card-link",
+                );
+
+                if (viewedProductLink && window.IBRSmartDiscovery) {
+                    const viewedCard = viewedProductLink.closest(".product-card");
+
+                    const viewedId = viewedCard?.dataset.productId;
+
+                    const viewedProduct = products.find(function (item) {
+                        return String(item.id) === String(viewedId);
+                    });
+
+                    if (viewedProduct) {
+                        window.IBRSmartDiscovery.recordProductView(viewedProduct);
+                    }
+                }
+
+                /* اشتري الآن: إضافة المنتج ثم الانتقال للسلة */
+
+                const buyNowButton = event.target.closest(".buy-now-btn");
+
+                if (buyNowButton) {
+                    if (buyNowButton.classList.contains("quote-button")) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
+                    const card = buyNowButton.closest(".product-card");
+
+                    const productId = card?.dataset.productId;
+
+                    if (!productId) {
+                        ibrNotify("تعذر تحديد المنتج. يرجى المحاولة مرة أخرى.");
+                        return;
+                    }
+
+                    if (!window.IBR || typeof window.IBR.add !== "function") {
+                        ibrNotify("تعذر تشغيل السلة. يرجى تحديث الصفحة.");
+                        return;
+                    }
+
+                    window.IBR.add(productId);
+
+                    window.location.href = "cart.html";
+
+                    return;
+                }
+
+                /* إضافة للسلة العادية */
+
+                const addButton = event.target.closest(".add-to-cart-btn");
+
+                if (addButton) {
+                    const productId = addButton.dataset.productId;
+
+                    if (!productId) {
+                        ibrNotify("تعذر تحديد المنتج.");
+                        return;
+                    }
+
+                    if (!window.IBR || typeof window.IBR.add !== "function") {
+                        ibrNotify("تعذر تشغيل السلة. يرجى تحديث الصفحة.");
+                        return;
+                    }
+
+                    window.IBR.add(productId);
+
+                    addButton.textContent = "تمت الإضافة ✓";
+
+                    setTimeout(function () {
+                        if (addButton.isConnected) {
+                            addButton.textContent = "أضف للسلة";
+                        }
+                    }, 1500);
+
+                    if (window.IBRSmartDiscovery) {
+                        const cartProduct = products.find(function (item) {
+                            return String(item.id) === String(productId);
+                        });
+
+                        if (cartProduct) {
+                            window.IBRSmartDiscovery.recordCart(cartProduct);
+                        }
+                    }
+
+                    return;
+                }
+
+                /* فتح وإغلاق قائمة خيارات المنتج */
+
+                const moreButton = event.target.closest(".product-more-btn");
+
+                if (moreButton) {
+                    event.stopPropagation();
+
+                    const menu = moreButton.nextElementSibling;
+                    const opening = menu.hidden;
+
+                    grid.querySelectorAll(".product-more-menu").forEach(
+                        function (item) {
+                            item.hidden = true;
+                        },
+                    );
+
+                    grid.querySelectorAll(".product-more-btn").forEach(function (item) {
+                        item.setAttribute("aria-expanded", "false");
+                    });
+
+                    menu.hidden = !opening;
+
+                    moreButton.setAttribute(
+                        "aria-expanded",
+                        String(opening),
+                    );
+
+                    return;
+                }
+
+                /* أزرار المشاركة والمفضلة والتنزيل */
+
+                const actionButton = event.target.closest(
+                    ".product-more-menu button",
+                );
+
+                if (!actionButton) return;
+
+                event.stopPropagation();
+
+                const action = actionButton.dataset.action;
+                const card = actionButton.closest(".product-card");
+
+                const productId = card?.dataset.productId;
+
+                const product = products.find(function (item) {
+                    return String(item.id) === String(productId);
+                });
+
+                if (!product) return;
+
+                function closeMenu() {
+                    const menu = actionButton.closest(".product-more-menu");
+
+                    if (menu) menu.hidden = true;
+
+                    const toggle = card.querySelector(".product-more-btn");
+
+                    if (toggle) {
+                        toggle.setAttribute("aria-expanded", "false");
+                    }
+                }
+
+                /* مشاركة المنتج */
+
+                if (action === "share") {
+                    const productShareUrl = new URL(
+                        "product.html?id=" + encodeURIComponent(product.id),
+                        window.location.href,
+                    ).href;
+
+                    try {
+                        if (navigator.share) {
+                            await navigator.share({
+                                title: product.name,
+                                text: "شاهد هذا المنتج من IBR: " + product.name,
+                                url: productShareUrl,
+                            });
+                        } else if (navigator.clipboard) {
+                            await navigator.clipboard.writeText(productShareUrl);
+
+                            ibrNotify("تم نسخ رابط المنتج. يمكنك مشاركته مع الآخرين.");
+                        } else {
+                            window.prompt("انسخ رابط المنتج:", productShareUrl);
+                        }
+                    } catch (error) {
+                        if (error.name !== "AbortError") {
+                            console.error("خطأ المشاركة:", error);
+
+                            ibrNotify("تعذرت مشاركة المنتج. حاول مرة أخرى.");
+                        }
+                    }
+
+                    closeMenu();
+
+                    return;
+                }
+
+                /* المفضلة */
+
+                if (action === "favorite") {
+                    const favorites = getFavorites();
+
+                    const exists = favorites.some(function (id) {
+                        return String(id) === String(product.id);
+                    });
+
+                    let updatedFavorites;
+
+                    if (exists) {
+                        updatedFavorites = favorites.filter(function (id) {
+                            return String(id) !== String(product.id);
+                        });
+
+                        ibrNotify("تمت إزالة المنتج من المفضلة.");
+                    } else {
+                        updatedFavorites = [...favorites, product.id];
+
+                        ibrNotify("أضفت القطعة إلى مفضلتك للعودة إليها لاحقاً.", { type: "success", action: { label: "عرض المفضلة", href: "wishlist.html" } });
+
+                        if (window.IBRSmartDiscovery) {
+                            window.IBRSmartDiscovery.recordFavorite(product);
+                        }
+
+                        if (
+                            window.IBR &&
+                            typeof window.IBR.recordSaved === "function"
+                        ) {
+                            window.IBR.recordSaved(product.id);
+                        }
+                    }
+
+                    if (
+                        window.IBRWishlist &&
+                        typeof window.IBRWishlist.add === "function"
+                    ) {
+                        if (exists) {
+                            getFavoriteListIds(product.id).forEach(function (listId) {
+                                window.IBRWishlist.remove(product.id, listId);
+                            });
+                        } else {
+                            window.IBRWishlist.add(product, "default");
+                        }
+                    } else {
+                        saveFavorites(updatedFavorites);
+                    }
+
+                    renderProducts(currentFilteredProducts);
+
+                    return;
+                }
+
+                /* تنزيل الصورة */
+
+                if (action === "download") {
+                    if (!product.image) {
+                        ibrNotify("لا توجد صورة متاحة لهذا المنتج.");
+
+                        closeMenu();
+
+                        return;
+                    }
+
+                    try {
+                        const response = await fetch(product.image);
+
+                        if (!response.ok) {
+                            throw new Error("Image download failed");
+                        }
+
+                        const blob = await response.blob();
+
+                        const objectUrl = URL.createObjectURL(blob);
+
+                        const link = document.createElement("a");
+
+                        const safeSku = String(
+                            product.sku || "IBR-product",
+                        ).replace(/[^a-zA-Z0-9_-]/g, "-");
+
+                        const extension = (
+                            blob.type.split("/")[1] || "jpg"
+                        ).replace("jpeg", "jpg");
+
+                        link.href = objectUrl;
+                        link.download = safeSku + "." + extension;
+
+                        document.body.appendChild(link);
+
+                        link.click();
+
+                        link.remove();
+
+                        setTimeout(function () {
+                            URL.revokeObjectURL(objectUrl);
+                        }, 1500);
+                    } catch (error) {
+                        console.error("خطأ تنزيل الصورة:", error);
+
+                        ibrNotify(
+                            "تعذر تنزيل الصورة مباشرة. يمكنك فتح صورة المنتج وحفظها.",
+                        );
+                    }
+
+                    closeMenu();
+                }
+            });
+
+            /* =====================================
+                   إغلاق القوائم عند الضغط خارجها
+                ===================================== */
+
+            document.addEventListener("click", function (event) {
+                if (event.target.closest(".product-more")) return;
+
+                grid.querySelectorAll(".product-more-menu").forEach(function (menu) {
+                    menu.hidden = true;
+                });
+
+                grid.querySelectorAll(".product-more-btn").forEach(function (button) {
+                    button.setAttribute("aria-expanded", "false");
+                });
+            });
+
+            /* =====================================
+                   تحميل البيانات من Supabase
+                ===================================== */
+
+            /* [Phase C] مصدر بيانات واحد: IBR.loadProducts() و IBR.loadCategories()
+               (store.js). لا استعلام منفصل ولا نسخة محلية بشكل مختلف. */
+            function toCatalogProduct(product) {
+                return {
+                    ...product,
+                    description: product.desc || product.description || "",
+                    price: Number(product.price || 0),
+                    compare_at_price: product.compare_at_price === null || product.compare_at_price === undefined
+                        ? null
+                        : Number(product.compare_at_price),
+                    price_mode: product.price_mode || "fixed",
+                    discount_enabled: isTrue(product.discount_enabled),
+                    discount_type: product.discount_type || null,
+                    discount_value: product.discount_value === null || product.discount_value === undefined
+                        ? null
+                        : Number(product.discount_value),
+                    image: product.image || "",
+                    images: Array.isArray(product.images) && product.images.length
+                        ? product.images
+                        : (product.image ? [product.image] : []),
+                    categoryName: product.category || "",
+                    categorySlug: product.categorySlug || "",
+                };
+            }
+
+            function renderCatalogState(type, title, text) {
+                const actions = type === "error"
+                    ? [{ id: "retry", label: "إعادة المحاولة", primary: true }]
+                    : [{ href: "ibr-ai.html?source=products", label: "اسأل مساعد IBR" }];
+                grid.innerHTML = window.IBRUI
+                    ? window.IBRUI.stateHTML({ type, title, text, actions })
+                    : "<p>" + escapeHTML(title + " " + text) + "</p>";
+                grid.querySelector('[data-ibr-action="retry"]')?.addEventListener("click", async function () {
+                    grid.innerHTML = window.IBRUI ? window.IBRUI.stateHTML({ type: "loading", title: "جارٍ تحميل المنتجات..." }) : "";
+                    if (window.IBR?.retryCatalog) await window.IBR.retryCatalog();
+                    loadProductsAndCategories();
+                });
+            }
+
+            async function loadProductsAndCategories() {
+                grid.innerHTML = window.IBRUI
+                    ? window.IBRUI.stateHTML({ type: "loading", title: "جارٍ تحميل المنتجات..." })
+                    : "<p>جارٍ تحميل المنتجات...</p>";
+
+                if (!window.IBR || typeof window.IBR.loadProducts !== "function") {
+                    renderCatalogState("error", "تعذر تشغيل المتجر", "حدّث الصفحة ثم حاول مرة أخرى.");
+                    return;
+                }
+
+                try {
+                    const [, loadedCategories] = await Promise.all([
+                        window.IBR.loadProducts(),
+                        typeof window.IBR.loadCategories === "function" ? window.IBR.loadCategories() : Promise.resolve([]),
+                    ]);
+
+                    categories = Array.isArray(loadedCategories) ? loadedCategories : [];
+
+                    const state = window.IBR.getCatalogState ? window.IBR.getCatalogState().status : "fresh";
+
+                    if (state === "error") {
+                        renderCatalogState("error", "تعذر تحميل المنتجات الآن", "تحقق من اتصالك ثم أعد المحاولة. لم نعرض أي بيانات غير مؤكدة.");
+                        renderCategories();
+                        return;
+                    }
+
+                    products = window.IBR.products().map(toCatalogProduct);
+                    searchIndex = window.IBRSearch ? window.IBRSearch.buildIndex(products) : null;
+
+                    if (!products.length) {
+                        renderCatalogState("empty", "لا توجد منتجات منشورة حالياً", "تابعنا قريباً، أو تواصل معنا لطلب قطعة مخصصة.");
+                        renderCategories();
+                        return;
+                    }
+
+                    applyUrlState();
+                    renderCategories();
+                    currentFilteredProducts = products;
+                    filterProducts({ fromUrl: true });
+                } catch (error) {
+                    console.error("تعذر تحميل الكتالوج:", error);
+                    renderCatalogState("error", "تعذر تحميل المنتجات الآن", "تحقق من اتصالك ثم أعد المحاولة.");
+                }
+            }
+
+            /* =====================================
+                   تحديث حالة الخصومات دوريًا
+                   حتى تنتهي العروض تلقائيًا أثناء فتح الصفحة
+                ===================================== */
+
+            function refreshDiscountDisplay() {
+                if (!products.length) return;
+
+                filterProducts({ fromUrl: true });
+                // [Phase C] النسخة المحلية "ibr-products" يكتبها store.js فقط
+                // (كانت هذه الدالة تكتب شكلاً مختلفاً بسعر نهائي فيتضاعف الخصم).
+                return;
+
+                const localProducts = products.map(function (product) {
+                    const pricing = getPricing(product);
+
+                    return {
+                        id: product.id,
+                        name: product.name,
+                        category: product.categorySlug,
+                        price: pricing.finalPrice,
+                        base_price: product.price,
+                        compare_at_price: product.compare_at_price,
+                        price_mode: product.price_mode,
+                        discount_enabled: product.discount_enabled,
+                        discount_type: product.discount_type,
+                        discount_value: product.discount_value,
+                        discount_starts_at: product.discount_starts_at,
+                        discount_ends_at: product.discount_ends_at,
+                        discount_badge: product.discount_badge,
+                        desc: product.description || "",
+                        sku: product.sku,
+                        image: product.image,
+                        images: product.images,
+                    };
+                });
+
+                localStorage.setItem(
+                    "ibr-products",
+                    JSON.stringify(localProducts),
+                );
+            }
+
+            /* =====================================
+                   بدء التحميل
+                ===================================== */
+
+            loadProductsAndCategories();
+
+            window.setInterval(function () {
+                refreshDiscountDisplay();
+            }, 60000);
+        });
+    </script>
+
+    <script>
+        (() => {
+            const slider = document.getElementById("category-tiles");
+            const carousel = document.querySelector(".category-carousel");
+
+            if (!slider || !carousel || slider.dataset.dragReady) return;
+
+            slider.dataset.dragReady = "true";
+
+            const nextBtn = carousel.querySelector(".category-scroll-next");
+            const prevBtn = carousel.querySelector(".category-scroll-prev");
+
+            let isDragging = false;
+            let startX = 0;
+            let startScroll = 0;
+                        let moved = false;
+            let dragPointerId = null;
+
+
+            const getStep = () => {
+                const card = slider.querySelector(".category-tile");
+                if (!card) return 180;
+
+                const gap = parseFloat(getComputedStyle(slider).gap) || 0;
+                return card.getBoundingClientRect().width + gap;
+            };
+
+            const updateButtons = () => {
+                const maxScroll = Math.abs(slider.scrollWidth - slider.clientWidth);
+                const current = Math.abs(slider.scrollLeft);
+
+                nextBtn.disabled = current <= 3;
+                prevBtn.disabled = current >= maxScroll - 3;
+            };
+
+            nextBtn.addEventListener("click", () => {
+                slider.scrollBy({
+                    left: -getStep(),
+                    behavior: "smooth",
+                });
+            });
+
+            prevBtn.addEventListener("click", () => {
+                slider.scrollBy({
+                    left: getStep(),
+                    behavior: "smooth",
+                });
+            });
+
+            slider.addEventListener("pointerdown", (event) => {
+                if (event.pointerType !== "mouse" || event.button !== 0) return;
+
+                isDragging = true;
+                moved = false;
+                startX = event.clientX;
+                startScroll = slider.scrollLeft;
+
+                                /* [Fix A1] لا نلتقط المؤشر عند الضغط: الالتقاط المبكر كان يعيد توجيه
+                   حدث click إلى الحاوية نفسها فلا يُعثر على زر التصنيف (سبب تعطّل الأزرار
+                   على الحاسوب). نلتقطه فقط بعد بدء سحب حقيقي. */
+                dragPointerId = event.pointerId;
+            });
+
+            slider.addEventListener("pointermove", (event) => {
+                if (!isDragging) return;
+
+                const distance = event.clientX - startX;
+
+                                if (!moved && Math.abs(distance) > 5) {
+                    moved = true;
+                    slider.classList.add("is-dragging");
+                    try { slider.setPointerCapture(dragPointerId); } catch (error) { /* غير مدعوم */ }
+                }
+
+                if (!moved) return;
+
+
+                slider.scrollLeft = startScroll - distance;
+            });
+
+            const stopDragging = () => {
+                if (!isDragging) return;
+
+                isDragging = false;
+                slider.classList.remove("is-dragging");
+
+                if (moved) {
+                    slider.dataset.justDragged = "true";
+                    setTimeout(() => {
+                        delete slider.dataset.justDragged;
+                    }, 150);
+                }
+
+                updateButtons();
+            };
+
+            slider.addEventListener("pointerup", stopDragging);
+            slider.addEventListener("pointercancel", stopDragging);
+            slider.addEventListener("lostpointercapture", stopDragging);
+
+            slider.addEventListener("click", (event) => {
+                if (slider.dataset.justDragged === "true") {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+            }, true);
+
+            slider.addEventListener("scroll", updateButtons, {
+                passive: true,
+            });
+
+            window.addEventListener("resize", updateButtons);
+
+            updateButtons();
+        })();
+    </script>
+</body>
+
+</html>

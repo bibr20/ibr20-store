@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="same-origin">
+    <title>مركز التحليلات | مركز تحكم IBR20</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="../CSS/ibr-admin-foundation.css">
+    <!-- نفس مكتبة Supabase المستخدمة في بقية صفحات الإدارة (يُقترح تثبيت الإصدار: انظر تقرير التدقيق) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js" defer></script>
+    <script src="../js/admin-common.js" defer></script>
+    <script src="../js/admin-page-guard.js" defer></script>
+    <script src="../js/admin-metrics.js" defer></script>
+    <script src="../js/admin-data.js" defer></script>
+    <script src="../js/admin-modules.js" defer></script>
+    <script src="../js/admin-foundation.js" defer></script>
+    <script src="../js/page-insights.js" defer></script>
+</head>
+<body class="cc-body">
+    <a class="cc-skip" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="cc-guard" data-admin-loading role="status" aria-live="polite">
+        <div><span class="cc-spinner" aria-hidden="true"></span><p>جارٍ التحقق من صلاحية الدخول...</p></div>
+    </div>
+    <div class="cc-layout" data-cc-shell data-admin-content hidden>
+        <main class="cc-main" id="main" data-cc-main tabindex="-1">
+            <div class="cc-topbar">
+                <button type="button" class="cc-menu-btn" data-cc-menu aria-controls="ccSidebar" aria-expanded="false" aria-label="القائمة">☰</button>
+                <div><h1>مركز التحليلات</h1><p>المبيعات والمنتجات والتصنيفات ورحلة العميل والعملاء — مع المقارنة بالفترة السابقة.</p></div>
+                <div data-cc-range></div>
+            </div>
+            <div data-cc-banner></div>
+            <nav class="cc-range" aria-label="أقسام التحليلات" style="margin-bottom:14px"><a class="cc-btn" href="#sales">المبيعات</a><a class="cc-btn" href="#products">المنتجات</a><a class="cc-btn" href="#categories">التصنيفات</a><a class="cc-btn" href="#journey">رحلة العميل</a><a class="cc-btn" href="#customers">العملاء</a><a class="cc-btn" href="#questions">إجابات مباشرة</a></nav>
+            <section id="sales" class="cc-section" aria-labelledby="sTitle"><h2 id="sTitle">المبيعات</h2><div class="cc-grid cc-grid-4" data-cc-sales-kpis></div>
+                <div class="cc-card cc-section"><header><h2>الإيراد اليومي</h2><button type="button" class="cc-btn" data-export="daily">تصدير CSV</button></header><div data-cc-daily></div></div></section>
+            <section id="products" class="cc-section" aria-labelledby="pTitle"><h2 id="pTitle">المنتجات</h2>
+                <div class="cc-card"><header><h2>أداء المنتجات</h2><p data-cc-views-src></p></header><div data-cc-products-table></div></div>
+                <div class="cc-grid cc-grid-2 cc-section"><div class="cc-card"><header><h2>شوهد ولم يُشترَ</h2><p>منتجات لها مشاهدات في الفترة دون أي بيع</p></header><div data-cc-vnb></div></div>
+                <div class="cc-card"><header><h2>منتجات نشطة بلا مبيعات في الفترة</h2></header><div data-cc-nosales></div></div></div></section>
+            <section id="categories" class="cc-section" aria-labelledby="cTitle"><h2 id="cTitle">التصنيفات</h2><div class="cc-card"><div data-cc-categories></div></div></section>
+            <section id="journey" class="cc-section" aria-labelledby="jTitle"><h2 id="jTitle">رحلة العميل</h2><div class="cc-grid cc-grid-4" data-cc-journey-kpis></div>
+                <div class="cc-grid cc-grid-2 cc-section"><div class="cc-card"><header><h2>قمع الشراء</h2><p>زوار مميزون لكل خطوة (الموافقون على التحليلات فقط)</p></header><div data-cc-funnel></div></div>
+                <div class="cc-card"><header><h2>مصادر الزيارات والصفحات</h2></header><div data-cc-traffic></div></div></div></section>
+            <section id="customers" class="cc-section" aria-labelledby="cuTitle"><h2 id="cuTitle">العملاء</h2><div class="cc-grid cc-grid-4" data-cc-customer-kpis></div><div class="cc-card cc-section"><header><h2>الشرائح</h2><a class="cc-btn" href="admin-crm.html">فتح ملفات العملاء</a></header><div data-cc-segments></div></div></section>
+            <section id="questions" class="cc-section" aria-labelledby="qTitle"><h2 id="qTitle">إجابات مباشرة</h2><div class="cc-card"><div data-cc-answers></div></div></section>
+        </main>
+    </div>
+</body>
+</html>

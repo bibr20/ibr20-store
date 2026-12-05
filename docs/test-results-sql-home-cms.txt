@@ -1,0 +1,21 @@
+008 + 009 applied twice (idempotent)
+ H1       | t                 | t
+psql:home-cms-tests-2.sql:20: NOTICE:  H2 ok: non-admin refused
+ H2b      | t
+psql:home-cms-tests-2.sql:22: NOTICE:  H2c ok: no direct insert
+ H3a      | t
+ H3b      | t
+ H3c      | true
+ H3d      | t                | t       | t            | t
+ H4a      | true
+ H4b      | t         | t        | t
+psql:home-cms-tests-2.sql:52: NOTICE:  H5 ok: stale save rejected (conflict)
+ H6a      | true
+ H6b      | t
+ H6c      | t             | t          | t                   | t       | t
+ H6d      | t
+ H7       | t
+ H8       | t
+ H9       | t            | t              | t                         | t                   | t               | t
+psql:home-cms-tests-2.sql:88: NOTICE:  H10 ok: report admin-only
+rollback files applied cleanly

@@ -1,0 +1,11 @@
+migrations applied twice (idempotent)
+ T1       | t         | t          | t          | t
+psql:behaviour-tests.sql:17: NOTICE:  T2 ok: non-admin refused
+ T3a      | t                        | {price}
+ T3b      | t
+ T4       | {"status_to": "confirmed", "status_from": "new"} | t
+ T5       | t          | t            | t
+psql:behaviour-tests.sql:30: NOTICE:  T5 ok: client cannot write log
+ T6       | t            | t
+ T7       | t            | t
+ T8       | t

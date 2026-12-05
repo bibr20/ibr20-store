@@ -1,0 +1,755 @@
+{
+ "ranAt": "2026-12-02T15:33:54.982Z",
+ "root": "/home/claude/ibr20/p0/IBR20-Store-Publish",
+ "results": [
+  {
+   "id": "G1",
+   "name": "Search: Arabic keyword → desk first",
+   "scope": "products.html?q=مكتب",
+   "ok": true,
+   "detail": "{\"count\":2,\"alternatives\":0,\"names\":[\"مكتب خشبي صغير (اختبار)\",\"كرسي مكتب خشبي (اختبار)\"],\"first\":\"مكتب خشبي صغير (اختبار)\",\"noResults\":false}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: ة/ه normalisation",
+   "scope": "products.html?q=طاوله",
+   "ok": true,
+   "detail": "{\"count\":3,\"alternatives\":0,\"names\":[\"طاولة طعام (اختبار)\",\"طاولة أطفال (اختبار)\",\"طقم طاولة وكرسيين (اختبار)\"],\"first\":\"طاولة طعام (اختبار)\",\"noResults\":false}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: typo tolerance",
+   "scope": "products.html?q=مكتبب",
+   "ok": true,
+   "detail": "{\"count\":2,\"alternatives\":0,\"names\":[\"مكتب خشبي صغير (اختبار)\",\"كرسي مكتب خشبي (اختبار)\"],\"first\":\"مكتب خشبي صغير (اختبار)\",\"noResults\":false}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: English synonym",
+   "scope": "products.html?q=desk",
+   "ok": true,
+   "detail": "{\"count\":2,\"alternatives\":0,\"names\":[\"مكتب خشبي صغير (اختبار)\",\"كرسي مكتب خشبي (اختبار)\"],\"first\":\"مكتب خشبي صغير (اختبار)\",\"noResults\":false}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: mixed intent (type + audience)",
+   "scope": "products.html?q=كرسي للأطفال",
+   "ok": true,
+   "detail": "{\"count\":2,\"alternatives\":0,\"names\":[\"كرسي مكتب خشبي (اختبار)\",\"طقم طاولة وكرسيين (اختبار)\"],\"first\":\"كرسي مكتب خشبي (اختبار)\",\"noResults\":false}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: nonsense → no-results panel with a few labelled alternatives, not the whole catalog",
+   "scope": "products.html?q=زززززز",
+   "ok": true,
+   "detail": "{\"count\":0,\"alternatives\":3,\"names\":[\"كرسي مكتب خشبي (اختبار)\",\"طقم طاولة وكرسيين (اختبار)\",\"حامل نباتات ثلاثي (اختبار)\"],\"first\":\"كرسي مكتب خشبي (اختبار)\",\"noResults\":true}"
+  },
+  {
+   "id": "G1",
+   "name": "Search: suggestions combobox with keyboard",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"expanded\":\"true\",\"options\":3,\"active\":\"ibr-suggest-0\"}"
+  },
+  {
+   "id": "G1",
+   "name": "Catalog URL state (?category & available) is applied",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"cards\":1,\"avail\":true}"
+  },
+  {
+   "id": "G2",
+   "name": "Compare: add from product pages, view, differences only, remove",
+   "scope": "product→compare",
+   "ok": true,
+   "detail": "{\"label\":\"في المقارنة (2/4)\",\"cols\":2,\"rowsAll\":8,\"rowsDiff\":6,\"after\":1,\"stored\":1}"
+  },
+  {
+   "id": "G2",
+   "name": "Compare: shared ?ids= link, unavailable shown without add-to-cart, invalid ids ignored",
+   "scope": "compare.html?ids=",
+   "ok": true,
+   "detail": "{\"cols\":2,\"addButtons\":1,\"missing\":3}"
+  },
+  {
+   "id": "G2",
+   "name": "Compare: mobile shows cards instead of the wide table",
+   "scope": "compare.html @390",
+   "ok": true,
+   "detail": "{\"table\":\"none\",\"cards\":2,\"overflow\":false}"
+  },
+  {
+   "id": "G3",
+   "name": "Product: trust info, fit check (only with real dimensions), complements with reasons",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "{\"trust\":3,\"fit\":\"too-big\",\"comp\":[\"كرسي يُستخدم مع المكتب\"],\"noDims\":true}"
+  },
+  {
+   "id": "G4",
+   "name": "Advisor: guided flow → real products with reasons; preferences saved only by opt-in; clear",
+   "scope": "discover.html",
+   "ok": true,
+   "detail": "{\"picks\":[\"مكتب خشبي صغير (اختبار)\"],\"reasons\":3,\"saved\":null,\"savedAfter\":\"chair\",\"cleared\":null}"
+  },
+  {
+   "id": "G4",
+   "name": "Advisor: keyboard only (Tab + Enter) reaches results",
+   "scope": "discover.html",
+   "ok": true,
+   "detail": "{\"visible\":true,\"focus\":\"advisor-results-title\"}"
+  },
+  {
+   "id": "G5",
+   "name": "IBR AI: ?q= prefill (not sent), labelled real-catalog matches, nothing for small talk, message text never leaves the browser",
+   "scope": "ibr-ai.html",
+   "ok": true,
+   "detail": "{\"pre\":\"أبغى مكتب خشبي تحت 5\",\"aiCallsBefore\":0,\"hidden\":false,\"names\":[\"مكتب خشبي صغير (اختبار)\",\"كرسي مكتب خشبي (اختبار)\"],\"label\":\"\\n                من منتجات المتجر\\n                نتائج بحث في الكتالوج حسب رسالتك — منفصلة عن رد المساعد.\\n                ×\\n            \",\"smallTalk\":true,\"leaked\":[]}"
+  },
+  {
+   "id": "G6",
+   "name": "Supabase down → clear error with retry; service back → retry loads the catalog",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"before\":{\"cards\":0,\"text\":\"تعذر تحميل المنتجات الآن\\n\\nتحقق من اتصالك ثم أعد المحاولة. لم نعرض أي بيانات غير مؤكدة.\\n\\nإعادة المحاولة\",\"retry\":true},\"after\":6,\"raw\":false}"
+  },
+  {
+   "id": "G6",
+   "name": "Compare and advisor stay usable from the saved catalog when Supabase is down",
+   "scope": "compare/discover",
+   "ok": true,
+   "detail": "{\"r1\":{\"cols\":1,\"add\":0},\"r2\":{\"warn\":true,\"picks\":1}}"
+  },
+  {
+   "id": "G7",
+   "name": "Order: inline field errors, focus on first invalid, no RPC while invalid",
+   "scope": "order.html",
+   "ok": true,
+   "detail": "{\"errors\":5,\"invalid\":5,\"focus\":\"order-name\",\"rpc\":0}"
+  },
+  {
+   "id": "G7",
+   "name": "Order (stub success) → order number → tracking link pre-fills it",
+   "scope": "order→track",
+   "ok": true,
+   "detail": "{\"link\":\"track-order.html?order=TEST-0001\",\"prefilled\":\"TEST-0001\"}"
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "404.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "IBR20_about.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "account.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "compare.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "contact.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "discover.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "guides.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "help-center.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "ibr-ai.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "index.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "login.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "order.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "product.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "products.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "review.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "track-inquiry.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "track-order.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "A11y basics: lang/dir, one h1, img alt, named controls, labelled fields, unique ids",
+   "scope": "wishlist.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G8",
+   "name": "Keyboard: Tab from page start reaches the menu and focus is visible",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "[{\"tag\":\"A\",\"outline\":true},{\"tag\":\"A\",\"outline\":true},{\"tag\":\"BUTTON\",\"outline\":true},{\"tag\":\"A\",\"outline\":true},{\"tag\":\"A\",\"outline\":true},{\"tag\":\"A\",\"outline\":true}]"
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "404.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "404.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "IBR20_about.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "IBR20_about.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "account.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "account.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "cart.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "cart.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "compare.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "compare.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "contact.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "contact.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "discover.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "discover.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "guides.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "guides.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "help-center.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "help-center.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "ibr-ai.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "ibr-ai.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "index.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "index.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "login.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "login.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "order.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "order.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "product.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "product.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "products.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "products.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "review.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "review.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "track-inquiry.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "track-inquiry.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "track-order.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "track-order.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "wishlist.html @desktop",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "No page errors, console errors, local 404s, horizontal overflow",
+   "scope": "wishlist.html @mobile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G9",
+   "name": "404 page works from a nested path (root-absolute assets and links)",
+   "scope": "/a/b/missing",
+   "ok": true,
+   "detail": "{\"relative\":[],\"styled\":true}"
+  },
+  {
+   "id": "G9",
+   "name": "sitemap.xml lists only existing pages; robots.txt points to it",
+   "scope": "sitemap/robots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "404.html",
+   "ok": true,
+   "detail": "{\"title\":\"الصفحة غير موجودة | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "IBR20_about.html",
+   "ok": true,
+   "detail": "{\"title\":\"من نحن | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "account.html",
+   "ok": true,
+   "detail": "{\"title\":\"حسابي IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "cart.html",
+   "ok": true,
+   "detail": "{\"title\":\"السلة IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "compare.html",
+   "ok": true,
+   "detail": "{\"title\":\"مقارنة المنتجات | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "contact.html",
+   "ok": true,
+   "detail": "{\"title\":\"التواصل والاستفسارات | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "discover.html",
+   "ok": true,
+   "detail": "{\"title\":\"مستشار اختيار الأثاث | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "guides.html",
+   "ok": true,
+   "detail": "{\"title\":\"دليل اختيار الأثاث الخشبي والعناية به | IBR20\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "help-center.html",
+   "ok": true,
+   "detail": "{\"title\":\"مركز المساعدة | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "ibr-ai.html",
+   "ok": true,
+   "detail": "{\"title\":\"مساعد IBR AI | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "{\"title\":\"IBR20 للأثاث الخشبي | أثاث خشبي من ورشة في مكة المكرمة\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "login.html",
+   "ok": true,
+   "detail": "{\"title\":\"حسابي IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "order.html",
+   "ok": true,
+   "detail": "{\"title\":\"إتمام الطلب | IBR20\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "{\"title\":\"تفاصيل المنتج | IBR20 أثاث خشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"title\":\"جميع المنتجات | IBR20 للأثاث الخشبي\",\"desc\":true,\"robots\":\"index,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "review.html",
+   "ok": true,
+   "detail": "{\"title\":\"تقييم منتجاتك IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "track-inquiry.html",
+   "ok": true,
+   "detail": "{\"title\":\"تتبع الاستفسار IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "track-order.html",
+   "ok": true,
+   "detail": "{\"title\":\"تتبّع طلبك IBR20 | للأثاث الخشبي\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Title, description, robots, Open Graph",
+   "scope": "wishlist.html",
+   "ok": true,
+   "detail": "{\"title\":\"المحفوظات | IBR20\",\"desc\":true,\"robots\":\"noindex,follow\",\"og\":true}"
+  },
+  {
+   "id": "G10",
+   "name": "Product JSON-LD from fresh data only (Product + Offer + Breadcrumb), none from stale cache",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "{\"types\":[\"Product\",\"BreadcrumbList\"],\"stale\":false}"
+  },
+  {
+   "id": "G11",
+   "name": "No secret keys in frontend (service_role, sk-, JWT secrets, private keys)",
+   "scope": "all frontend files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G11",
+   "name": "External links opened in a new tab use rel=noopener",
+   "scope": "all pages",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G11",
+   "name": "New modules never write chat text or personal data to storage",
+   "scope": "ibr-ai-catalog.js, ibr-context.js, ibr-advisor.js",
+   "ok": true,
+   "detail": "{\"bad\":[],\"allowed\":\"\\\"type\\\", \\\"room\\\", \\\"budget\\\", \\\"space\\\", \\\"colors\\\", \\\"kids\\\"\"}"
+  },
+  {
+   "id": "G12",
+   "name": "Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB",
+   "scope": "index.html",
+   "ok": true,
+   "detail": "{\"dcl\":138,\"kb\":397,\"cls\":0}"
+  },
+  {
+   "id": "G12",
+   "name": "Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB",
+   "scope": "products.html",
+   "ok": true,
+   "detail": "{\"dcl\":116,\"kb\":495,\"cls\":0}"
+  },
+  {
+   "id": "G12",
+   "name": "Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB",
+   "scope": "product.html",
+   "ok": true,
+   "detail": "{\"dcl\":179,\"kb\":449,\"cls\":0}"
+  },
+  {
+   "id": "G12",
+   "name": "Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB",
+   "scope": "discover.html",
+   "ok": true,
+   "detail": "{\"dcl\":108,\"kb\":470,\"cls\":0}"
+  },
+  {
+   "id": "G12",
+   "name": "Local load budget: DOMContentLoaded < 2.5s, CLS < 0.1, local JS+CSS < 600 KB",
+   "scope": "compare.html",
+   "ok": true,
+   "detail": "{\"dcl\":151,\"kb\":454,\"cls\":0}"
+  }
+ ]
+}

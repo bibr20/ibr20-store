@@ -1,0 +1,516 @@
+/* =========================================================
+   IBR20 — HOME RAILS & MANAGED SECTIONS
+   File: assets/css/ibr-home-rails.css
+   Version: 1.0.0
+
+   أنماط الأشرطة الذكية وأقسام المحتوى المُدارة في الصفحة الرئيسية فقط.
+   تستخدم رموز الهوية القائمة في ibr-theme.css و style.css حصراً:
+     بني الخشب (--ibr-wood/-dark)، الزيتوني، العاجي/الكريمي، الخطوط
+     والحواف والظلال نفسها، والبطاقة على نمط .home-product-card.
+   لا ألوان جديدة. لا تؤثر على أي عنصر خارج .ibr-home-rails
+   و [data-home-managed] و .ibr-home-off.
+   ========================================================= */
+
+/* إخفاء قسم من لوحة الإدارة (لا يمس السمة hidden التي تديرها سكربتات الصفحة) */
+.ibr-home-off {
+    display: none !important;
+}
+
+.ibr-home-rails {
+    display: grid;
+    /* minmax(0,1fr): يمنع عرض البطاقات من توسيع الصفحة أفقياً */
+    grid-template-columns: minmax(0, 1fr);
+    gap: 46px;
+    margin-top: 48px;
+    margin-bottom: 12px;
+}
+
+.ibr-home-rails[hidden] {
+    display: none;
+}
+
+.ibr-home-block {
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+
+/* ---------- رأس الشريط ---------- */
+.ibr-rail-head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.ibr-rail-head h2 {
+    margin: 0;
+    color: var(--ibr-wood);
+    font-size: clamp(21px, 2.6vw, 28px);
+    line-height: 1.4;
+}
+
+.ibr-rail-head p {
+    margin: 6px 0 0;
+    color: var(--ibr-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ibr-rail-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.ibr-rail-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: var(--ibr-touch);
+    padding: 0 6px;
+    color: var(--ibr-wood);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.ibr-rail-more:hover {
+    color: var(--ibr-wood-dark);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.ibr-rail-nav {
+    display: inline-grid;
+    place-items: center;
+    width: var(--ibr-touch);
+    height: var(--ibr-touch);
+    border: 1px solid var(--ibr-line);
+    border-radius: var(--ibr-radius-pill);
+    background: #fff;
+    color: var(--ibr-wood);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color var(--ibr-transition), background var(--ibr-transition);
+}
+
+.ibr-rail-nav:hover {
+    border-color: var(--ibr-wood);
+    background: var(--ibr-paper);
+}
+
+/* ---------- المسار الأفقي ---------- */
+.ibr-rail-viewport {
+    position: relative;
+    min-width: 0;
+}
+
+.ibr-rail-track {
+    /* لا يتمدد المسار بعرض البطاقات الثابت؛ يبقى بعرض الصفحة ويُسحب أفقياً */
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    display: grid;
+    grid-auto-flow: column;
+        /* الكمبيوتر: 5 بطاقات في العرض (كانت 4 بعرض 279px وارتفاع 426px) */
+    grid-auto-columns: calc((100% - 4 * 16px) / 5);
+    gap: 16px;
+    margin: 0;
+    padding: 4px 2px 14px;
+    list-style: none;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 2px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ibr-line-strong) transparent;
+}
+
+.ibr-rail-track--grid {
+    grid-auto-flow: row;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-auto-columns: auto;
+    overflow: visible;
+}
+
+/* ---------- البطاقة (على نمط .home-product-card) ---------- */
+.ibr-rail-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--ibr-line);
+    border-radius: 16px;
+    background: #fff;
+    scroll-snap-align: start;
+    transition: transform var(--ibr-transition), box-shadow var(--ibr-transition);
+}
+
+/* الرفع عند المرور للأجهزة ذات المؤشر فقط (لا قفزات عند اللمس) */
+@media (hover: hover) {
+    .ibr-rail-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 22px rgba(48, 39, 31, .1);
+    }
+}
+
+.ibr-rail-media {
+    display: grid;
+    place-items: center;
+        /* 4:3 يناسب الأثاث الأفقي (مكاتب، طاولات) ويقلل الارتفاع؛ الصورة كاملة دون قص */
+    aspect-ratio: 4 / 3;
+    padding: 8px;
+    background: var(--ibr-sand-light);
+}
+
+/* الصورة كاملة دون قص المنتج */
+.ibr-rail-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.ibr-rail-placeholder {
+    color: var(--ibr-wood-light);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.ibr-rail-body {
+    display: flex;
+    flex: 1;
+        flex-direction: column;
+    gap: 4px;
+    padding: 10px 12px 12px;
+}
+
+.ibr-rail-cat {
+    overflow: hidden;
+    color: var(--ibr-green);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.ibr-rail-name {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+        /* سطران كحد أقصى بارتفاع ثابت حتى تتحاذى الأسعار والأزرار بين البطاقات */
+    min-height: calc(2 * 1.5em);
+    color: var(--ibr-ink);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.ibr-rail-name:hover {
+    color: var(--ibr-wood);
+}
+
+.ibr-rail-prices {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+        gap: 2px 8px;
+    margin-top: auto;
+    line-height: 1.5;
+}
+
+.ibr-rail-price {
+    color: var(--ibr-wood);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.ibr-rail-old {
+    color: var(--ibr-muted);
+    font-size: 13px;
+}
+
+.ibr-rail-off {
+    padding: 2px 8px;
+    border-radius: var(--ibr-radius-pill);
+    background: var(--ibr-success-soft);
+    color: var(--ibr-green);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* زرّا السلة والشراء في صف واحد تحت السعر (الارتفاع 44px للمس) */
+.ibr-rail-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.ibr-rail-btn {
+    min-width: 0;
+    min-height: var(--ibr-touch);
+    padding: 0 10px;
+    border: 1px solid var(--ibr-wood);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--ibr-wood);
+    font: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background var(--ibr-transition), color var(--ibr-transition), border-color var(--ibr-transition);
+}
+
+.ibr-rail-btn:hover {
+    background: var(--ibr-paper);
+}
+
+.ibr-rail-btn--primary {
+    border-color: var(--ibr-wood-dark);
+    background: var(--ibr-wood-dark);
+    color: #fff;
+}
+
+.ibr-rail-btn--primary:hover {
+    border-color: var(--ibr-wood);
+    background: var(--ibr-wood);
+}
+
+.ibr-rail-btn:disabled,
+.ibr-rail-fav:disabled {
+    opacity: .6;
+    cursor: progress;
+}
+
+/* المفضلة فوق زاوية الصورة (نمط شائع في المتاجر) — لا تشغل صفاً مستقلاً.
+   ليست داخل رابط الصورة في الـDOM؛ تموضع مرئي فقط. منطقة اللمس 44px عبر ::before */
+.ibr-rail-fav {
+    position: absolute;
+    top: 8px;
+    inset-inline-end: 8px;
+    z-index: 2;
+    display: inline-grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--ibr-line);
+    border-radius: var(--ibr-radius-pill);
+    background: rgba(255, 255, 255, .94);
+    box-shadow: 0 2px 8px rgba(48, 39, 31, .08);
+    color: var(--ibr-wood);
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.ibr-rail-fav::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: inherit;
+}
+
+.ibr-rail-fav[aria-pressed="true"] {
+    border-color: var(--ibr-wood);
+    background: var(--ibr-paper);
+}
+
+.ibr-rail-btn:focus-visible,
+.ibr-rail-fav:focus-visible,
+.ibr-rail-nav:focus-visible,
+.ibr-rail-more:focus-visible,
+.ibr-rail-media:focus-visible,
+.ibr-rail-name:focus-visible {
+    outline: 3px solid rgba(104, 69, 46, .4);
+    outline-offset: 2px;
+}
+
+/* شريط بخلفية هادئة (اختياري من لوحة الإدارة) */
+.ibr-rail--tinted {
+    padding: 26px 22px 12px;
+    border: 1px solid var(--ibr-line);
+    border-radius: 18px;
+    background: var(--ibr-paper);
+}
+
+/* ---------- القسم الترويجي ---------- */
+.ibr-promo {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+    overflow: hidden;
+    border: 1px solid var(--ibr-line);
+    border-radius: 18px;
+    background: var(--ibr-paper);
+}
+
+.ibr-promo--end .ibr-promo-media {
+    order: 2;
+}
+
+.ibr-promo-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+.ibr-promo-body {
+    padding: 32px;
+}
+
+.ibr-promo-body h2 {
+    margin: 6px 0 10px;
+    color: var(--ibr-wood);
+    font-size: clamp(22px, 2.8vw, 30px);
+    line-height: 1.4;
+}
+
+.ibr-promo-body p {
+    margin: 0 0 18px;
+    color: var(--ibr-muted);
+    line-height: 1.9;
+}
+
+/* ---------- المعاينة الإدارية ---------- */
+[data-ibr-preview="1"] .ibr-rail-btn,
+[data-ibr-preview="1"] .ibr-rail-fav {
+    cursor: not-allowed;
+}
+
+/* ---------- الاستجابة ---------- */
+@media (max-width: 1199px) {
+    .ibr-rail-track {
+        grid-auto-columns: calc((100% - 3 * 16px) / 4);
+    }
+
+    .ibr-rail-track--grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* التابلت: 3 بطاقات + جزء من الرابعة كإشارة للسحب */
+@media (max-width: 1024px) {
+    .ibr-rail-track {
+        grid-auto-columns: calc((100% - 3 * 14px) / 3.35);
+        gap: 14px;
+    }
+
+    .ibr-rail-track--grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .ibr-home-rails {
+        gap: 36px;
+        margin-top: 34px;
+    }
+
+    .ibr-rail-head {
+        align-items: start;
+    }
+
+    .ibr-rail-nav {
+        display: none;
+    }
+
+        /* الجوال: بطاقتان كاملتان + جزء من الثالثة (≈2.1 بطاقة) على 360–430px.
+       العرض 148–200px يبقي نصوص الأزرار في سطر واحد والصورة واضحة. */
+    .ibr-rail-track {
+        grid-auto-columns: clamp(148px, 41vw, 196px);
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .ibr-rail-track--grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ibr-rail-media {
+        padding: 6px;
+    }
+
+    .ibr-rail-body {
+        gap: 3px;
+        padding: 8px 8px 10px;
+    }
+
+    .ibr-rail-cat {
+        font-size: 11px;
+    }
+
+    .ibr-rail-name {
+        font-size: 13.5px;
+    }
+
+    .ibr-rail-actions {
+        gap: 5px;
+    }
+
+    .ibr-rail-btn {
+        padding: 0 4px;
+        font-size: 12.5px;
+    }
+
+    .ibr-rail-fav {
+        top: 6px;
+        inset-inline-end: 6px;
+    }
+
+    .ibr-rail--tinted {
+        padding: 20px 12px 8px;
+    }
+
+    .ibr-promo {
+        grid-template-columns: 1fr;
+    }
+
+    .ibr-promo--end .ibr-promo-media {
+        order: 0;
+    }
+
+    .ibr-promo-body {
+        padding: 22px;
+    }
+
+    .ibr-promo-media img {
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 380px) {
+    .ibr-rail-btn {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ibr-rail-card,
+    .ibr-rail-card:hover {
+        transition: none;
+        transform: none;
+    }
+
+    .ibr-rail-track {
+        scroll-behavior: auto;
+    }
+}

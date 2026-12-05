@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="same-origin">
+    <title>ملفات العملاء والشرائح | مركز تحكم IBR20</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="../CSS/ibr-admin-foundation.css">
+    <!-- نفس مكتبة Supabase المستخدمة في بقية صفحات الإدارة (يُقترح تثبيت الإصدار: انظر تقرير التدقيق) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-client.js" defer></script>
+    <script src="../js/admin-common.js" defer></script>
+    <script src="../js/admin-page-guard.js" defer></script>
+    <script src="../js/admin-metrics.js" defer></script>
+    <script src="../js/admin-data.js" defer></script>
+    <script src="../js/admin-modules.js" defer></script>
+    <script src="../js/admin-foundation.js" defer></script>
+    <script src="../js/page-crm.js" defer></script>
+</head>
+<body class="cc-body">
+    <a class="cc-skip" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="cc-guard" data-admin-loading role="status" aria-live="polite">
+        <div><span class="cc-spinner" aria-hidden="true"></span><p>جارٍ التحقق من صلاحية الدخول...</p></div>
+    </div>
+    <div class="cc-layout" data-cc-shell data-admin-content hidden>
+        <main class="cc-main" id="main" data-cc-main tabindex="-1">
+            <div class="cc-topbar">
+                <button type="button" class="cc-menu-btn" data-cc-menu aria-controls="ccSidebar" aria-expanded="false" aria-label="القائمة">☰</button>
+                <div><h1>ملفات العملاء والشرائح</h1><p>عملاء مستنتجون من الطلبات والاستفسارات حسب رقم الجوال (آخر 400 يوم). البيانات الشخصية تُعرض للمدير فقط ولا تُحفظ في المتصفح.</p></div>
+                
+            </div>
+            <div data-cc-banner></div>
+            <div class="cc-grid cc-grid-4" data-cc-crm-kpis></div>
+            <section class="cc-card cc-section" aria-labelledby="segTitle"><header><h2 id="segTitle">الشرائح</h2><p>اضغط شريحة لتصفية القائمة</p></header><div data-cc-segments style="display:flex;flex-wrap:wrap;gap:8px"></div></section>
+            <section class="cc-card cc-section" aria-labelledby="listTitle"><header><h2 id="listTitle">قائمة العملاء</h2></header><div data-cc-customers></div></section>
+            <div class="cc-overlay" data-cc-drawer-overlay hidden></div>
+            <aside class="cc-drawer" data-cc-drawer aria-hidden="true" aria-labelledby="drawerTitle" role="dialog" aria-modal="true"><div data-cc-profile></div></aside>
+        </main>
+    </div>
+</body>
+</html>

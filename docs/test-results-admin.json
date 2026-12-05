@@ -1,0 +1,271 @@
+{
+  "when": "2026-12-03T23:21:30.855Z",
+  "pass": 44,
+  "total": 44,
+  "results": [
+    {
+      "id": "AD1",
+      "name": "admin-control-center.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD2",
+      "name": "admin-control-center.html performs no database writes",
+      "ok": true,
+      "detail": "writes=0"
+    },
+    {
+      "id": "AD3",
+      "name": "admin-control-center.html unified sidebar links to all 8 admin pages",
+      "ok": true,
+      "detail": "admin-control-center.html,admin.html,admin-insights.html,admin-analytics.html,admin-store.html,admin-homepage.html,admin-campaigns.html,admin-customers.html,admin-crm.html,admin-system.html"
+    },
+    {
+      "id": "AD1",
+      "name": "admin-insights.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD2",
+      "name": "admin-insights.html performs no database writes",
+      "ok": true,
+      "detail": "writes=0"
+    },
+    {
+      "id": "AD3",
+      "name": "admin-insights.html unified sidebar links to all 8 admin pages",
+      "ok": true,
+      "detail": "admin-control-center.html,admin.html,admin-insights.html,admin-analytics.html,admin-store.html,admin-homepage.html,admin-campaigns.html,admin-customers.html,admin-crm.html,admin-system.html"
+    },
+    {
+      "id": "AD1",
+      "name": "admin-crm.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD2",
+      "name": "admin-crm.html performs no database writes",
+      "ok": true,
+      "detail": "writes=0"
+    },
+    {
+      "id": "AD3",
+      "name": "admin-crm.html unified sidebar links to all 8 admin pages",
+      "ok": true,
+      "detail": "admin-control-center.html,admin.html,admin-insights.html,admin-analytics.html,admin-store.html,admin-homepage.html,admin-campaigns.html,admin-customers.html,admin-crm.html,admin-system.html"
+    },
+    {
+      "id": "AD1",
+      "name": "admin-system.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD2",
+      "name": "admin-system.html performs no database writes",
+      "ok": true,
+      "detail": "writes=0"
+    },
+    {
+      "id": "AD3",
+      "name": "admin-system.html unified sidebar links to all 8 admin pages",
+      "ok": true,
+      "detail": "admin-control-center.html,admin.html,admin-insights.html,admin-analytics.html,admin-store.html,admin-homepage.html,admin-campaigns.html,admin-customers.html,admin-crm.html,admin-system.html"
+    },
+    {
+      "id": "AD1",
+      "name": "admin.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD3b",
+      "name": "admin.html links to the new control-center pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD1",
+      "name": "admin-store.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD3b",
+      "name": "admin-store.html links to the new control-center pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD1",
+      "name": "admin-customers.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD3b",
+      "name": "admin-customers.html links to the new control-center pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD1",
+      "name": "admin-analytics.html loads as admin without JS errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD3b",
+      "name": "admin-analytics.html links to the new control-center pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD4",
+      "name": "admin-control-center.html [logged_out] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-insights.html [logged_out] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-crm.html [logged_out] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-system.html [logged_out] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-control-center.html [not_admin] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-insights.html [not_admin] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-crm.html [not_admin] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD4",
+      "name": "admin-system.html [not_admin] shows no data and redirects",
+      "ok": true,
+      "detail": "url=admin.html"
+    },
+    {
+      "id": "AD5",
+      "name": "Every KPI carries a data-source badge",
+      "ok": true,
+      "detail": "[{\"label\":\"الطلبات\",\"src\":\"real\"},{\"label\":\"الإيراد (غير الملغى)\",\"src\":\"computed\"},{\"label\":\"متوسط قيمة الطلب\",\"src\":\"computed\"},{\"label\":\"معدل التحويل\",\"src\":\"computed\"},{\"label\":\"استفسارات مفتوحة\",\"src\":\"real\"},{\"label\":\"متأخرة > 24 ساعة\",\"src\":\"computed\"},{\"label\":\"تقييمات بانتظار المراجعة\",\"src"
+    },
+    {
+      "id": "AD6",
+      "name": "Priorities rendered, critical first",
+      "ok": true,
+      "detail": "critical,critical,critical,warning,warning,warning,warning,info,info"
+    },
+    {
+      "id": "AD7",
+      "name": "Time filter re-computes and is kept in the URL",
+      "ok": true,
+      "detail": "٧ -> ٥"
+    },
+    {
+      "id": "AD8",
+      "name": "Invalid custom range is rejected with a message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD9",
+      "name": "Missing analytics report → 'unavailable', never 0, and banner names the source",
+      "ok": true,
+      "detail": "[[\"—\",\"unavailable\"],[\"—\",\"unavailable\"]]"
+    },
+    {
+      "id": "AD10",
+      "name": "Database down → error banner + unavailable states, no crash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD11",
+      "name": "Insights page shows no customer names or phones",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD12",
+      "name": "Table search filters rows",
+      "ok": true,
+      "detail": "5 -> 1"
+    },
+    {
+      "id": "AD13",
+      "name": "Sortable headers expose aria-sort",
+      "ok": true,
+      "detail": "descending"
+    },
+    {
+      "id": "AD14",
+      "name": "CSV export downloads with BOM and Arabic headers",
+      "ok": true,
+      "detail": "ibr20-products-2026-11-05_2026-12-04.csv"
+    },
+    {
+      "id": "AD15",
+      "name": "Journey funnel (5 steps) and 10 direct answers rendered",
+      "ok": true,
+      "detail": "5/10"
+    },
+    {
+      "id": "AD16",
+      "name": "CRM list + segment filter",
+      "ok": true,
+      "detail": "5 -> 2"
+    },
+    {
+      "id": "AD17",
+      "name": "Customer profile drawer opens (focus moved), Escape closes and clears PII from DOM",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD18",
+      "name": "No customer data persisted in browser storage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD19",
+      "name": "Mobile sidebar opens from menu button and closes on Escape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "AD20",
+      "name": "System page: service status, proposed objects probed (read-only), quality table",
+      "ok": true,
+      "detail": "proposed=13"
+    }
+  ]
+}
