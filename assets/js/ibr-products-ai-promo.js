@@ -396,23 +396,17 @@
         }
     }
 
-    async function initialize() {
-        if (state.initialized) return;
+   
+      async function initialize() {
+      if (state.initialized) return;
+ 
+     state.initialized = true;
 
-        state.initialized = true;
+     // الإبقاء على زر مساعد IBR بجوار خيارات الفرز
+     createAssistantButton();
 
-        createAssistantButton();
-
-        const authReady =
-            await initializeAuthentication();
-
-        if (!authReady) {
-            console.warn(
-                "IBR AI Promo: Welcome card withheld because authentication state is unavailable."
-            );
-
-            return;
-        }
+    // لا يتم إنشاء بطاقة الترحيب للزوار الجدد
+   }
 
         if (state.isAuthenticated) return;
 
