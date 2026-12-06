@@ -40,8 +40,6 @@
 
         queueKey: "ibr-analytics-queue-v1",
 
-        consentKey: "ibr-analytics-consent-v1",
-
         sessionDuration: 30 * 60 * 1000,
 
         maxQueue: 200,
@@ -109,20 +107,12 @@
 
     let sending = false;
 
-    let consentGranted = false;
-
     let queue = [];
 
     let pageViewRecorded = false;
 
     let flushPromise = null;
-
-    // رقم دورة الموافقة: يتغير عند قبول الموافقة أو سحبها.
-    let consentGeneration = 0;
-
-    // للتحكم في طلب الإرسال الجاري وإلغائه عند سحب الموافقة.
-    let activeController = null;
-
+   
     const pageEvents = new Set();
 
     const listeners = [];
@@ -360,141 +350,10 @@
     }
 
     /* =====================================================
-       4. الموافقة على التحليلات
-    ===================================================== */
-
-    function hasConsent() {
-
-        return (
-            safeStorageGet(CONFIG.consentKey) === "granted"
-        );
-
-    }
-
-    function setConsent(value) {
-
-        const nextConsent = value === true;
-
-        // لا نكرر عمليات التهيئة إذا لم يتغير القرار.
-        if (
-            nextConsent === consentGranted &&
-            safeStorageGet(CONFIG.consentKey) ===
-            (nextConsent ? "granted" : "denied")
-        ) {
-
-            if (nextConsent && initialized) {
-                flush();
-            }
-
-            return true;
-
-        }
-
-        // كل تغيير للموافقة يبدأ دورة جديدة.
-        consentGeneration++;
-
-        if (nextConsent) {
-
-            consentGranted = true;
-
-            safeStorageSet(
-                CONFIG.consentKey,
-                "granted"
-            );
-
-            log("Analytics consent granted.");
-
-            if (!initialized) {
-
-                initialize();
-
-                return true;
-
-            }
-
-            // إعادة تجهيز الهوية والجلسة عند إعادة الموافقة.
-            initializeIdentity();
-
-            initializeSession();
-
-            loadQueue();
-
-            // نعيد تسجيل مشاهدة الصفحة بعد الموافقة.
-            recordPageView();
-
-            flush();
-
-            return true;
-
-        }
-
-        // سحب الموافقة: أوقف الإرسال أولاً.
-        consentGranted = false;
-
-        safeStorageSet(
-            CONFIG.consentKey,
-            "denied"
-        );
-
-        // إلغاء طلب الشبكة الجاري إن وجد.
-        if (activeController) {
-
-            try {
-
-                activeController.abort();
-
-            } catch (error) {
-
-                warn(
-                    "Could not abort analytics request:",
-                    error
-                );
-
-            }
-
-            activeController = null;
-
-        }
-
-        // حذف الأحداث المعلقة والهويات المحلية.
-        queue = [];
-
-        visitorId = null;
-
-        sessionId = null;
-
-        sessionStartedAt = 0;
-
-        lastActivityAt = 0;
-
-        currentPath = null;
-
-        pageViewRecorded = false;
-
-        pageEvents.clear();
-
-        viewedProducts.clear();
-
-        viewedCategories.clear();
-
-        safeStorageRemove(CONFIG.visitorKey);
-
-        safeStorageRemove(CONFIG.sessionKey);
-
-        safeStorageRemove(CONFIG.queueKey);
-
-        log("Analytics consent revoked.");
-
-        return true;
-
-    }
-    /* =====================================================
        5. هوية الزائر
     ===================================================== */
 
     function initializeIdentity() {
-
-        if (!consentGranted) return null;
 
         let savedId = safeStorageGet(
             CONFIG.visitorKey
@@ -522,8 +381,6 @@
     ===================================================== */
 
     function initializeSession(forceNew) {
-
-        if (!consentGranted) return null;
 
         const timestamp = now();
 
@@ -589,8 +446,6 @@
     }
 
     function touchSession() {
-
-        if (!consentGranted) return;
 
         const timestamp = now();
 
@@ -800,9 +655,13 @@
 
             campaign: source.campaign,
 
-            product_id: options.product_id || null,
+           product_id: validUUID(options.product_id)
+            ? options.product_id
+             : null,
 
-            category_id: options.category_id || null,
+          category_id: validUUID(options.category_id)
+           ? options.category_id
+            : null,
 
             placement: cleanText(
                 options.placement,
@@ -833,11 +692,8 @@
 
             }
 
-            return (
-                url.origin +
-                url.pathname
-            ).slice(0, 1000);
-
+           return cleanText(url.hostname, 255);
+      
         } catch (error) {
 
             return null;
@@ -902,12 +758,6 @@
 
     function track(eventName, details, eventId) {
 
-        if (!consentGranted) {
-
-            return false;
-
-        }
-
         if (!ALLOWED_EVENTS.has(eventName)) {
 
             warn("Unsupported event:", eventName);
@@ -956,238 +806,170 @@
        11. إرسال الأحداث
     ===================================================== */
 
-    async function sendEvent(event, controller, generation) {
 
-        if (
-            !consentGranted ||
-            generation !== consentGeneration
-        ) {
+/* =====================================================
+   11. إرسال الأحداث
+===================================================== */
 
-            throw new Error(
-                "Analytics consent is no longer active."
-            );
+async function sendEvent(event, controller) {
 
-        }
+    const payload = {
 
-        const payload = {
+        event_id: event.event_id,
+        event_name: event.event_name,
+        visitor_id: event.visitor_id,
+        session_id: event.session_id,
+        page_path: event.page_path,
+        previous_path: event.previous_path,
+        referrer: event.referrer,
+        source: event.source,
+        medium: event.medium,
+        campaign: event.campaign,
+        product_id: event.product_id,
+        category_id: event.category_id,
+        placement: event.placement,
+        event_data: event.event_data
 
-            event_id: event.event_id,
+    };
 
-            event_name: event.event_name,
+    const requestOptions = {
 
-            visitor_id: event.visitor_id,
+        method: "POST",
 
-            session_id: event.session_id,
+        headers: {
 
-            page_path: event.page_path,
+            "Content-Type": "application/json",
+            "apikey": getPublishableKey()
 
-            previous_path: event.previous_path,
+        },
 
-            referrer: event.referrer,
+        body: JSON.stringify(payload),
+        credentials: "omit",
+        cache: "no-store"
 
-            source: event.source,
+    };
 
-            medium: event.medium,
+    if (controller) {
+        requestOptions.signal = controller.signal;
+    }
 
-            campaign: event.campaign,
+    const response = await fetch(
+        CONFIG.endpoint,
+        requestOptions
+    );
 
-            product_id: event.product_id,
+    if (!response.ok) {
 
-            category_id: event.category_id,
+        throw new Error(
+            "Analytics HTTP " + response.status
+        );
 
-            placement: event.placement,
+    }
 
-            event_data: event.event_data
+    const result = await response.json();
 
-        };
+    if (!result.success) {
 
-        const requestOptions = {
+        throw new Error(
+            "Analytics event was not accepted."
+        );
 
-            method: "POST",
+    }
 
-            headers: {
+    return result;
 
-                "Content-Type": "application/json",
+}
 
-                "apikey": getPublishableKey()
+function getPublishableKey() {
 
-            },
+    const client =
+        window.supabaseClient ||
+        window.client;
 
-            body: JSON.stringify(payload),
+    if (
+        client &&
+        client.supabaseKey
+    ) {
 
-            credentials: "omit",
+        return client.supabaseKey;
 
-            cache: "no-store"
+    }
 
-        };
+    return "";
 
-        if (controller) {
-            requestOptions.signal = controller.signal;
-        }
+}
 
-        if (
-            !consentGranted ||
-            generation !== consentGeneration
-        ) {
+async function flush() {
 
-            throw new Error(
-                "Analytics consent changed before sending."
-            );
+    if (flushPromise) {
 
-        }
+        return flushPromise;
+
+    }
+
+    if (
+        sending ||
+        queue.length === 0
+    ) {
+
+        return false;
+
+    }
+    sending = true;
+
+    flushPromise = (async function () {
 
         try {
 
-            const response = await fetch(
-                CONFIG.endpoint,
-                requestOptions
-            );
+            while (queue.length > 0) {
 
-            // لا نعالج نتيجة طلب من دورة موافقة قديمة.
-            if (
-                !consentGranted ||
-                generation !== consentGeneration
-            ) {
+                const event = queue[0];
 
-                throw new Error(
-                    "Analytics consent changed during delivery."
-                );
+                let controller = null;
 
-            }
-
-            if (!response.ok) {
-
-                throw new Error(
-                    "Analytics HTTP " + response.status
-                );
-
-            }
-
-            const result = await response.json();
-
-            if (
-                !consentGranted ||
-                generation !== consentGeneration
-            ) {
-
-                throw new Error(
-                    "Analytics consent changed after response."
-                );
-
-            }
-
-            if (!result.success) {
-
-                throw new Error(
-                    "Analytics event was not accepted."
-                );
-
-            }
-
-            return result;
-
-        } finally {
-
-            if (
-                controller &&
-                activeController === controller
-            ) {
-
-                activeController = null;
-
-            }
-
-        }
-
-    }
-
-    function getPublishableKey() {
-
-        const client =
-            window.supabaseClient ||
-            window.client;
-
-        if (
-            client &&
-            client.supabaseKey
-        ) {
-
-            return client.supabaseKey;
-
-        }
-
-        return "";
-
-    }
-    async function flush() {
-
-        if (
-            sending ||
-            !consentGranted ||
-            queue.length === 0
-        ) {
-
-            return false;
-
-        }
-
-        if (flushPromise) {
-
-            return flushPromise;
-
-        }
-
-        sending = true;
-
-        // نحتفظ برقم دورة الموافقة التي بدأ فيها الإرسال.
-        const generation = consentGeneration;
-
-        flushPromise = (async function () {
-
-            try {
-
-                while (
-                    queue.length > 0 &&
-                    consentGranted &&
-                    generation === consentGeneration
+                if (
+                    typeof window.AbortController ===
+                    "function"
                 ) {
 
-                    const event = queue[0];
+                    controller =
+                        new window.AbortController();
 
-                    let controller = null;
+                }
 
+                try {
+
+                    await sendEvent(
+                        event,
+                        controller
+                    );
+
+                    // حذف الحدث بعد نجاح الإرسال فقط.
                     if (
-                        typeof window.AbortController ===
-                        "function"
+                        queue[0] &&
+                        queue[0].event_id === event.event_id
                     ) {
 
-                        controller =
-                            new window.AbortController();
+                        queue.shift();
 
-                        activeController = controller;
+                        saveQueue();
 
                     }
 
-                    try {
+                } catch (error) {
 
-                        await sendEvent(
-                            event,
-                            controller,
-                            generation
+                    event._attempts++;
+
+                    if (
+                        event._attempts >
+                        CONFIG.maxRetries
+                    ) {
+
+                        warn(
+                            "Event removed after retries:",
+                            event.event_name
                         );
 
-                        // إذا تغيرت الموافقة فلا نلمس قائمة
-                        // الانتظار التابعة للدورة الجديدة.
-                        if (
-                            !consentGranted ||
-                            generation !== consentGeneration
-                        ) {
-
-                            break;
-
-                        }
-
-                        // نحذف الحدث الذي نجح إرساله فقط.
                         if (
                             queue[0] &&
                             queue[0].event_id === event.event_id
@@ -1199,94 +981,39 @@
 
                         }
 
-                    } catch (error) {
-
-                        // الإلغاء بسبب سحب الموافقة ليس فشلاً
-                        // عادياً، ولا ينبغي زيادة عدد المحاولات.
-                        if (
-                            !consentGranted ||
-                            generation !== consentGeneration
-                        ) {
-
-                            break;
-
-                        }
-
-                        event._attempts++;
-
-                        if (
-                            event._attempts >
-                            CONFIG.maxRetries
-                        ) {
-
-                            warn(
-                                "Event removed after retries:",
-                                event.event_name
-                            );
-
-                            if (
-                                queue[0] &&
-                                queue[0].event_id === event.event_id
-                            ) {
-
-                                queue.shift();
-
-                                saveQueue();
-
-                            }
-
-                            continue;
-
-                        }
-
-                        saveQueue();
-
-                        warn(
-                            "Event delivery postponed:",
-                            error.message
-                        );
-
-                        break;
+                        continue;
 
                     }
 
-                }
+                    saveQueue();
 
-                return (
-                    consentGranted &&
-                    generation === consentGeneration &&
-                    queue.length === 0
-                );
+                    warn(
+                        "Event delivery postponed:",
+                        error.message
+                    );
 
-            } finally {
-
-                sending = false;
-
-                flushPromise = null;
-
-                // إذا تغيرت الموافقة أثناء الإرسال ثم أعيدت،
-                // نبدأ دورة جديدة بعد إنهاء الدورة القديمة.
-                if (
-                    consentGranted &&
-                    generation !== consentGeneration &&
-                    queue.length > 0
-                ) {
-
-                    Promise.resolve().then(function () {
-
-                        flush();
-
-                    });
+                    break;
 
                 }
 
             }
 
-        })();
+            return queue.length === 0;
 
-        return flushPromise;
+        } finally {
 
-    }
+            sending = false;
+
+            flushPromise = null;
+
+        }
+
+    })();
+
+    return flushPromise;
+
+}
+
     /* =====================================================
        12. تسجيل زيارات الصفحات
     ===================================================== */
@@ -1294,7 +1021,6 @@
     function recordPageView() {
 
         if (
-            !consentGranted ||
             pageViewRecorded
         ) {
 
@@ -1773,19 +1499,6 @@
 
         if (initialized) return;
 
-        consentGranted = hasConsent();
-
-        if (!consentGranted) {
-
-            log(
-                "Waiting for analytics consent."
-            );
-
-            return;
-
-        }
-
-        // لا نعتبر النظام مهيأً إلا بعد وجود الموافقة.
         initialized = true;
 
         initializeIdentity();
@@ -1844,8 +1557,6 @@
 
             initialized: initialized,
 
-            consentGranted: consentGranted,
-
             visitorId: visitorId,
 
             sessionId: sessionId,
@@ -1867,10 +1578,6 @@
     const API = Object.freeze({
 
         initialize: initialize,
-
-        setConsent: setConsent,
-
-        hasConsent: hasConsent,
 
         track: track,
 
