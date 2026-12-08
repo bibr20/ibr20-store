@@ -1,0 +1,604 @@
+/* =========================================================
+   IBR20 — HOME BANNER (integrated)
+   File: assets/css/ibr-home-banner.css
+
+   نفس تصميم assets/banner/banner.html لكن داخل الصفحة الرئيسية مباشرة
+   بدل iframe. كل القواعد معزولة داخل .ibr-home-banner وبأسماء ibr-hb-*
+   حتى لا تؤثر على بقية الصفحة أو تتأثر بها.
+
+   الارتفاع (منع CLS):
+   - عنصر البنر يحمل أيضاً الصنف .banner-frame، فتبقى قواعد الارتفاع في
+     style.css (clamp(390px, 42vw, 490px) ثم 420px ثم 390px) وقواعد الهيدر
+     الشفاف body:has(.banner-frame) في style.css و ibr-header.css تعمل كما هي
+     وبنفس ترتيبها في الـ cascade، دون تعديل تلك الملفات.
+   - القاعدة الاحتياطية أدناه بـ :where (أولوية صفر) تحجز الارتفاع نفسه
+     لو حُذفت قواعد .banner-frame مستقبلاً.
+   ========================================================= */
+
+:where(.ibr-home-banner) {
+    display: block;
+    width: 100%;
+    height: clamp(390px, 42vw, 490px);
+}
+
+@media (max-width: 800px) {
+    :where(.ibr-home-banner) {
+        height: 420px;
+    }
+}
+
+@media (max-width: 600px) {
+    :where(.ibr-home-banner) {
+        height: 390px;
+    }
+}
+
+.ibr-home-banner {
+    --ibr-hb-wood: #55351f;
+    --ibr-hb-wood-deep: #2d1d13;
+    --ibr-hb-cream: #f7eee2;
+    --ibr-hb-slide-time: 10000ms;
+
+    position: relative;
+    overflow: hidden;
+    contain: layout paint;
+    border: 0;
+    background: #2d1d13;
+    font-family: "Alexandria", Tahoma, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    text-align: start;
+}
+
+.ibr-home-banner *,
+.ibr-home-banner *::before,
+.ibr-home-banner *::after {
+    box-sizing: border-box;
+}
+
+.ibr-home-banner a {
+    color: inherit;
+}
+
+/* ---------- الإطار (كان .hero داخل banner.html) ---------- */
+
+.ibr-home-banner .ibr-hb {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    /* كما داخل iframe تماماً: الارتفاع حسب المحتوى بين 390 و520px،
+       يبدأ من الأعلى، وما يزيد عن ارتفاع الإطار المحجوز يُقص (overflow) */
+    min-height: 390px;
+    max-height: 520px;
+    display: grid;
+    place-items: center;
+    color: var(--ibr-hb-cream);
+    background: #7b5a3f;
+    touch-action: pan-y;
+}
+
+.ibr-home-banner .ibr-hb-slides,
+.ibr-home-banner .ibr-hb-slide,
+.ibr-home-banner .ibr-hb-shade,
+.ibr-home-banner .ibr-hb-grain {
+    position: absolute;
+    inset: 0;
+}
+
+.ibr-home-banner .ibr-hb-slides {
+    z-index: -3;
+    overflow: hidden;
+    background: #8b6b4e;
+}
+
+.ibr-home-banner .ibr-hb-slide {
+    opacity: 0;
+    transform: scale(1.055);
+    transition: opacity 1.25s ease, transform 6s cubic-bezier(.2, .65, .25, 1);
+}
+
+/* الصورة نفسها: <img> بدل background-image حتى تُحمَّل الأولى بأولوية
+   والباقي عند الحاجة فقط. object-fit/object-position = background-size/position السابقة */
+.ibr-home-banner .ibr-hb-slide picture,
+.ibr-home-banner .ibr-hb-slide img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+}
+
+.ibr-home-banner .ibr-hb-slide img {
+    object-fit: cover;
+    object-position: center 52%;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.ibr-home-banner .ibr-hb-slide img.is-broken {
+    visibility: hidden;
+}
+
+.ibr-home-banner .ibr-hb-slide.is-active {
+    opacity: 1;
+    transform: scale(1);
+    will-change: opacity, transform;
+}
+
+.ibr-home-banner .ibr-hb-shade {
+    z-index: -2;
+    background:
+        linear-gradient(90deg, rgba(38, 24, 14, .28), rgba(48, 31, 19, .57) 48%, rgba(38, 24, 14, .24)),
+        linear-gradient(0deg, rgba(30, 19, 12, .55), transparent 34%, rgba(35, 22, 13, .15));
+}
+
+.ibr-home-banner .ibr-hb-grain {
+    z-index: -1;
+    pointer-events: none;
+    opacity: .12;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+}
+
+/* ---------- النصوص والزر ---------- */
+
+.ibr-home-banner .ibr-hb-content {
+    width: min(900px, calc(100% - 36px));
+    text-align: center;
+    padding: 50px 20px 150px;
+    margin-top: -18px;
+    text-shadow: 0 2px 22px rgba(30, 18, 10, .3);
+    position: relative;
+    z-index: 1;
+}
+
+.ibr-home-banner .ibr-hb-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0 0 32px;
+    font-size: clamp(18px, 2.2vw, 27px);
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: .02em;
+    color: #fff4e8;
+}
+
+.ibr-home-banner .ibr-hb-welcome strong {
+    font-family: Georgia, serif;
+    font-size: 1.12em;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+
+.ibr-home-banner .ibr-hb-welcome-line {
+    width: clamp(22px, 6vw, 76px);
+    height: 1px;
+    background: rgba(255, 235, 211, .8);
+}
+
+.ibr-home-banner .ibr-hb-eyebrow {
+    margin: 0 0 13px;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: .24em;
+    color: #f1d6b8;
+}
+
+.ibr-home-banner .ibr-hb-title {
+    margin: 0 auto 18px;
+    max-width: 850px;
+    padding: 0;
+    font-family: "Amiri", Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(38px, 6.1vw, 76px);
+    line-height: 1.3;
+    letter-spacing: normal;
+    color: #fff7ed;
+    text-wrap: balance;
+    animation: ibrHbTextIn .85s both;
+}
+
+.ibr-home-banner .ibr-hb-subtitle {
+    margin: 0 auto;
+    max-width: 660px;
+    font-size: clamp(14px, 1.65vw, 19px);
+    line-height: 1.9;
+    color: rgba(255, 246, 235, .94);
+    animation: ibrHbTextIn .95s .08s both;
+}
+
+.ibr-home-banner .ibr-hb-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 58px;
+    margin-top: 35px;
+    padding: 0 30px;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 999px;
+    color: #fff8ef;
+    background: rgba(87, 48, 23, .88);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: normal;
+    box-shadow: 0 12px 35px rgba(35, 20, 10, .2);
+    transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+}
+
+.ibr-home-banner .ibr-hb-cta[hidden] {
+    display: none;
+}
+
+.ibr-home-banner .ibr-hb-cta:hover {
+    transform: translateY(-3px);
+    background: #392416;
+    box-shadow: 0 16px 38px rgba(35, 20, 10, .28);
+}
+
+.ibr-home-banner .ibr-hb-cta-arrow {
+    font-size: 22px;
+    line-height: 1;
+}
+
+/* ---------- النقاط وشريط التقدم ---------- */
+
+.ibr-home-banner .ibr-hb-status {
+    position: absolute;
+    z-index: 4;
+    bottom: 142px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    justify-items: center;
+    gap: 13px;
+    width: min(220px, 50vw);
+}
+
+.ibr-home-banner .ibr-hb-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+}
+
+.ibr-home-banner .ibr-hb-dot {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    /* إلغاء أي حد أدنى عام للأزرار في الموقع (أهداف اللمس) حتى تبقى النقاط بحجمها */
+    min-width: 0;
+    min-height: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    cursor: pointer;
+    background: rgba(255, 244, 230, .62);
+    transition: width .3s ease, background .3s ease, transform .3s ease;
+}
+
+.ibr-home-banner .ibr-hb-dot:hover {
+    transform: scale(1.25);
+    background: #fff0dc;
+}
+
+.ibr-home-banner .ibr-hb-dot:focus-visible {
+    outline: 2px solid #fff0dc;
+    outline-offset: 5px;
+}
+
+.ibr-home-banner .ibr-hb-dot.is-active {
+    width: 24px;
+    border-radius: 8px;
+    background: #fff0dc;
+}
+
+.ibr-home-banner .ibr-hb-progress-track {
+    width: 100%;
+    height: 2px;
+    overflow: hidden;
+    background: rgba(255, 245, 230, .3);
+}
+
+.ibr-home-banner .ibr-hb-progress {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: #fff0dc;
+}
+
+.ibr-home-banner .ibr-hb-progress.run {
+    animation: ibrHbProgress var(--ibr-hb-slide-time) linear forwards;
+}
+
+/* ---------- أسهم الكمبيوتر ---------- */
+
+.ibr-home-banner .ibr-hb-arrow {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .55);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #fff8ef;
+    background: rgba(45, 29, 19, .48);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1;
+    transition: background .25s ease, transform .25s ease;
+}
+
+.ibr-home-banner .ibr-hb-arrow:hover {
+    background: rgba(45, 29, 19, .85);
+    transform: translateY(-50%) scale(1.08);
+}
+
+.ibr-home-banner .ibr-hb-arrow:focus-visible {
+    outline: 2px solid #fff0dc;
+    outline-offset: 4px;
+}
+
+.ibr-home-banner .ibr-hb-arrow-prev {
+    right: 22px;
+}
+
+.ibr-home-banner .ibr-hb-arrow-next {
+    left: 22px;
+}
+
+/* ---------- شريط التنقل السفلي ---------- */
+
+.ibr-home-banner .ibr-hb-nav {
+    position: absolute;
+    z-index: 3;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1060px, calc(100% - 42px));
+    min-height: 86px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: stretch;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 24px;
+    background: rgba(250, 241, 228, .91);
+    color: #603b21;
+    box-shadow: 0 15px 50px rgba(34, 20, 10, .2);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.ibr-home-banner .ibr-hb-nav-link {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    border-radius: 16px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: normal;
+    transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+
+.ibr-home-banner .ibr-hb-nav-link + .ibr-hb-nav-link::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background: rgba(125, 83, 48, .25);
+}
+
+.ibr-home-banner .ibr-hb-nav-link svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.ibr-home-banner .ibr-hb-nav-link:hover,
+.ibr-home-banner .ibr-hb-nav-link.active {
+    background: rgba(137, 91, 52, .12);
+    color: #382416;
+    transform: translateY(-2px);
+}
+
+@keyframes ibrHbTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(13px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes ibrHbProgress {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+/* ---------- الجوال ---------- */
+
+@media (max-width: 700px) {
+    .ibr-home-banner .ibr-hb {
+        min-height: 390px;
+        max-height: 460px;
+    }
+
+    .ibr-home-banner .ibr-hb-slide img {
+        object-position: center center;
+    }
+
+    .ibr-home-banner .ibr-hb-shade {
+        background: linear-gradient(0deg,
+                rgba(34, 21, 13, .72),
+                rgba(42, 27, 17, .42) 48%,
+                rgba(40, 26, 16, .28));
+    }
+
+    .ibr-home-banner .ibr-hb-content {
+        width: calc(100% - 24px);
+        padding: 18px 8px 125px;
+        margin-top: -18px;
+    }
+
+    .ibr-home-banner .ibr-hb-welcome {
+        gap: 10px;
+        margin-bottom: 14px;
+        font-size: 15px;
+    }
+
+    .ibr-home-banner .ibr-hb-welcome-line {
+        width: 22px;
+    }
+
+    .ibr-home-banner .ibr-hb-eyebrow {
+        font-size: 9px;
+    }
+
+    .ibr-home-banner .ibr-hb-title {
+        font-size: clamp(29px, 8.2vw, 44px);
+        line-height: 1.28;
+    }
+
+    .ibr-home-banner .ibr-hb-subtitle {
+        max-width: 340px;
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    .ibr-home-banner .ibr-hb-cta {
+        min-height: 44px;
+        margin-top: 16px;
+        padding: 0 22px;
+        font-size: 12px;
+    }
+
+    .ibr-home-banner .ibr-hb-status {
+        bottom: 105px;
+        width: 145px;
+        gap: 8px;
+    }
+
+    /* إخفاء الأسهم في الجوال والاعتماد على السحب */
+    .ibr-home-banner .ibr-hb-arrow {
+        display: none;
+    }
+
+    .ibr-home-banner .ibr-hb-nav {
+        bottom: 8px;
+        width: calc(100% - 18px);
+        min-height: 65px;
+        padding: 4px 3px;
+        border-radius: 16px;
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link {
+        gap: 5px;
+        font-size: clamp(9px, 2.7vw, 11px);
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link + .ibr-hb-nav-link::before {
+        top: 22%;
+        height: 56%;
+    }
+
+    /* ضبط زر "اطلب تصميمك الخاص" على الجوال فقط */
+    .ibr-home-banner .ibr-hb-nav-link--custom {
+        justify-self: center;
+        align-self: center;
+        width: 100%;
+        min-width: 0;
+        padding-inline: 2px;
+        text-align: center;
+        line-height: 1.5;
+        gap: 5px;
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link--custom span {
+        max-width: 100%;
+        white-space: normal;
+        text-wrap: balance;
+        font-size: clamp(8px, 2.35vw, 10px);
+    }
+}
+
+@media (max-width: 370px) {
+    .ibr-home-banner .ibr-hb-nav {
+        width: calc(100% - 10px);
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link {
+        font-size: 8.5px;
+    }
+
+    .ibr-home-banner .ibr-hb-nav-link svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+/* ---------- تقليل الحركة ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ibr-home-banner *,
+    .ibr-home-banner *::before,
+    .ibr-home-banner *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .ibr-home-banner .ibr-hb-slide {
+        transform: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .ibr-home-banner .ibr-hb-slide:not(.is-active) {
+        will-change: auto;
+    }
+}
