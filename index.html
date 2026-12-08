@@ -18,12 +18,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- خطوط البنر (Alexandria + Amiri) أُضيفت لنفس الطلب بدل @import داخل iframe البنر -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&family=Amiri:wght@700&family=Tajawal:wght@400;500;700;800&display=swap">
-
-    <!-- صور البنر وبيانات المتجر من Supabase: فتح الاتصال مبكراً لتحسين LCP -->
-    <link rel="preconnect" href="https://edttlagqjrcqccxnbcej.supabase.co">
-    <link rel="preconnect" href="https://edttlagqjrcqccxnbcej.supabase.co" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
 
     <meta name="theme-color" content="#68452e">
 
@@ -100,7 +95,6 @@
     <link rel="stylesheet" href="assets/css/ibr-pages.css">
     <link rel="stylesheet" href="assets/css/ibr-theme.css">
     <link rel="stylesheet" href="assets/css/ibr-home-rails.css">
-    <link rel="stylesheet" href="assets/css/ibr-home-banner.css">
 </head>
 
 <body>
@@ -183,99 +177,7 @@
 
         <section class="hero">
             <h1 class="sr-only">IBR20 للأثاث الخشبي — أثاث خشبي من ورشة في مكة المكرمة</h1>
-            <!-- البنر التفاعلي مدمج مباشرة (بدل iframe assets/banner/banner.html)
-                 الصنف banner-frame باقٍ عمداً: يحجز الارتفاع نفسه (منع CLS) ويُبقي
-                 قواعد الهيدر الشفاف body:has(.banner-frame) كما هي.
-                 التصميم: assets/css/ibr-home-banner.css — المنطق: assets/js/ibr-home-banner.js -->
-            <div class="ibr-home-banner banner-frame" data-ibr-home-banner>
-                <div class="ibr-hb" role="region" aria-roledescription="carousel" aria-label="واجهة متجر IBR20">
-
-                    <div class="ibr-hb-slides" data-hb-slides aria-hidden="true">
-                        <!-- تُضاف الصور تلقائياً من Home CMS أو Supabase -->
-                    </div>
-
-                    <div class="ibr-hb-shade"></div>
-                    <div class="ibr-hb-grain" aria-hidden="true"></div>
-
-                    <div class="ibr-hb-content" aria-live="polite" aria-atomic="true">
-                        <p class="ibr-hb-welcome">
-                            <span class="ibr-hb-welcome-line"></span>
-                            مرحباً بك في <strong>IBR20</strong>
-                            <span class="ibr-hb-welcome-line"></span>
-                        </p>
-
-                        <p class="ibr-hb-eyebrow">IBR20 · للأثاث الخشبي</p>
-
-                        <h2 class="ibr-hb-title" data-hb-title>هنا تبدأ حكاية ركنه الصغير</h2>
-
-                        <p class="ibr-hb-subtitle" data-hb-subtitle>
-                            تصاميم تمنح طفلك مساحة قريبة من عالمه.
-                        </p>
-
-                        <a class="ibr-hb-cta" data-hb-cta href="products.html">
-                            <span>اكتشف تصاميمنا</span>
-                            <span class="ibr-hb-cta-arrow" aria-hidden="true">←</span>
-                        </a>
-                    </div>
-
-                    <!-- أسهم الكمبيوتر -->
-                    <button class="ibr-hb-arrow ibr-hb-arrow-prev" data-hb-prev type="button" aria-label="الصورة السابقة">‹</button>
-                    <button class="ibr-hb-arrow ibr-hb-arrow-next" data-hb-next type="button" aria-label="الصورة التالية">›</button>
-
-                    <div class="ibr-hb-status" aria-label="مؤشر الشرائح">
-                        <div class="ibr-hb-dots" data-hb-dots role="group" aria-label="اختيار صورة البنر"></div>
-                        <div class="ibr-hb-progress-track">
-                            <span class="ibr-hb-progress" data-hb-progress></span>
-                        </div>
-                    </div>
-
-                    <nav class="ibr-hb-nav" data-hb-nav aria-label="التنقل السريع">
-                        <a class="ibr-hb-nav-link active" href="index.html" aria-current="page">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
-                            </svg>
-                            <span>الرئيسية</span>
-                        </a>
-
-                        <a class="ibr-hb-nav-link" href="products.html">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <rect x="4" y="4" width="6" height="6" rx="1" />
-                                <rect x="14" y="4" width="6" height="6" rx="1" />
-                                <rect x="4" y="14" width="6" height="6" rx="1" />
-                                <rect x="14" y="14" width="6" height="6" rx="1" />
-                            </svg>
-                            <span>المنتجات</span>
-                        </a>
-
-                        <a class="ibr-hb-nav-link" href="IBR20_about.html">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="9" cy="8" r="3.2" />
-                                <path d="M2.8 20c.3-3.5 2.5-5.4 6.2-5.4s5.9 1.9 6.2 5.4z" />
-                                <path d="M16 5.2a3 3 0 0 1 0 5.7M17 14.8c2.5.5 3.8 2.2 4.1 5.2h-3" />
-                            </svg>
-                            <span>من نحن</span>
-                        </a>
-
-                        <a class="ibr-hb-nav-link ibr-hb-nav-link--custom" href="contact.html">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 3v18M3 12h18" />
-                                <path d="M5.5 5.5 18.5 18.5M18.5 5.5 5.5 18.5" opacity=".55" />
-                            </svg>
-                            <span>اطلب تصميمك الخاص</span>
-                        </a>
-
-                        <a class="ibr-hb-nav-link" href="cart.html">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M5 8h14l1 12H4z" />
-                                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
-                            </svg>
-                            <span>السلة</span>
-                        </a>
-                    </nav>
-                </div>
-            </div>
-            <!-- async: يعمل فور تحميله دون انتظار سكربتات آخر الصفحة، وينتظر هو طبقة المحتوى -->
-            <script src="assets/js/ibr-home-banner.js" async></script>
+            <iframe class="banner-frame" title="البنر التفاعلي لمتجر IBR" src="assets/banner/banner.html"></iframe>
         </section>
 
         <!-- =====================================
